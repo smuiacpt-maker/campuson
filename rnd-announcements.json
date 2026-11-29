@@ -5,7 +5,7 @@
   "feed": "https://www.ntis.go.kr/rndgate/unRndRss.xml?prt=100"
  },
  "status": "ok",
- "updated_at": "2026-11-29T12:24:14+00:00",
+ "updated_at": "2026-11-29T20:48:09+00:00",
  "categories": {
   "status": [
    "접수예정",
@@ -1050,19 +1050,6 @@
    "budget_won": 0,
    "first_seen": "2026-11-17",
    "status": "접수중"
-  },
-  {
-   "id": "ntis-1281279",
-   "title": "2026년도 임무수요기반 성층권 드론 실증 플랫폼 개발 사업 2단계 정책지정과제",
-   "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1281279",
-   "ministry": "우주항공청",
-   "agency": "우주항공청",
-   "posted_date": "2026-10-15",
-   "open_date": "2026-10-16",
-   "close_date": "2026-10-30",
-   "budget_won": 0,
-   "first_seen": "2026-11-17",
-   "status": "마감"
   },
   {
    "id": "ntis-1280523",
