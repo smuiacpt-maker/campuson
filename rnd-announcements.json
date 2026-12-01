@@ -5,7 +5,7 @@
   "feed": "https://www.ntis.go.kr/rndgate/unRndRss.xml?prt=100"
  },
  "status": "ok",
- "updated_at": "2026-12-01T04:05:05+00:00",
+ "updated_at": "2026-12-01T22:58:59+00:00",
  "categories": {
   "status": [
    "접수예정",
@@ -126,7 +126,7 @@
    "close_date": "2026-12-01",
    "budget_won": 100000000,
    "first_seen": "2026-11-29",
-   "status": "접수중"
+   "status": "마감"
   },
   {
    "id": "ntis-1284033",
@@ -204,7 +204,7 @@
    "close_date": "2026-12-01",
    "budget_won": 10000000,
    "first_seen": "2026-11-24",
-   "status": "접수중"
+   "status": "마감"
   },
   {
    "id": "ntis-1283510",
@@ -1087,19 +1087,6 @@
    "open_date": "2026-10-26",
    "close_date": "2026-11-13",
    "budget_won": 3600000000,
-   "first_seen": "2026-11-17",
-   "status": "마감"
-  },
-  {
-   "id": "ntis-1281280",
-   "title": "2026년 4극3특 강원특별자치도 과학기술혁신지원사업 연구단 모집공고(연장공고)",
-   "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1281280",
-   "ministry": "과학기술정보통신부",
-   "agency": "연구개발특구진흥재단",
-   "posted_date": "2026-10-13",
-   "open_date": "2026-10-26",
-   "close_date": "2026-11-01",
-   "budget_won": 8626000000,
    "first_seen": "2026-11-17",
    "status": "마감"
   },
