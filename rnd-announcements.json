@@ -5,7 +5,7 @@
   "feed": "https://www.ntis.go.kr/rndgate/unRndRss.xml?prt=100"
  },
  "status": "ok",
- "updated_at": "2026-12-01T22:58:59+00:00",
+ "updated_at": "2026-12-02T18:08:06+00:00",
  "categories": {
   "status": [
    "접수예정",
@@ -100,7 +100,7 @@
    "close_date": "2027-02-02",
    "budget_won": 1500000000,
    "first_seen": "2026-11-29",
-   "status": "접수예정"
+   "status": "접수중"
   },
   {
    "id": "ntis-1284051",
@@ -1230,19 +1230,6 @@
    "open_date": "2026-10-06",
    "close_date": "2026-11-05",
    "budget_won": 1806000000,
-   "first_seen": "2026-11-17",
-   "status": "마감"
-  },
-  {
-   "id": "ntis-1279523",
-   "title": "2026년도 한의약혁신기술개발사업 사업단장 공모안내",
-   "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1279523",
-   "ministry": "보건복지부",
-   "agency": "한국보건산업진흥원",
-   "posted_date": "2026-10-02",
-   "open_date": "2026-10-02",
-   "close_date": "2026-11-02",
-   "budget_won": 157590000000,
    "first_seen": "2026-11-17",
    "status": "마감"
   },
