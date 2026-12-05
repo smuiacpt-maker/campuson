@@ -5,7 +5,7 @@
   "feed": "https://www.ntis.go.kr/rndgate/unRndRss.xml?prt=100"
  },
  "status": "ok",
- "updated_at": "2026-12-05T10:30:44+00:00",
+ "updated_at": "2026-12-05T19:08:10+00:00",
  "categories": {
   "status": [
    "접수예정",
@@ -922,19 +922,6 @@
    "status": "마감"
   },
   {
-   "id": "ntis-1281164",
-   "title": "2027년 뿌리산업혁신공정장비개발사업 기술수요조사",
-   "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1281164",
-   "ministry": "산업통상부",
-   "agency": "한국산업기술기획평가원",
-   "posted_date": "2026-10-23",
-   "open_date": "2026-10-23",
-   "close_date": "2026-11-05",
-   "budget_won": 0,
-   "first_seen": "2026-11-17",
-   "status": "마감"
-  },
-  {
    "id": "ntis-1281132",
    "title": "2026년도 제3차 기계장비산업기술개발사업 신규지원 대상과제 공고",
    "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1281132",
@@ -1180,58 +1167,6 @@
    "budget_won": 78167000000,
    "first_seen": "2026-11-17",
    "status": "접수중"
-  },
-  {
-   "id": "ntis-1279603",
-   "title": "2026년도 퀀텀(양자)플랫폼 KIST 양자기술활용연구거점사업단 양자공동연구실(JQL) 신규과제 공모",
-   "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1279603",
-   "ministry": "과학기술정보통신부",
-   "agency": "한국연구재단",
-   "posted_date": "2026-10-06",
-   "open_date": "2026-10-06",
-   "close_date": "2026-11-05",
-   "budget_won": 270000000,
-   "first_seen": "2026-11-17",
-   "status": "마감"
-  },
-  {
-   "id": "ntis-1279602",
-   "title": "2026년도 퀀텀(양자)플랫폼 KRISS 차세대양자연구거점사업단 양자공동연구실(JQL) 신규과제 공모",
-   "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1279602",
-   "ministry": "과학기술정보통신부",
-   "agency": "한국연구재단",
-   "posted_date": "2026-10-06",
-   "open_date": "2026-10-06",
-   "close_date": "2026-11-05",
-   "budget_won": 270000000,
-   "first_seen": "2026-11-17",
-   "status": "마감"
-  },
-  {
-   "id": "ntis-1279599",
-   "title": "2026년도 퀀텀(양자)플랫폼 KRISS 차세대양자연구거점사업단 차세대양자연구거점사업단양자공동연구실(JQL) 신규과제 공모",
-   "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1279599",
-   "ministry": "과학기술정보통신부",
-   "agency": "한국연구재단",
-   "posted_date": "2026-10-06",
-   "open_date": "2026-10-06",
-   "close_date": "2026-11-05",
-   "budget_won": 903000000,
-   "first_seen": "2026-11-17",
-   "status": "마감"
-  },
-  {
-   "id": "ntis-1279596",
-   "title": "2026년도 퀀텀(양자)플랫폼 KIST 양자활용연구거점사업단 양자공동연구실(JQL) 신규과제 공모",
-   "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1279596",
-   "ministry": "과학기술정보통신부",
-   "agency": "한국연구재단",
-   "posted_date": "2026-10-06",
-   "open_date": "2026-10-06",
-   "close_date": "2026-11-05",
-   "budget_won": 1806000000,
-   "first_seen": "2026-11-17",
-   "status": "마감"
   },
   {
    "id": "ntis-1281283",
