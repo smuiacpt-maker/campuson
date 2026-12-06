@@ -5,7 +5,7 @@
   "feed": "https://www.ntis.go.kr/rndgate/unRndRss.xml?prt=100"
  },
  "status": "ok",
- "updated_at": "2026-12-06T09:16:44+00:00",
+ "updated_at": "2026-12-06T18:06:03+00:00",
  "categories": {
   "status": [
    "접수예정",
@@ -974,19 +974,6 @@
    "status": "마감"
   },
   {
-   "id": "ntis-1280659",
-   "title": "2027년 제1차 국가표준기술력향상사업 수요조사 공고",
-   "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1280659",
-   "ministry": "산업통상부",
-   "agency": "한국산업기술기획평가원",
-   "posted_date": "2026-10-19",
-   "open_date": "2026-10-19",
-   "close_date": "2026-11-06",
-   "budget_won": 0,
-   "first_seen": "2026-11-17",
-   "status": "마감"
-  },
-  {
    "id": "ntis-1282514",
    "title": "2027년도 농림축산검역검사기술개발사업 신규 연구용역과제 시행계획 공고",
    "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1282514",
@@ -1126,32 +1113,6 @@
    "open_date": "2026-10-26",
    "close_date": "2026-11-09",
    "budget_won": 228600000000,
-   "first_seen": "2026-11-17",
-   "status": "마감"
-  },
-  {
-   "id": "ntis-1279833",
-   "title": "2027년도 제품안전관리기술개발및실증사업 기술수요조사 공고",
-   "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1279833",
-   "ministry": "산업통상부",
-   "agency": "한국산업기술기획평가원",
-   "posted_date": "2026-10-08",
-   "open_date": "2026-10-08",
-   "close_date": "2026-11-06",
-   "budget_won": 0,
-   "first_seen": "2026-11-17",
-   "status": "마감"
-  },
-  {
-   "id": "ntis-1279830",
-   "title": "2027년도 제조공급망강화표준물질개발사업 기술수요조사 공고",
-   "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1279830",
-   "ministry": "산업통상부",
-   "agency": "한국산업기술기획평가원",
-   "posted_date": "2026-10-08",
-   "open_date": "2026-10-19",
-   "close_date": "2026-11-06",
-   "budget_won": 0,
    "first_seen": "2026-11-17",
    "status": "마감"
   },
