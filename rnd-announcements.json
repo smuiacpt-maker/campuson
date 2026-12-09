@@ -5,7 +5,7 @@
   "feed": "https://www.ntis.go.kr/rndgate/unRndRss.xml?prt=100"
  },
  "status": "ok",
- "updated_at": "2026-12-09T06:59:07+00:00",
+ "updated_at": "2026-12-09T22:18:07+00:00",
  "categories": {
   "status": [
    "접수예정",
@@ -555,7 +555,7 @@
    "close_date": "2026-12-09",
    "budget_won": 28000000,
    "first_seen": "2026-12-08",
-   "status": "접수중"
+   "status": "마감"
   },
   {
    "id": "ntis-1284238",
@@ -1023,7 +1023,7 @@
    "close_date": "2026-12-09",
    "budget_won": 0,
    "first_seen": "2026-11-26",
-   "status": "접수중"
+   "status": "마감"
   },
   {
    "id": "ntis-1284028",
@@ -1062,7 +1062,7 @@
    "close_date": "2026-12-09",
    "budget_won": 0,
    "first_seen": "2026-11-26",
-   "status": "접수중"
+   "status": "마감"
   },
   {
    "id": "ntis-1284025",
@@ -1088,7 +1088,7 @@
    "close_date": "2026-12-09",
    "budget_won": 0,
    "first_seen": "2026-11-26",
-   "status": "접수중"
+   "status": "마감"
   },
   {
    "id": "ntis-1284023",
@@ -1101,7 +1101,7 @@
    "close_date": "2026-12-09",
    "budget_won": 0,
    "first_seen": "2026-11-26",
-   "status": "접수중"
+   "status": "마감"
   },
   {
    "id": "ntis-1284022",
@@ -1594,19 +1594,6 @@
    "open_date": "2026-10-19",
    "close_date": "2026-11-10",
    "budget_won": 320000000,
-   "first_seen": "2026-11-17",
-   "status": "마감"
-  },
-  {
-   "id": "ntis-1279968",
-   "title": "2026년 지역거점 AX 혁신 기술개발 사업 신규지원 대상과제 공고(표준모델 AX R&D)",
-   "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1279968",
-   "ministry": "과학기술정보통신부",
-   "agency": "정보통신산업진흥원",
-   "posted_date": "2026-10-08",
-   "open_date": "2026-10-26",
-   "close_date": "2026-11-09",
-   "budget_won": 228600000000,
    "first_seen": "2026-11-17",
    "status": "마감"
   },
