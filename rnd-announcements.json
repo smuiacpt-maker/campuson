@@ -5,7 +5,7 @@
   "feed": "https://www.ntis.go.kr/rndgate/unRndRss.xml?prt=100"
  },
  "status": "ok",
- "updated_at": "2026-12-10T10:40:37+00:00",
+ "updated_at": "2026-12-11T04:12:39+00:00",
  "categories": {
   "status": [
    "접수예정",
@@ -503,7 +503,7 @@
    "close_date": "2026-12-10",
    "budget_won": 0,
    "first_seen": "2026-12-08",
-   "status": "접수중"
+   "status": "마감"
   },
   {
    "id": "ntis-1284741",
@@ -516,7 +516,7 @@
    "close_date": "2026-12-10",
    "budget_won": 0,
    "first_seen": "2026-12-08",
-   "status": "접수중"
+   "status": "마감"
   },
   {
    "id": "ntis-1284740",
@@ -542,7 +542,7 @@
    "close_date": "2026-12-10",
    "budget_won": 11667000000,
    "first_seen": "2026-12-08",
-   "status": "접수중"
+   "status": "마감"
   },
   {
    "id": "ntis-1284553",
@@ -854,7 +854,7 @@
    "close_date": "2026-12-10",
    "budget_won": null,
    "first_seen": "2026-11-17",
-   "status": "접수중"
+   "status": "마감"
   },
   {
    "id": "ntis-1282682",
@@ -971,7 +971,7 @@
    "close_date": "2026-12-10",
    "budget_won": 130000000,
    "first_seen": "2026-12-08",
-   "status": "접수중"
+   "status": "마감"
   },
   {
    "id": "ntis-1284032",
@@ -984,7 +984,7 @@
    "close_date": "2026-12-10",
    "budget_won": 0,
    "first_seen": "2026-11-26",
-   "status": "접수중"
+   "status": "마감"
   },
   {
    "id": "ntis-1284031",
@@ -997,7 +997,7 @@
    "close_date": "2026-12-10",
    "budget_won": 0,
    "first_seen": "2026-11-26",
-   "status": "접수중"
+   "status": "마감"
   },
   {
    "id": "ntis-1284030",
@@ -1010,7 +1010,7 @@
    "close_date": "2026-12-10",
    "budget_won": 0,
    "first_seen": "2026-11-26",
-   "status": "접수중"
+   "status": "마감"
   },
   {
    "id": "ntis-1284029",
@@ -1036,7 +1036,7 @@
    "close_date": "2026-12-10",
    "budget_won": 0,
    "first_seen": "2026-11-26",
-   "status": "접수중"
+   "status": "마감"
   },
   {
    "id": "ntis-1284027",
@@ -1049,7 +1049,7 @@
    "close_date": "2026-12-10",
    "budget_won": 0,
    "first_seen": "2026-11-26",
-   "status": "접수중"
+   "status": "마감"
   },
   {
    "id": "ntis-1284026",
@@ -1075,7 +1075,7 @@
    "close_date": "2026-12-10",
    "budget_won": 0,
    "first_seen": "2026-11-26",
-   "status": "접수중"
+   "status": "마감"
   },
   {
    "id": "ntis-1284024",
@@ -1114,7 +1114,7 @@
    "close_date": "2026-12-10",
    "budget_won": 0,
    "first_seen": "2026-11-26",
-   "status": "접수중"
+   "status": "마감"
   },
   {
    "id": "ntis-1284021",
@@ -1127,7 +1127,7 @@
    "close_date": "2026-12-10",
    "budget_won": 0,
    "first_seen": "2026-11-26",
-   "status": "접수중"
+   "status": "마감"
   },
   {
    "id": "ntis-1284020",
@@ -1140,7 +1140,7 @@
    "close_date": "2026-12-10",
    "budget_won": 0,
    "first_seen": "2026-11-26",
-   "status": "접수중"
+   "status": "마감"
   },
   {
    "id": "ntis-1282230",
@@ -1165,19 +1165,6 @@
    "open_date": "2026-11-03",
    "close_date": "2026-11-13",
    "budget_won": 157590000000,
-   "first_seen": "2026-11-17",
-   "status": "마감"
-  },
-  {
-   "id": "ntis-1281955",
-   "title": "2026년 생활소비재혁신기술개발사업 기술수요조사 공고",
-   "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1281955",
-   "ministry": "산업통상부",
-   "agency": "한국산업기술기획평가원",
-   "posted_date": "2026-11-03",
-   "open_date": "2026-11-03",
-   "close_date": "2026-11-10",
-   "budget_won": 0,
    "first_seen": "2026-11-17",
    "status": "마감"
   },
@@ -1295,19 +1282,6 @@
    "open_date": "2026-10-29",
    "close_date": "2026-11-11",
    "budget_won": 737500000,
-   "first_seen": "2026-11-17",
-   "status": "마감"
-  },
-  {
-   "id": "ntis-1281612",
-   "title": "임무 중심 R&D체계 전환에 따른 출연연 기관평가 체계 개편방안 수립 지원 용역",
-   "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1281612",
-   "ministry": "과학기술정보통신부",
-   "agency": "국가과학기술연구회",
-   "posted_date": "2026-10-28",
-   "open_date": "2026-10-28",
-   "close_date": "2026-11-10",
-   "budget_won": 15000000,
    "first_seen": "2026-11-17",
    "status": "마감"
   },
@@ -1581,19 +1555,6 @@
    "open_date": "2026-10-12",
    "close_date": "2026-11-13",
    "budget_won": 62460000000,
-   "first_seen": "2026-11-17",
-   "status": "마감"
-  },
-  {
-   "id": "ntis-1280631",
-   "title": "2026년도 에너지기술 수용성 제고 및 사업화 촉진 사업 신규지원 대상 연구개발과제 공고",
-   "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1280631",
-   "ministry": "기후에너지환경부",
-   "agency": "한국에너지기술평가원",
-   "posted_date": "2026-10-12",
-   "open_date": "2026-10-19",
-   "close_date": "2026-11-10",
-   "budget_won": 320000000,
    "first_seen": "2026-11-17",
    "status": "마감"
   },
