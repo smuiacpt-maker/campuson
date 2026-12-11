@@ -5,7 +5,7 @@
   "feed": "https://www.ntis.go.kr/rndgate/unRndRss.xml?prt=100"
  },
  "status": "ok",
- "updated_at": "2026-12-11T04:12:39+00:00",
+ "updated_at": "2026-12-11T21:15:01+00:00",
  "categories": {
   "status": [
    "접수예정",
@@ -880,7 +880,7 @@
    "close_date": "2026-12-11",
    "budget_won": 0,
    "first_seen": "2026-11-29",
-   "status": "접수중"
+   "status": "마감"
   },
   {
    "id": "ntis-1282796",
@@ -1269,19 +1269,6 @@
    "open_date": "2026-11-09",
    "close_date": "2026-11-13",
    "budget_won": 0,
-   "first_seen": "2026-11-17",
-   "status": "마감"
-  },
-  {
-   "id": "ntis-1281711",
-   "title": "2026년도 국제공동연구 신속지원사업 신규과제 공모(수정)",
-   "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1281711",
-   "ministry": "과학기술정보통신부",
-   "agency": "한국연구재단",
-   "posted_date": "2026-10-29",
-   "open_date": "2026-10-29",
-   "close_date": "2026-11-11",
-   "budget_won": 737500000,
    "first_seen": "2026-11-17",
    "status": "마감"
   },
