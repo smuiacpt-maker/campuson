@@ -5,7 +5,7 @@
   "feed": "https://www.ntis.go.kr/rndgate/unRndRss.xml?prt=100"
  },
  "status": "ok",
- "updated_at": "2026-12-13T03:09:18+00:00",
+ "updated_at": "2026-12-13T18:15:26+00:00",
  "categories": {
   "status": [
    "접수예정",
@@ -1156,19 +1156,6 @@
    "status": "마감"
   },
   {
-   "id": "ntis-1282036",
-   "title": "2026년도 한의약혁신기술개발사업 사업단장 재공모 안내",
-   "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1282036",
-   "ministry": "보건복지부",
-   "agency": "한국보건산업진흥원",
-   "posted_date": "2026-11-03",
-   "open_date": "2026-11-03",
-   "close_date": "2026-11-13",
-   "budget_won": 157590000000,
-   "first_seen": "2026-11-17",
-   "status": "마감"
-  },
-  {
    "id": "ntis-1281944",
    "title": "[조달청 본공고](RFP1-1-2 ⑤) 국내 연구자주도 감염병 임상시험 기획 및 네트워크 구축(호흡기 바이러스 감염증 항바이러스제 임상시험)",
    "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1281944",
@@ -1260,19 +1247,6 @@
    "status": "접수중"
   },
   {
-   "id": "ntis-1282522",
-   "title": "범부처 신속대응 R&D KOFPI 전담 지정 과제",
-   "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1282522",
-   "ministry": "산림청",
-   "agency": "한국임업진흥원",
-   "posted_date": "2026-11-01",
-   "open_date": "2026-11-09",
-   "close_date": "2026-11-13",
-   "budget_won": 0,
-   "first_seen": "2026-11-17",
-   "status": "마감"
-  },
-  {
    "id": "ntis-1281599",
    "title": "「출연연 지역조직의 지역혁신 역량 고도화 방안 기획·연구」 정책연구과제 재공고",
    "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1281599",
@@ -1347,32 +1321,6 @@
    "open_date": "2026-11-10",
    "close_date": "2026-11-27",
    "budget_won": 1200000000,
-   "first_seen": "2026-11-17",
-   "status": "마감"
-  },
-  {
-   "id": "ntis-1281435",
-   "title": "2027년도 해외인증지원체계기반구축(해외인증취득을위한성능개선및현지실증지원) 기술수요조사 공고",
-   "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1281435",
-   "ministry": "산업통상부",
-   "agency": "한국산업기술기획평가원",
-   "posted_date": "2026-10-26",
-   "open_date": "2026-10-26",
-   "close_date": "2026-11-13",
-   "budget_won": 0,
-   "first_seen": "2026-11-17",
-   "status": "마감"
-  },
-  {
-   "id": "ntis-1281434",
-   "title": "2027년도 해외인증지원체계기반구축사업(해외인증인프라구축) 기술수요조사 공고",
-   "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1281434",
-   "ministry": "산업통상부",
-   "agency": "한국산업기술기획평가원",
-   "posted_date": "2026-10-26",
-   "open_date": "2026-10-26",
-   "close_date": "2026-11-13",
-   "budget_won": 0,
    "first_seen": "2026-11-17",
    "status": "마감"
   },
@@ -1490,45 +1438,6 @@
    "open_date": "2026-11-03",
    "close_date": "2026-11-16",
    "budget_won": 600000000,
-   "first_seen": "2026-11-17",
-   "status": "마감"
-  },
-  {
-   "id": "ntis-1280378",
-   "title": "2026년 지역거점 AX 혁신 기술개발 사업 신규지원 대상과제 공고(공정·응용 솔루션 AX R&D, 응용 제품 AX R&D)_KHIDI",
-   "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1280378",
-   "ministry": "과학기술정보통신부",
-   "agency": "정보통신산업진흥원",
-   "posted_date": "2026-10-14",
-   "open_date": "2026-10-30",
-   "close_date": "2026-11-13",
-   "budget_won": 6079000000,
-   "first_seen": "2026-11-17",
-   "status": "마감"
-  },
-  {
-   "id": "ntis-1281281",
-   "title": "2026년도 미래개척융합과학기술개발사업(한계돌파 R&D) 신규과제 공모(수정)",
-   "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1281281",
-   "ministry": "과학기술정보통신부",
-   "agency": "한국연구재단",
-   "posted_date": "2026-10-13",
-   "open_date": "2026-10-26",
-   "close_date": "2026-11-13",
-   "budget_won": 3600000000,
-   "first_seen": "2026-11-17",
-   "status": "마감"
-  },
-  {
-   "id": "ntis-1280834",
-   "title": "2026년도 한-중(CSTEC) 신진과학자교류사업(파견) 신규과제 공모",
-   "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1280834",
-   "ministry": "과학기술정보통신부",
-   "agency": "한국연구재단",
-   "posted_date": "2026-10-12",
-   "open_date": "2026-10-12",
-   "close_date": "2026-11-13",
-   "budget_won": 62460000000,
    "first_seen": "2026-11-17",
    "status": "마감"
   },
