@@ -5,7 +5,7 @@
   "feed": "https://www.ntis.go.kr/rndgate/unRndRss.xml?prt=100"
  },
  "status": "ok",
- "updated_at": "2026-12-12T11:22:08+00:00",
+ "updated_at": "2026-12-13T03:09:18+00:00",
  "categories": {
   "status": [
    "접수예정",
@@ -1516,19 +1516,6 @@
    "open_date": "2026-10-26",
    "close_date": "2026-11-13",
    "budget_won": 3600000000,
-   "first_seen": "2026-11-17",
-   "status": "마감"
-  },
-  {
-   "id": "ntis-1280259",
-   "title": "2026년 지역거점 AX 혁신 기술개발 사업 신규지원 대상과제 공고(공정·응용 솔루션 AX R&D, 응용 제품 AX R&D)_NRF, KEIT",
-   "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1280259",
-   "ministry": "과학기술정보통신부",
-   "agency": "정보통신산업진흥원",
-   "posted_date": "2026-10-13",
-   "open_date": "2026-10-29",
-   "close_date": "2026-11-12",
-   "budget_won": 12117000000,
    "first_seen": "2026-11-17",
    "status": "마감"
   },
