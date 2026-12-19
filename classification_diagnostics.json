@@ -1,11 +1,11 @@
 {
   "total": 5000,
-  "classified": 4836,
-  "unclassified": 164,
-  "unclassified_percent": 3.28,
+  "classified": 4837,
+  "unclassified": 163,
+  "unclassified_percent": 3.26,
   "failure_reason_counts": {
-    "대학명 인식 실패": 153,
-    "대학 주소록 미등록": 31,
+    "대학명 인식 실패": 152,
+    "대학 주소록 미등록": 32,
     "대학명 중복 또는 모호함": 0,
     "캠퍼스 특정 불가": 10,
     "대학 소재지와 기사 지역 불일치": 0,
@@ -54,7 +54,7 @@
     },
     {
       "name": "국가연구소대학",
-      "article_count": 2,
+      "article_count": 3,
       "articles": [
         {
           "id": "c4ba96fe3305ba30bacff756",
@@ -65,6 +65,11 @@
           "id": "f3df9b388c40990a1f43835a",
           "title": "UST, '국가연구소대학 어워즈' 열어...총 252명 노고 치하",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE92c083aVVZT3U5NWpUd2VzZlJGTm8wZGpFQWFINy1uaG1jaUFLSFFxMkRYeC1wUUhrM0pTVUZHSFJWSkwtQUs2R0I2ZVJEUQ?oc=5"
+        },
+        {
+          "id": "478f5a0240cfebe0ac756337",
+          "title": "'2026 UST 국가연구소대학 AWARDS' 개최",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sU0hSSldIYmhGYUJlNWlEcFpjYnN2d1Z5dmVFSm9OZFA5QWs4ZDJ1RUhWVDBadnZQVG1aMU9Da3pyQUxWR1c5ZF9kRW1tRmJPdF9GU2NhUTBMZGfSAWBBVV95cUxPR0ZnVUhlY21pdnZ1NmI4MDhFVGo0VFd1Sk5zZndUNmt5eVpkUnRuY1JNaEdoNDdhNy1CLXd6YnFTbmo4c0tpQTJZd3JMUGZYVGstZy1wQzUwSEhNeGYwZVQ?oc=5"
         }
       ]
     },
@@ -389,6 +394,146 @@
   "reason_counts_overlap": true,
   "articles": [
     {
+      "id": "008e9cd83a733fc0df0861e9",
+      "title": "고려대 2천 명 \"탄핵 규탄…대법원장 추종자 아냐\"",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900337&plink=RSSLINK&cooper=RSSREADER",
+      "extracted_universities": [
+        "고려대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "고려대학교",
+          "matched": true,
+          "candidate_regions": [
+            "서울",
+            "세종"
+          ],
+          "region_resolution": "campus_candidates"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "고려대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "서울",
+        "세종"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
+      "id": "f8a5bb13730636cbe68cf54f",
+      "title": "[신간] 정종현 교수, 해방 후 남북으로 갈린 국립대 2곳··· '대학의 분단' 출간",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5XOWlVZV9lOEh5NjVxY29VNVN2TVZkZlV4eWdYNmlVR0FkaG50MzQ3aFNhNWdxemJhY1pvNlM4WFJBUUs0N05WallUM3gzajVYZTFmdzJNWWh2Rks3cHd1OWpTXzdISXB3VGJiZmxWRnI?oc=5",
+      "extracted_universities": [],
+      "directory_matches": [],
+      "campus_checks": [],
+      "failure_reasons": [
+        "대학명 인식 실패"
+      ],
+      "review_reasons": [
+        "대학명 인식 실패"
+      ],
+      "classified": false,
+      "result": [],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
+      "id": "91da3e8a74e4b69c530b6ad3",
+      "title": "오늘 전국 대체로 흐림…북서쪽 찬 공기에 아침 기온 뚝 ↓",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900444&plink=RSSLINK&cooper=RSSREADER",
+      "extracted_universities": [
+        "세종대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "세종대학교",
+          "matched": true,
+          "candidate_regions": [
+            "서울"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "세종대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "서울"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
+      "id": "8e4d44cb493ef7236552f72d",
+      "title": "국립한밭대, 세종 기업·공공기관과 AI 산학협력 성과 공유",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5IVS1BVk83MVQ0NFZRUldGeXVRUnRwT3NvNjJaWVJZTUo3N1pWVE5CbHZsZGg4RXNQODlaRW9GbllxZ1dpckp5THlJRE94aTNxM21uMjBGZ2s?oc=5",
+      "extracted_universities": [
+        "국립한밭대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "국립한밭대학교",
+          "matched": true,
+          "candidate_regions": [
+            "대전"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "국립한밭대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [
+        "대학 소재지와 기사 지역 불일치"
+      ],
+      "classified": true,
+      "result": [
+        "대전"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": [
+        {
+          "region": "세종",
+          "text": "세종",
+          "method": "title_region",
+          "role": "article_context",
+          "location_universities": []
+        }
+      ]
+    },
+    {
       "id": "9f428098557a2ee9e95090f2",
       "title": "인천글로벌캠퍼스운영재단, 신흥장애인종합복지관에 후원금 전달",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Id2VIbERLaVhMc0NYcUlTQURpWGFDMXRKaS1tSmY3QVB0Y1NRdXNZMFRJS1k2Nk82clJ4SmhWa3I0VzNPNzNJLWxYU0xzaTV4WldtTkd1b2JRNHNlVUw1NURyR2M0bW5TTVYzRERGMA?oc=5",
@@ -524,6 +669,61 @@
         "강원",
         "서울",
         "인천"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
+      "id": "ea844f31b8ecfd5b6c6ded62",
+      "title": "경희대·시립대·한국외대 총학, 조희대 탄핵 공동대응 논의",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wa3hQS3lTVlozTWZwUktqYkJFbkR4enBnMTZvTWJWZ1VwZnktRTVHYW1WSC1BRGxNVTRZV1MzaWJxR3cyWnhCRHZKM0pZYUozNnRfVlc0N1pmZXM?oc=5",
+      "extracted_universities": [
+        "경희대학교",
+        "한국외국어대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "경희대학교",
+          "matched": true,
+          "candidate_regions": [
+            "서울"
+          ],
+          "region_resolution": "unique_verified_location"
+        },
+        {
+          "name": "한국외국어대학교",
+          "matched": true,
+          "candidate_regions": [
+            "경기도",
+            "서울"
+          ],
+          "region_resolution": "campus_candidates"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "경희대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        },
+        {
+          "name": "한국외국어대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [
+        "기사에 여러 대학 등장"
+      ],
+      "classified": true,
+      "result": [
+        "경기도",
+        "서울"
       ],
       "ambiguous_names": [],
       "additional_confirmation_names": [],
@@ -1085,6 +1285,78 @@
       "conflicting_region_evidence": []
     },
     {
+      "id": "2a476b83425a57872a646c66",
+      "title": "경희대서 졸업생·유학생 개인정보 유출 사고",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OOTlrdHJVSi16dU5MVjMwRXpPWXlUOXdnUjAtak5Xc0tKVGpLYWFLOTJCVVFjU3I4aDB2RURoeldWdEN5cVRyWE9RNHZmZUFIVm5xdEpEaUl1YldKaTNldFJiWTFPLXc?oc=5",
+      "extracted_universities": [
+        "경희대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "경희대학교",
+          "matched": true,
+          "candidate_regions": [
+            "서울"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "경희대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "서울"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
+      "id": "c44b91637ad906bd41397ddd",
+      "title": "경희대, 재학생 주민등록번호 등 개인정보 유출‥\"외부 비정상적 접근\"",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5QUVFKQXFKWlBsbUN2YTZkNGJibmMtcF9icC1DM2xBakNLVEtvV3p2aDF3Yk1aQm1RaVlfdHdkVm5PajlJallwbDU1TXVWcUJoVUNFNjRzR1pMejVfTy1GM0dKRVc1UGRoQ3hmd0d0LWU5S2o5TWtrY9IBeEFVX3lxTE1jY3NiSXFEWThRamF0LTJIU3FjNUdDa3Vld0ZYQ1dBTkJteTI2QzhQTFFHLUZLRDd2Q2Y4MmdPMjNmSFlYcHR6a1Z5ak1KQ0p3ZDRmTlZmWXFwZUxSSm1KOVN3aE9PbzBJbDdlbmJYLWJCNmRlRi0xUg?oc=5",
+      "extracted_universities": [
+        "경희대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "경희대학교",
+          "matched": true,
+          "candidate_regions": [
+            "서울"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "경희대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "서울"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
       "id": "2f401d42e90aaa5e1a7c89c2",
       "title": "임성기재단, 제6회 ‘임성기연구자상’ 대상에 동국대 김종필 교수",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBIYWY4SkxJaFpSNnBDdDBwaDNLaXZkcVh6UVhsZEZGS0JQZWcyaDBxeGpEbldrTFRiMEhGYzZKclJkTG9rbmZma0U1anQzeGFnOVRLUXprUldvSm1DVHgzOXo0TEoyVWtIV2FJVHhXaUc?oc=5",
@@ -1195,6 +1467,78 @@
       "conflicting_region_evidence": []
     },
     {
+      "id": "9f0217aa26b5e73b3ea1a9a1",
+      "title": "경희대 학사 시스템 뚫렸다…주민번호 등 17개 항목 유출",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54OFNnREYzSU9Ba0VaajNRek5Wa0FqSWFIdVV3cVdQU2NabVNEVjFPamhheXR1T0RhcWNxRnhYOWl1eGZ4Ui1lWXdZOXBwUGItVk82Y2Zn?oc=5",
+      "extracted_universities": [
+        "경희대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "경희대학교",
+          "matched": true,
+          "candidate_regions": [
+            "서울"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "경희대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "서울"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
+      "id": "9f4c37ef6b45808d2d3c657c",
+      "title": "경희대 재학생·졸업생 개인정보 유출... 주민번호·전화번호 등 유출",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTHFKWU9RSTEzbmpHZDNpakFmblVGT3JXc3pQN0ZRTm9OeDgzdXg5V0I0UDhBaDlfY2lPWE53aTRTSE1qX21WWE1vd2FKMjhmSWl3UVNzYTIzZXM2a3Q3OGxKS21pNHp1Z2R0Q1VaeC0zZ2hrSXdlb1NfRnRGWFpFbGU3Y18tUQ?oc=5",
+      "extracted_universities": [
+        "경희대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "경희대학교",
+          "matched": true,
+          "candidate_regions": [
+            "서울"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "경희대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "서울"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
       "id": "d00a45894c6c415ab56b709a",
       "title": "서울대, ‘조희대 탄핵 규탄’ 학생총회 초읽기…소집 위한 인원 기준 충족",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBNQzFhTWNBRmRuN01qRWJjbkxvdW1qMldhU0VJQVN1TUwzd0NRLTl5T2FvX2drSDZ5LU00YUJIQVhtZGdTZUFZTUlNWjZnME53THQ0b2l0YXp6U1lyVDFyUXJDNE9vQ3g3b09mZnQ3ZTIzZw?oc=5",
@@ -1223,6 +1567,97 @@
       "review_reasons": [],
       "classified": true,
       "result": [
+        "서울"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
+      "id": "7ac26111211e79deebda45b5",
+      "title": "경희대서 주민번호 등 개인정보 유출… 졸업생·유학생도 포함",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRzU3dl9zdE85THV5aDRRbzdDNWE5aVkwQ0hYRlBZaUs5LXdaTEdCZ2hkallFM3ZlMWNlXy1GYXFWRldnWGM1ZHlaeVdJX2huMnhxaFc2aEZNSmpXOWw0MXh5ZzV6ZjFPay1PS2Z3eWM2amNXQmJtTVVPVWRYMUQ2X0VpR3Bzb0t0MGfSAZ4BQVVfeXFMUHc1eHBocDRNV1ZmbGZ2Ny1TZ3lzVVhmdGNHenRSNDVfajdJU0gwbkd2UTlaSGVtTERCREZVUGVrVzQtamJYQnFTRGpQeEVPU1BBN3drWGJWOHZrMTZCMWhnSXRPRjMtT2llQXlRbXdTcDQ3ZVU2TE9qVGdtS2l4YzRvRlBnS0x4NVJGNmJIYl9PTndpSG1TaGtNNzc0elE?oc=5",
+      "extracted_universities": [
+        "경희대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "경희대학교",
+          "matched": true,
+          "candidate_regions": [
+            "서울"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "경희대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "서울"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
+      "id": "0e49c4c0f2020e0936bf04d7",
+      "title": "경희대·시립대·한국외대 총학생회, 조희대 탄핵소추 공동대응 추진",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OV1NxWmhaTXJKR1ZJWWtYWnQyQ3JwODh4TmYwRXU0UUtxT1p3Rjh6VWpfczliSEt2ZDRDcExGQzVJN1dSYnhhZ01GVEo5aENnYmdWUzEzbXVDY1k?oc=5",
+      "extracted_universities": [
+        "경희대학교",
+        "한국외국어대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "경희대학교",
+          "matched": true,
+          "candidate_regions": [
+            "서울"
+          ],
+          "region_resolution": "unique_verified_location"
+        },
+        {
+          "name": "한국외국어대학교",
+          "matched": true,
+          "candidate_regions": [
+            "경기도",
+            "서울"
+          ],
+          "region_resolution": "campus_candidates"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "경희대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        },
+        {
+          "name": "한국외국어대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [
+        "기사에 여러 대학 등장"
+      ],
+      "classified": true,
+      "result": [
+        "경기도",
         "서울"
       ],
       "ambiguous_names": [],
@@ -1418,6 +1853,42 @@
       "conflicting_region_evidence": []
     },
     {
+      "id": "d9d72e9f132f74e4396ad060",
+      "title": "경희대서 주민등록번호 등 개인정보 유출 사고…“홈페이지 등 통해 접근”",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sQ1AwNHM5aV9HTllaRVFFdUV5QWlqdnc4Y2N5SVRMaG85eWtENUxmNFN0Z09RV3lHNzdMZW5CQ0ZUZXdtTmVmSzQ0X2l6b1laLUNiMXFndEpXaDA?oc=5",
+      "extracted_universities": [
+        "경희대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "경희대학교",
+          "matched": true,
+          "candidate_regions": [
+            "서울"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "경희대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "서울"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
       "id": "ccff3d7bd7b0497491f807bd",
       "title": "고려대 이어 서울대·연세대도 학생총회 추진…‘조희대 탄핵’ 대학가 집단 대응 확산",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wVzJPWVBDRWNlSkVQbjJpS0lmTHZsTjRHeWpFU1ZEanQzdXFxNEo1dG5rMVZkOHFFVUxJRDVPWThweGJpdkFOdndqb3JSMFV0VXNxTUtBc1NrQdIBX0FVX3lxTE10bVdKQUFzc1dGYm1WcWJCN1N6VnhGaVNzaU15dmMtMGhrUDduY1k3MnVkYXQtQmxCanJ4VmpmVHZDZWNGdThPa3VnTDVXXzRETGQ5aHYtRHV5S00zZlpR?oc=5",
@@ -1492,6 +1963,78 @@
       "conflicting_region_evidence": []
     },
     {
+      "id": "613ccf75547820e3ebc8c8a5",
+      "title": "경희대 포털·인포21 개인정보 유출…주민등록번호·외국인등록번호도 유출 항목에",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0Uy13T3liTUNCZ0ozeXliNm5uUDdZN2ZDcEowLTMyNElUV1g2YWs2M2gwanhldllNRlQ2UU1nUjduaXAtNVFrSGh2UWh5WGZYeEppdkJKMnJtTERiLVhmSWUyWlhzcy13NG1XVA?oc=5",
+      "extracted_universities": [
+        "경희대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "경희대학교",
+          "matched": true,
+          "candidate_regions": [
+            "서울"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "경희대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "서울"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
+      "id": "d2dc770b392a4a8c5d65d26e",
+      "title": "경희대서 개인정보 유출 사고...재학생·졸업생 등 피해",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBEOXVQeTI0QU9SdWdESWVLaG8tUEV4MUVTNE56S3J1b2tjLXNhd2ZuSEs0eEdMWG05VzVsUzFzZkZpMFQ5WDE4WmhFY3ZWMGdqRUh3dHMxaWJDb0xZekE?oc=5",
+      "extracted_universities": [
+        "경희대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "경희대학교",
+          "matched": true,
+          "candidate_regions": [
+            "서울"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "경희대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "서울"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
       "id": "3dbcc82304dc345dea587833",
       "title": "클로징",
       "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900152&plink=RSSLINK&cooper=RSSREADER",
@@ -1532,9 +2075,65 @@
       "conflicting_region_evidence": []
     },
     {
+      "id": "1a1a88a9cfd4ff6a4d464007",
+      "title": "경희대서 개인정보 유출 사고…졸업생·유학생까지 피해",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hY2IyNmxIV3VnSVlqVlhZWWxnd1hWMWl0d2o1ZjFlV2tEUXFvVmNzZUhCaURucVFna3RCUmFPdUhIM2Z5TklVVGFqWktQSzdkbFEwQTdWOHpKX2l5TWxuQdIBYEFVX3lxTE1hY2IyNmxIV3VnSVlqVlhZWWxnd1hWMWl0d2o1ZjFlV2tEUXFvVmNzZUhCaURucVFna3RCUmFPdUhIM2Z5TklVVGFqWktQSzdkbFEwQTdWOHpKX2l5TWxuQQ?oc=5",
+      "extracted_universities": [
+        "경희대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "경희대학교",
+          "matched": true,
+          "candidate_regions": [
+            "서울"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "경희대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "서울"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
       "id": "f82182f24edbe0fd20dc443d",
       "title": "동대문구 3개 대학 총학생회, 조희대 탄핵소추 공동대응 추진",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wZmNnQ0JsNFRLNHRkZk55QU5HZFJsejBHM29JV0NYd1pFNzNJTWZyb1BSbkU3NmM4S3ZiVXRfUTh3SGZXYjRxdDZjSWdiMGE1N3lLVmM1Zk1vZ2ZjRXBwY9IBYEFVX3lxTE0wZmNnQ0JsNFRLNHRkZk55QU5HZFJsejBHM29JV0NYd1pFNzNJTWZyb1BSbkU3NmM4S3ZiVXRfUTh3SGZXYjRxdDZjSWdiMGE1N3lLVmM1Zk1vZ2ZjRXBwYw?oc=5",
+      "extracted_universities": [],
+      "directory_matches": [],
+      "campus_checks": [],
+      "failure_reasons": [],
+      "review_reasons": [
+        "대학명 인식 실패"
+      ],
+      "classified": true,
+      "result": [
+        "서울"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
+      "id": "817fc62a5469ea3571b30263",
+      "title": "동대문구 3개 대학 총학생회, 조희대 탄핵소추 공동대응 추진",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56YjFWTmJ4NHRxdl9nWVV0b0hfYXI0anZSaWtLR0dYeDZnUDlrSkJ3MXg1YVlBd3h3bGNZaHJfZ2UxcUozV20xb0ljajFKdG1VWFpQRXVULWVac2PSAWBBVV95cUxNMGZjZ0NCbDRUSzR0ZGZOeUFOR2RSbHowRzNvSVdDWHdaRTczSU1mcm9QUm5FNzZjOEt2YlV0X1E4d0hmV2I0cXQ2Y0lnYjBhNTd5S1ZjNWZNb2dmY0VwcGM?oc=5",
       "extracted_universities": [],
       "directory_matches": [],
       "campus_checks": [],
@@ -1751,6 +2350,42 @@
       "conflicting_region_evidence": []
     },
     {
+      "id": "b4541525e41e1f784fc156d1",
+      "title": "국립목포대 AI부트캠프사업단, 해남군 농업인 대상 AI 활용 역량 강화 교육 실시",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBQdzZzbmQ3Qjl4ZVJMUG5Cd012ZFZOd1kwLVVxSEUwd3JLaWR5MGFLOWoyUEZ1OGxacmg1S2YzUThZM1FDb0V3QkpaUVVUQQ?oc=5",
+      "extracted_universities": [
+        "국립목포대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "국립목포대학교",
+          "matched": true,
+          "candidate_regions": [
+            "전남"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "국립목포대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "전남"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
       "id": "3b4723f3fec1607edbcd1727",
       "title": "[포토뉴스] 계명대 동계 국외봉사단 “다녀오겠습니다”",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB6bmlMTlkwOGhacXhaS25hdkFwRTN3dEFqbkQzVnZ2TUZVdThyUTFlbmttVVJLNEN2M3VycEc0VmdwVU1BRi1ZeWtSaFd4dG1kV3VPbWViWkl2LUVMUG5EWnBZM0hKYTRraE9F?oc=5",
@@ -1830,6 +2465,42 @@
       "additional_confirmation_names": [
         "산업과학대학"
       ],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
+      "id": "ddd74685d3822068618c8467",
+      "title": "경희대서 개인정보 유출 사고 발생…주민등록번호도 포함",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TdFR0a2ZnMFNPSi1OeEdmS0R6U2dpMDRvUEkxcHZxUkI2YUZmLW81N3BjaHM4dkZLV1UwcXpDWFRVbnp2TXFVVG5EcFRGOFZwTWpzdVlJWUJKM3RmY1pzUdIBeEFVX3lxTE83ZWJjRmtOUGpPZ2V6eXUtRk5kX1d3RVRrNUoxTk9GMzh6LTVpSXVqM1BoeFRZUThwbTB0Sy1yZEVuejg0TTBnSm9faFQzdl80d2VrNUREVFhqWkFNdVB0ZFRkNnB3Mm40LXpWT0tTQkhnVzFsYVUxVA?oc=5",
+      "extracted_universities": [
+        "경희대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "경희대학교",
+          "matched": true,
+          "candidate_regions": [
+            "서울"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "경희대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "서울"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
       "background_universities": [],
       "conflicting_region_evidence": []
     },
@@ -2574,6 +3245,42 @@
       "conflicting_region_evidence": []
     },
     {
+      "id": "e0357942809a38a3d99c8ae4",
+      "title": "경희사이버대 한국어문화학부, 이주 배경 청소년 한국어교육 현장 실습 확대",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnVVltR1hXcWcyX19rX3c4Z2lfY3VkOUl6cGVmTjd4ck9tNjR3R0NYU0ZIeG1UUDJWVnlFbmtfako5a0FFNFU4RWhNWXB0ZG96bE9SZmZtMFE2MjRSNzJZRGVmd0VhbnRfSXc?oc=5",
+      "extracted_universities": [
+        "경희사이버대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "경희사이버대학교",
+          "matched": true,
+          "candidate_regions": [
+            "서울"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "경희사이버대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "서울"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
       "id": "8c1b749132d171d8d46237cb",
       "title": "고려대 이어 서울대·연세대도…'대법원장 탄핵 규탄' 학생총회 제안",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5lTXBlZzNJYTBySzhMaEM1bkItX0RVbEZoMjlMVlg3ZFlzZzBHdVhKaEowZFY4WFlTWmRSYjBoeDBsdU5Kd3ptaXRXYVNMX1JOT3RVSVFCa2pJcjM3bXpMOGNKOFJwdk9pblUw0gFwQVVfeXFMT0xRWmxGWERWVDVBMHVMYWFYOWpiTi1PZHBVMXlDU3VRTDRMYTQ2ZkR0RmxXbkdVWWUwVENYSHJiTUxqSUNhVXF2OHpjWDByMGllcWxQT1NxR2ROMEgtTzUwaEdZRm5SYlhscGpFNGVhaQ?oc=5",
@@ -2787,6 +3494,78 @@
         "서울",
         "세종",
         "인천"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
+      "id": "7e88e46b3a1051d82d1a09a7",
+      "title": "전동현 교수 신진과학자상 수상…국립군산대학교 생명과학과 연구 성과",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1KZnZjeEVHVVhvOHFTRG50NldUblNHM3RDLTRZbEd0dEItOHZMRHY4WEpYdnhvZ0JVREJnQVg3ZnI2UWR6MmZuaGg0VnJPN2c2ZDM4VDlPRVpfNVk3T3c?oc=5",
+      "extracted_universities": [
+        "국립군산대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "국립군산대학교",
+          "matched": true,
+          "candidate_regions": [
+            "전북"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "국립군산대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "전북"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
+      "id": "4b820219860d77da3b451468",
+      "title": "박홍근 기획예산처 장관, 순천대 의대 설립 지원 약속…지역의료·균형발전 힘 싣는다",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFByV1BQTVQ5X0VwS3RhN1drUEVGVnFRRFpRMkRNWWdTSXpYSE5LQy1DX09OamF4X20yTVF4bHJoSi1yb0NLMzJZR3psQW1KZmVPMEhVOE81OWtEVFAtZXlzanNmM1p2MUhWenIxZnFTcw?oc=5",
+      "extracted_universities": [
+        "국립순천대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "국립순천대학교",
+          "matched": true,
+          "candidate_regions": [
+            "전남"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "국립순천대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "전남"
       ],
       "ambiguous_names": [],
       "additional_confirmation_names": [],
@@ -3067,6 +3846,42 @@
       "conflicting_region_evidence": []
     },
     {
+      "id": "286c8f54294d5ecbf19594c8",
+      "title": "박홍근 \"순천대 의대, 지역의료·지방소멸 해법 되도록 지원\"(종합)",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UeUZTdU9ERUZWYnB4TGpvUjVRSVp5ZWFjMThwZTJIMVQ1QzUtYVhyVG5PTnlnTHp3ZWVXenF6amg0WW9BTXBqYTBJTjJuYmpyU2tvTm9qRGplSVHSAWBBVV95cUxNcXJPcEE2NmlhY3lkdVhfVFNmaTJfRks2Y1VNMno0NHhXbWkyeGl1U09OeGJuUGEwTUhyNDZRa2F1VDRWQTVlNU5sUXdRSFRFT1c1aTBTQ1VtdUthX0VhUlE?oc=5",
+      "extracted_universities": [
+        "국립순천대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "국립순천대학교",
+          "matched": true,
+          "candidate_regions": [
+            "전남"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "국립순천대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "전남"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
       "id": "4b0d99191ff6aa94cd39c545",
       "title": "하남시 노인대학, 배움에 나이 없다… 어르신 493명 수료",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4tYWk1U1pLMVlJeHYxUmRVWmd4N3I1SVFPSDJBY2JfTU8tanhzbUs2LS1vUktESTBxMzg4ZG1pUEdBR0EtZjc5ZG9hZUhQc085eXU4VjJSN3RPN2J1dFF0MzFjcjQ2MU1faFlN?oc=5",
@@ -3208,6 +4023,42 @@
       "classified": true,
       "result": [
         "서울"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
+      "id": "2c5f0c50cde1f9bab539243f",
+      "title": "국립한밭대, 학생종합경력관리시스템 기능 통합 구축 완료",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE85cXh3UjRvUm1Yc3RQazI0Nm1OZGRjaUljLXdmQkFqeWFZSklMODlhTHg1TGszUGYzdjREUlRvTzFWZHhwR05BVTlMYTdnOHY3TjNnbllmZ2c?oc=5",
+      "extracted_universities": [
+        "국립한밭대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "국립한밭대학교",
+          "matched": true,
+          "candidate_regions": [
+            "대전"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "국립한밭대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "대전"
       ],
       "ambiguous_names": [],
       "additional_confirmation_names": [],
@@ -3795,6 +4646,42 @@
       "conflicting_region_evidence": []
     },
     {
+      "id": "912ef1bb3cc23ee74abc932f",
+      "title": "12개국 산학연 166명 송도 집결...인하대, 아태·유럽 해상풍력 연구망 넓혔다",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zcEdUMUt5TUhmUFNmeGVBcUpCdkJKY29pOE9pZUpXdGE1a1h6ZF9SVUtzZUlScWlPSS1SS2Q3b1YyUkVJVHJWYWl0MVRWMkl2bXZjTElJRGlaY2Q2eEY5Ump1UFpEMmNzYlpDRdIBcEFVX3lxTE42a3ZyUjVzQkwyYUpmekJIVU9GbXgtc19xQUlIdUdjdDZUOURoeFRUOUZwSjZ1WEVCS1RONDRQcS1JRk95WllCUUdxNzVheE5fbEtRNlRiUURsYldHckFJTDVUV3UyaUdKc1lFc01tdTc?oc=5",
+      "extracted_universities": [
+        "인하대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "인하대학교",
+          "matched": true,
+          "candidate_regions": [
+            "인천"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "인하대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "인천"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
       "id": "78c06113869cbc49222b7b7a",
       "title": "정준현 단국대 법대 교수 모친상",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oZnQzNEVfVGRKNnNfNHhZMFFzN3ZoWjV5VmFlMEtCcUkyV1AwUklmWXNZZ2lIekRpUUZfai1YcVViQ0xtbzF3WVdtQlNpczFPSE5OWWk0UFZYVDdnRTFVRXZOQkpUYjBXbGlDaWVn0gFyQVVfeXFMTWkwaG5MaWVwZnFiSnd4Uk9WbUNnNDRvVElVakhON191dm1fX2piVGJVdGoyNU5VblRzZWVFV1BNX1ByNzdzNGhTV09VbUZ0bWFZaTM2ODZPajlvM0xXMFRyN3oxbmVSRU56dFdVTG1hdEJB?oc=5",
@@ -3869,6 +4756,98 @@
       "additional_confirmation_names": [],
       "background_universities": [],
       "conflicting_region_evidence": []
+    },
+    {
+      "id": "0f3185c9ad00c97a3eacfcbc",
+      "title": "박홍근, 광주 군공항·순천대·나로우주센터 방문…재정지원 약속",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9jWENiYTNIXzgwNXIzUFlFaVdfQlhiNmxqVzFSV2ZKc1RNMmZtY0Z6VHBGU2ZuRThHYjY3Q1pjb0cxeTk5YkZXdVAxd3pzNXZuUU1sU25QQmhaTXhJdnJob3VJdVhrWGlYa0VKX1VXNHlDV3kyZEZPYdIBeEFVX3lxTE9jWENiYTNIXzgwNXIzUFlFaVdfQlhiNmxqVzFSV2ZKc1RNMmZtY0Z6VHBGU2ZuRThHYjY3Q1pjb0cxeTk5YkZXdVAxd3pzNXZuUU1sU25QQmhaTXhJdnJob3VJdVhrWGlYa0VKX1VXNHlDV3kyZEZPYQ?oc=5",
+      "extracted_universities": [
+        "국립순천대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "국립순천대학교",
+          "matched": true,
+          "candidate_regions": [
+            "전남"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "국립순천대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [
+        "대학 소재지와 기사 지역 불일치"
+      ],
+      "classified": true,
+      "result": [
+        "전남"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": [
+        {
+          "region": "광주",
+          "text": "광주",
+          "method": "title_region",
+          "role": "article_context",
+          "location_universities": []
+        }
+      ]
+    },
+    {
+      "id": "7d1f8d19d87555444fa92b4f",
+      "title": "광주 반도체 산단·순천대 의대 신설 속도…박홍근 \"재정지원 약속\"",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE15eWRVWUFjSEtDR3hMalBja3A1dUZ4R2FEbGpfVGFzOG9QcnJ0LWNmUlozMzBFa29WNUN2NUh0dER1UTlnUzRmQV9ZRVJEeldlbllYMXJ1LXNtcHo1?oc=5",
+      "extracted_universities": [
+        "국립순천대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "국립순천대학교",
+          "matched": true,
+          "candidate_regions": [
+            "전남"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "국립순천대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [
+        "대학 소재지와 기사 지역 불일치"
+      ],
+      "classified": true,
+      "result": [
+        "전남"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": [
+        {
+          "region": "광주",
+          "text": "광주",
+          "method": "title_region",
+          "role": "article_context",
+          "location_universities": []
+        }
+      ]
     },
     {
       "id": "82b063586962f116dd690390",
@@ -4587,6 +5566,42 @@
       "conflicting_region_evidence": []
     },
     {
+      "id": "1466d94b51d17ea0b30d1efe",
+      "title": "국립한밭대, ‘학생종합경력관리시스템’ 기능 통합 구축",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0yb1RVZUN2YjNpM0FvbWYzUXBoVmJSMUVwdnRuTHZWdDMwSmNZLXhURERGQ2R5d2FCQTlRb2ZHd2s2Z0pDSWJxUVlBSGozalNHaFZBdjBDc1pvdUhFY19HSk9NZkMzYVVoLThvSA?oc=5",
+      "extracted_universities": [
+        "국립한밭대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "국립한밭대학교",
+          "matched": true,
+          "candidate_regions": [
+            "대전"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "국립한밭대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "대전"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
       "id": "ab3e75687f78d557bf041f0f",
       "title": "인제대 간호대학 부산백병원 동문회, 모교에 발전기금 1500만원 전달",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1jbWpZM0NJSDhGYndRaHB5eEU3M21XYzZPdm1feGFTNnR5ek9NYndCeWZYT1FfZ0ZSYUl5MG9LZGV0Wjh6YlRvSGtTZEJ6SXJSWVljODJsalFucUtnWmlTUUQyT015SzNLQVow?oc=5",
@@ -4701,6 +5716,42 @@
       "classified": true,
       "result": [
         "전북"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
+      "id": "a71c3f29a28bd2cf5d288d91",
+      "title": "한밭대 교육성과센터 학생종합경력관리시스템 기능 통합 구축 완료.. '진단부터 진로설계까지 한 곳에서'",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1HX0ltMmNTTmpPQzJxM25QaE9WWVFCUXdLdnhjd1ozNVFBbWJsajFPVlM1V1duTWFNSHhRZlFlZ0R0T0pnUExvWmxtZXZqTnYwWVpBdm9Ha25xODJDc2Q2S3RReVlGMHNWRXJ4Vw?oc=5",
+      "extracted_universities": [
+        "국립한밭대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "국립한밭대학교",
+          "matched": true,
+          "candidate_regions": [
+            "대전"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "국립한밭대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "대전"
       ],
       "ambiguous_names": [],
       "additional_confirmation_names": [],
@@ -5595,6 +6646,42 @@
       "conflicting_region_evidence": []
     },
     {
+      "id": "bc61e20d4ffc234da5da1c94",
+      "title": "국립한밭대, 학생 경력관리시스템 통합 구축",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBBUnJNVUNmREFEeERIbDdnTDdNZnI4NjZndnkxcFdrVkIyNms3YVVhLWFqQnFoU3RpU29SeERyM1VlNFRpZy1pNzZETEgzUFJtUkZTSkEtVmJJUkhjYWlfZXhPQ0swS3ZVOEVGS3l5V19FZw?oc=5",
+      "extracted_universities": [
+        "국립한밭대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "국립한밭대학교",
+          "matched": true,
+          "candidate_regions": [
+            "대전"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "국립한밭대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "대전"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
       "id": "5bb21ce82c9dc2491bbce1b8",
       "title": "포항시청 솔라갤러리에 한동대 학생들 지역혁신 아이디어 전시",
       "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFAycUNhMGd5Y0pobmNGU21IVTF3YlBZNTByRkc4VXlqQWQ5M0Q3ZVQ0THdMM3JGUmZSRmF5LXBDcEthRTA?oc=5",
@@ -5801,6 +6888,42 @@
       "classified": true,
       "result": [
         "강원"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
+      "id": "fd28b069ecee0b91983077ec",
+      "title": "인천대 연구실서 화재…대학원생 1명 화상",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yYmtmRkRYaHVNQnkzODYtM2N6NEx1R2xXRnZ6YWVvbXZEYl9kV2l0UVJCVjZVNU1RVW9KeWpkcU5fQjNKWE0xU2c3RmMxcW1yOWdTbDdGcmNjQlU?oc=5",
+      "extracted_universities": [
+        "인천대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "인천대학교",
+          "matched": true,
+          "candidate_regions": [
+            "인천"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "인천대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "인천"
       ],
       "ambiguous_names": [],
       "additional_confirmation_names": [],
@@ -6354,6 +7477,42 @@
       "classified": true,
       "result": [
         "광주"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
+      "id": "57bceb5c24d7c08dd6807664",
+      "title": "춘해보건대, 동남권 AI·DX 혁신협의체 워크숍 개최…참여 대학 성과 점검",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5EUHRfdmZRODRZTl9MYXliNUVBSWs5ZDFVdlJ2U3Z0QVRyanR3OEwwWmhfbEU4bXhSeWN0T3NlV2tqUjNNbXd2aEtKRXFfYlB3eTFqMWoxVGpvU0xsSGRVdDMyMElfQQ?oc=5",
+      "extracted_universities": [
+        "춘해보건대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "춘해보건대학교",
+          "matched": true,
+          "candidate_regions": [
+            "울산"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "춘해보건대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "울산"
       ],
       "ambiguous_names": [],
       "additional_confirmation_names": [],
@@ -7773,6 +8932,42 @@
       "conflicting_region_evidence": []
     },
     {
+      "id": "3687e7cb33ce09654c07c741",
+      "title": "유승민 딸 유담 인천대 교수 임용 유지 '후폭풍'··· 학내 투쟁도 예고",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9fdThaTzg5dnF4YXJmOEVkVzNwVDRqV2ZvX1UxMWVXVlhXMTV0cnl1OWJXbF9Ma194blVZYTFlTmNVcGF6VFpHeTBabEtjdTZBMVFkaGdSZ0lzWVlRS2hoejN1a1EyRmZ0bU5PajNNSWg?oc=5",
+      "extracted_universities": [
+        "인천대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "인천대학교",
+          "matched": true,
+          "candidate_regions": [
+            "인천"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "인천대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "인천"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
       "id": "914abe8b4a5b43ada19d08a8",
       "title": "캠퍼스 열고 재능 나눴다… 서울시립대, 지역 청소년 43명 진로 멘토링",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8za2E4bENqZmxnRG1jSDl0bWZZbFNXSjZScEZyRHQ1Z21EZm9yYWlGYXBCZU5RLTdzTFBGLXVLV2dQZ0lxMkw0cXJfcU5ReVpVTGkzNWR3bVNMUQ?oc=5",
@@ -8401,6 +9596,42 @@
       "classified": true,
       "result": [
         "강원"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
+      "id": "85f7fcdfa266cf5f9258cf61",
+      "title": "국립군산대 앵커사업단 6개 대학 공동 성과공유회 개최..지역산업 연계 산학협력 모델 초광역 확산 추진",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzOVZfeFR2a3pEZndUcTM3MmVTRWgwN29LTXZSeVNvTVFwZ1hxcUlfY2pNLUFBZUJFZ0dhWk45NWxBUEFhTGxDMDVoYUhIZDFDZDVwMnRPQ21wOWVuTExwaUxXVUhnTHhMZnZUOA?oc=5",
+      "extracted_universities": [
+        "국립군산대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "국립군산대학교",
+          "matched": true,
+          "candidate_regions": [
+            "전북"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "국립군산대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "전북"
       ],
       "ambiguous_names": [],
       "additional_confirmation_names": [],
@@ -9051,6 +10282,42 @@
       "conflicting_region_evidence": []
     },
     {
+      "id": "7848c993fbb4a76de95821a6",
+      "title": "춘해보건대 간호학부, ‘카데바 실습’ 교육 진행",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBXZEdYU21aUmxTSThtbGs5cW9SZ1E1UVo0RllxNGdCTW5VaEtrWjc3dWgwRmU1SGU1UDBMNUlHV0lvZmU0T3VVdkZSZmM1T19rMWJNc2QxWXJlSThyZm5hWWhhNWUyQm1EVFFFV3ZObE50SlVO?oc=5",
+      "extracted_universities": [
+        "춘해보건대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "춘해보건대학교",
+          "matched": true,
+          "candidate_regions": [
+            "울산"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "춘해보건대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "울산"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
       "id": "1f79fc6ee1174a32b24189be",
       "title": "강동대 글로벌교육원, ‘충북 앵커’ 기반 캄보디아 유학생 유치 본격화",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE92LWc0bi12a0doMVl6NElmYUVLZUluUllRLXFoTHdzNkd2blgzb0N3RXhqckNmZXBPMHhvM0tVNnNna1hrcWt1V1Vfdy13SEM5bnRTSWpqUjF0TlVUeWNuN2FvYUktdw?oc=5",
@@ -9361,6 +10628,42 @@
       "conflicting_region_evidence": []
     },
     {
+      "id": "a9b8e78f07afb7d426d30250",
+      "title": "건양사이버대, 신·편입생 2078명 ‘역대 최다’…2031 비전 공개",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5JM1BsR29IYWU1V0VuZzhwM0lBZzM4THR2QVo1OU9YNjNaUkgxeFdUclBZUERCVWdlak9ydXNmWUdtTUNuOUUwVkNBUE53dlN4QTJJb0lNdmk0U0IwamZEN1ZxR0tyYWwxZTU1UHVB?oc=5",
+      "extracted_universities": [
+        "건양사이버대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "건양사이버대학교",
+          "matched": true,
+          "candidate_regions": [
+            "대전"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "건양사이버대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "대전"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
       "id": "8760c71fa3348816ae708ad7",
       "title": "지역 인재 육성부터 정착까지… 경남교육청·경남 5개 대학 맞손",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Bc3lRa2FRWnItRHN3djdUQXRiaWVQYUNLZU9mTUptWms5bWVxaHFvWHFRdlN6ZnBPWVRGY3gyaGc3aGd2STlMYWNIYTJSRFcyVzg1WmoyeUZZSDFDMTY5NUx3X25mQW5GYmNkT3JUQ0t6RWNNanpF?oc=5",
@@ -9420,6 +10723,42 @@
       "campus_checks": [
         {
           "name": "부산외국어대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "부산"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
+      "id": "7cea2a6f2cd10ed78ebc5c37",
+      "title": "경남정보대, 사랑의 김장 나누기",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MZmhmbUo2R00zcGNKYzc4LWtHQWZMQVQweXFxUGhSd1BlWUMxbkxwUUNYQTFuTXprR3ZkWDNzRUlyaUE2bzg5RDdGeXlpQzdYM05ZbFNYZHM5bm_SAWBBVV95cUxNY19VOHRqTDBGMGFYcks2TUtTcjVVMm9zQW1yQjlUcnFNdGh5QTJxUllOM2JkbTIxR1lJR1QxRlZGRFF0Q3BaQnlmMXJYeTRGOElEYnFBbnM3N2xMUk5YZ1g?oc=5",
+      "extracted_universities": [
+        "경남정보대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "경남정보대학교",
+          "matched": true,
+          "candidate_regions": [
+            "부산"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "경남정보대학교",
           "campuses": [],
           "status": "not_specified",
           "confirmed": false
@@ -10010,6 +11349,42 @@
       "conflicting_region_evidence": []
     },
     {
+      "id": "db0f74725f27f7626c459032",
+      "title": "백제예술대학교 실용음악과, 정기공연 ‘가위’ 개최!",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GUHNKYTlOQ1dYS3VrRlRWeXkya05NVlE3OFJGQlN5cXIyWklhMDU1cHJOZHdGem9mWTVVc0RPRlluS3NoSmxEQjRTS1dlSDVXTHpjeldvZXhvZ3FDVFRBTUlMNFU3MjM3dnVv?oc=5",
+      "extracted_universities": [
+        "백제예술대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "백제예술대학교",
+          "matched": true,
+          "candidate_regions": [
+            "전북"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "백제예술대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "전북"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
       "id": "36cd4b2f627c35803554d4c9",
       "title": "경남교육청, 지역대학 공동업무협약",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCYVZuX1ZOT2MwXzFsY3g3LW83MGZReFVnUjIwZEt2TWVwNENySVpKT0pQRWxsTTdxVVlqdHh1Y0RORzl3NU1EZzFXX0h3djU1dWZadjdMa2h2Rk5kZk1qMtIBeEFVX3lxTE80SGlrZDdUTFppU3VsQzJNOHA4NmZVZ2liS25fcENFZXpLbnl6b2doVER2eXczcEZROG1JYWIwZXZEU0tuU2ZpWVdtYnFTX3NtQXFKZ01XWTlkcmFMYzVlQk5BOFF4NVlGbWxHMzlBclI4RHNtQWZCdg?oc=5",
@@ -10023,6 +11398,42 @@
       "classified": true,
       "result": [
         "경남"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
+      "id": "f0dd25d66b345c5f93b5e26b",
+      "title": "국립군산대, 6개 대학과 초광역 산학협력 모델 확산 추진",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE53RHpNUU1DcmZQaUVfUTZaV0piMmplR2JSRWIyVGVYOTFsR0IyeTFRcWVocWo1czdYLWFOeGlWM2tQQVFpNFJJdk9BSzM0WlNUNUpsVFpYQWRkOGZfZ21seEhEVm9QWkN1VFE?oc=5",
+      "extracted_universities": [
+        "국립군산대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "국립군산대학교",
+          "matched": true,
+          "candidate_regions": [
+            "전북"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "국립군산대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "전북"
       ],
       "ambiguous_names": [],
       "additional_confirmation_names": [],
@@ -10059,6 +11470,42 @@
       "classified": true,
       "result": [
         "전남"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
+      "id": "ed8745e530cc1d8af3910804",
+      "title": "건양사이버대 \"신·편입생 2078명 역대 최다\"...비전 2031 선포",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KdzlJR2htZzVwRl8xWG13cTZXLV84S3FlLVppZ1hVWk5uNVhFZF9HWG1maXBqcEFwMjJWenRUR2thVnBZdjA5elNvUHlZbFIxVzdWZGdOcTl0d0g1cnVtaVlYd0ZCVE0?oc=5",
+      "extracted_universities": [
+        "건양사이버대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "건양사이버대학교",
+          "matched": true,
+          "candidate_regions": [
+            "대전"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "건양사이버대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "대전"
       ],
       "ambiguous_names": [],
       "additional_confirmation_names": [],
@@ -10240,6 +11687,42 @@
       "classified": true,
       "result": [
         "충남"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
+      "id": "e8c39635e57d131492fed2d9",
+      "title": "국립한국해양대·부산시, 해양 AI·AX 산업 육성 연계·협력 간담회 개최",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5mMXE0WHF3blJzWGx0NUpGc2xOWFA1RnVreEpCQkUwN2FIc1JZc3ByZlk4bFQ5OFUtMlI4RXZoc05iZDFycWo0OWNhUWZLXzBNQWN2M2hHWk9QTm1lMUpTZHlCUEZHVFdNWXoyZGRRNGhQcHdt?oc=5",
+      "extracted_universities": [
+        "국립한국해양대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "국립한국해양대학교",
+          "matched": true,
+          "candidate_regions": [
+            "부산"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "국립한국해양대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "부산"
       ],
       "ambiguous_names": [],
       "additional_confirmation_names": [],
@@ -10527,6 +12010,42 @@
       "classified": true,
       "result": [
         "경북"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
+      "id": "99efdf5fb63f3f6e20b20361",
+      "title": "국립한국해양대 심도식 교수팀, 한국기계가공학회서 3인 동시 수상 쾌거",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE90Vk52cEJHT0d2UnBLeE1QNVd5clAtVS11TmZKbUhHMXVVX29NTlg5azJTeENnLVFSMkZHaVVuRmZRY2NGQTdNNlo4ZEZQMEVLOFNzRHAwb1FPTFE1TVA3Um9ueTNxa3F6bUUxdmduTWdFbUJKWVREOQ?oc=5",
+      "extracted_universities": [
+        "국립한국해양대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "국립한국해양대학교",
+          "matched": true,
+          "candidate_regions": [
+            "부산"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "국립한국해양대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "부산"
       ],
       "ambiguous_names": [],
       "additional_confirmation_names": [],
@@ -10856,6 +12375,42 @@
       "conflicting_region_evidence": []
     },
     {
+      "id": "6c5c81c2a741b01691a1d2b7",
+      "title": "한밭대, 육군군수사령부와 국방 분야 협력",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5wXy11T1RYR0NnX0lQY2cxV0YtRmVDV09rX1FycVFBZjFGOS0xMURiWTl1U2xsXzB0MkN0TjhwWHpBenhETFIxX3JEUGF3VUxEVjhTX19acWZvQ2J4S0swZ1NLUHVzdkZNbDdN?oc=5",
+      "extracted_universities": [
+        "국립한밭대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "국립한밭대학교",
+          "matched": true,
+          "candidate_regions": [
+            "대전"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "국립한밭대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "대전"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
       "id": "1e53be436330de88ad230541",
       "title": "사물인터넷 혁신융합대학사업단, IoT·AI 경진대회 8개 팀 시상",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBQalNZLWkwYXFTeUNKMzJ0U1J4RnJCVXJ6M1VoYXl0ZjJHcXV2X0VwUzZHRVNQRG5YOTJZY014VlI0TEVKR0w5bTFFeUR5LXZyLWt1Z1ZUWHJybFVMeGVN?oc=5",
@@ -10988,6 +12543,42 @@
       "conflicting_region_evidence": []
     },
     {
+      "id": "8e301e19512039fb9496ca21",
+      "title": "인하대, 이차전지 업종전환 기업 지원··· '지·산·학·연·관 산학협력포럼' 개최",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84TjRWZjdKX0p3M1ppU2dLdy1scjRveU55Sl9WVnZpeWlwUXg0ZXZVc1MyV2NOT2hvMDdVR000a25mNmRSWk1PTDFleC16VHhqZ3JxUnNnaWVEUXZ6VjNsbUwtR0x3UGwzMFltdnRNXy0?oc=5",
+      "extracted_universities": [
+        "인하대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "인하대학교",
+          "matched": true,
+          "candidate_regions": [
+            "인천"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "인하대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "인천"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
       "id": "c36a748638066c57e29b7e3b",
       "title": "혜전대, 치과기공사 국가시험 응시자 전원 합격…5년 연속 100%",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9BSXBob2stV0UzajZSdjJ1SjR1OTY0bnVibl9QUUt5SktaeklPMmJfcENzNHk0bTJpSWNwVklXSHRCU05tSU1CVE45T0xITnNCN2kxaFRnRXNzdDdvOHpla3d6SVFtdw?oc=5",
@@ -11103,6 +12694,44 @@
       "additional_confirmation_names": [
         "건강대학"
       ],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
+      "id": "a0ec4d9d801d5d1264f99f53",
+      "title": "건양대, ‘바이오헬스 임상 AI 실전 챌린지’서 대상·최우수상 수상",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB6cE03bVFDd1RoM0RYRUdWTklSdXpnZ1ZOeWJteHI2RHBGOElKM0E4NTF5ZktnQ3BmcEQ5c3RLR1puSnhyUWpXamZVZUlqN3NZZVZETG5ldzU5Mkw4ZF9PcElTclJoQlk?oc=5",
+      "extracted_universities": [
+        "건양대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "건양대학교",
+          "matched": true,
+          "candidate_regions": [
+            "대전",
+            "충남"
+          ],
+          "region_resolution": "campus_candidates"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "건양대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "대전",
+        "충남"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
       "background_universities": [],
       "conflicting_region_evidence": []
     },
@@ -11396,6 +13025,42 @@
       "classified": true,
       "result": [
         "경북"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
+      "id": "ac352d60e84b35cfd49676b2",
+      "title": "이차전지 업종 전환 지원…인하대, 지역 기업 40여곳과 협력 모색",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zZGxuOUxrUUVVVlpBazVVclFUeFFYODBJUjJKaUVZYmpkLVJ1ZmlBTUxIWmRWdUxZYnF1QlRVT1JOTjFHNEgzNlRrV0toZzhGWTJjWm9EM3lCR3hENlY4cXowXzRpZkJLMmxTNW9zRWrSAXRBVV95cUxQVjd1aHJqUGsyZy1IT2RqLUlwX0JCZUl5S0Iwc05TSzVNSFJVakFVSkwxTmx1WTE5eEd6Z0dYYUtNcWdMTUlpcU5HSWhuUWFhX3pwSDFnYUNfZk9yUVNteHM5bmZRYzNURWhMTFFBcnVma2tkcg?oc=5",
+      "extracted_universities": [
+        "인하대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "인하대학교",
+          "matched": true,
+          "candidate_regions": [
+            "인천"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "인하대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "인천"
       ],
       "ambiguous_names": [],
       "additional_confirmation_names": [],
@@ -11892,6 +13557,42 @@
       "conflicting_region_evidence": []
     },
     {
+      "id": "f5396ef26d23504c29156e7d",
+      "title": "춘해보건대, 1·2학년 재학생 대상 카데바 실습 진행…해부학 이해·임상실습 기초역량 강화",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxdWpiZkx0Tl9YWTZYWWk3VW95SHR1ekZ5eVIyTHpjY1lfSWlETTZPNTRDb3FTZzVIUnZwYVlVOEVyQks4SlRZNXo2REwtSk9ObDVmSWpGeFFwaGJIdWlEZGM2a3JhZw?oc=5",
+      "extracted_universities": [
+        "춘해보건대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "춘해보건대학교",
+          "matched": true,
+          "candidate_regions": [
+            "울산"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "춘해보건대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "울산"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
       "id": "4c64bc10039de99514036f0e",
       "title": "충북대-충북연구원, 인문사회 연구거점 구축 협약",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9CVUtmU3c5R0ctYjdqZWJ3MnRTQXBJOG9KdzlXR2xDYXh2X2FuNGstQmVNcWJXOXZYTkJjdG9Pdms2eGpsTTFISFpzSkxkcVJVUlZRTllSTFU5OWN6dEpKOUMyUXVadw?oc=5",
@@ -12167,6 +13868,78 @@
       "conflicting_region_evidence": []
     },
     {
+      "id": "1c1dc8392d651f3d49c2ea52",
+      "title": "인천대 연구실서 실험 중 화재…20대 대학원생 화상",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZQjNxQ2Nvci1mVV92T3JVbXlDVUc1cVFKRnBJREZLVXIwdnQ0WS0wQmQySTNfbFpjVXdpZ3g4bHlwMkFic2NUYklGeXQ5VS1uNGFjU3hvQUljNWdxVXRUT3NQT0duUl9xd2U5Zl9MWQ?oc=5",
+      "extracted_universities": [
+        "인천대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "인천대학교",
+          "matched": true,
+          "candidate_regions": [
+            "인천"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "인천대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "인천"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
+      "id": "e32aafd4a3ed42ab6c5e35d2",
+      "title": "춘해보건대학교 간호학부, 1·2학년 대상 카데바 실습 실시",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBRN0ZlandDaHNnbjlPUVNKNG1uUXEtU1FjQUJ0YTJiSm53WmtTZ2lsRVpmaThwQ2UzR0Z5dU40aXpVR1JkSW9abkZjTEJYN0RwdVZ6a0xlTW5ISmFUTjRlWVdJNldCQTA?oc=5",
+      "extracted_universities": [
+        "춘해보건대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "춘해보건대학교",
+          "matched": true,
+          "candidate_regions": [
+            "울산"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "춘해보건대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "울산"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
       "id": "ab8ee2c68e690d4b0fb72cbf",
       "title": "청운대, 지역산업 맞춤형 평생직업교육 성과 공유",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkZjRjRGl5Z052NWRITXN2MlVjUFcta3hMaFdQOFJ0RklSVXdSRjhKOTFBWTJDODRPSFNtckxyczlGaGtRdWYzM3BUSHhRZERSZ2NUcUVkZGZiMHBXRUZXSHNWUlpZNEkyXzIxb2ctaHVDNknSAXdBVV95cUxOdUVxcUo0RUZaNV9PbGtGUWZkMTlUelVDTC1mQ3FxcGZockszeU1iclB4Q1IyWFc4QTYtNlFPbm9YUEJrRHJGUDM2QkxUanlFTjlJbnhfWDdSYXl2S0ZLQTdIQ3Y0OEpEODY2WlVmYXBQNHRscm5NSQ?oc=5",
@@ -12371,6 +14144,42 @@
       "classified": true,
       "result": [
         "충남"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
+      "id": "91ab8f20dc2a5c857a5600e2",
+      "title": "울산과학기술원, 고교생 80여 명 대상 양자과학 체험 캠프 개최",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1MYWZnWFFwVHdjNGZfLUJzWk5VYm5OdFdYUWpORF9XQkdmSTZUdEpsUGZGT1hjSEUzanZ3a1JsM1ZEYjgtU19SZjI3MHczdlpmWkZ6VUh0Sl9WbEZoMHRzSGdSU1d3d3U4TFZlZGJwYw?oc=5",
+      "extracted_universities": [
+        "울산과학기술원"
+      ],
+      "directory_matches": [
+        {
+          "name": "울산과학기술원",
+          "matched": true,
+          "candidate_regions": [
+            "울산"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "울산과학기술원",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "울산"
       ],
       "ambiguous_names": [],
       "additional_confirmation_names": [],
@@ -15280,6 +17089,42 @@
       "conflicting_region_evidence": []
     },
     {
+      "id": "dd77748da5752a652b3ab5e1",
+      "title": "인천대 연구실서 불…자체 진화 대학원생 화상",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLMzBUYUtXUkc2ekZhS3JQZkRRUHpCZ3NPV0s0b003bGF4ZHpDMU1yNU1JTXBmTVd1MTdZb3JNY1BlZFJRY0NzZ1N2WVphN0hzRWh2SllLQlZfczA?oc=5",
+      "extracted_universities": [
+        "인천대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "인천대학교",
+          "matched": true,
+          "candidate_regions": [
+            "인천"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "인천대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "인천"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
       "id": "630d0eee5eb66dfbefeaecaa",
       "title": "대전시, 충청권 에너지기술공유대학 성과교류회 개최",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93Q3dHbzJVQW5QSW1ORDJ5TlZwdmlCVl80bVBUNlFKMlZRSVdCMEpFMndycXJmWFc1czF1N05xMjgyU2dGREF6WEVNU0VGaHBqOGNfbjcwRlJ2TkdsenVhOWZIdFQwTjY2M1pabzZ5NHM?oc=5",
@@ -17650,6 +19495,53 @@
       "conflicting_region_evidence": []
     },
     {
+      "id": "8c1bdc240e41e30c061c875e",
+      "title": "국립순천대, 2026년 글로컬대학 자문위원회 회의개최 ‘제도 구축 넘어 성과 입증으로’",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5VaTB5Sm5mZnNQMmk2WXhGbWVqTF9uV1prSXh4UEw3M0tvVHlSdXpYV3piMWJPV0lNclhpZVdySFJNTDNNb1N3dmxOcWQ?oc=5",
+      "extracted_universities": [
+        "국립순천대학교",
+        "글로컬대학"
+      ],
+      "directory_matches": [
+        {
+          "name": "국립순천대학교",
+          "matched": true,
+          "candidate_regions": [
+            "전남"
+          ],
+          "region_resolution": "unique_verified_location"
+        },
+        {
+          "name": "글로컬대학",
+          "matched": false,
+          "candidate_regions": [],
+          "region_resolution": "directory_missing"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "국립순천대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [
+        "대학 주소록 미등록"
+      ],
+      "classified": true,
+      "result": [
+        "전남"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [
+        "글로컬대학"
+      ],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
       "id": "ef910cfa4d042bdc384d3c34",
       "title": "전남대 가정교육과 학생팀, ‘2026 예비교사 AI 활용 수업 경진대회’ 대상 수상",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORWxac3Y1ZFJraEQ4S0JPRTJNS3E5cFpIOVdtb1llazdwYXIzVm9oNDJwNWdQNC03d0FoUGZqejh2b3l1aE85US1vbUlQUnd0cEF6dVZSWWItV3RXYjVUQ3BJMzAta0VYdXJuMG5rYkFVT1U3NTN4WkVxeWtWUjdBZkl0dHdHX2RkNnAtNGdOVDlHRXotQzctMQ?oc=5",
@@ -19716,6 +21608,78 @@
       "conflicting_region_evidence": []
     },
     {
+      "id": "f16009725a9d7ad97ba4d90b",
+      "title": "국립한국해양대, 해양문화·북극항로 주제 K-Ocean MOOC 특강 개최",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOcVZwaC1YcGVfbTJHREpsSEs4NnFmNlRpQzl0UnE3aXU2eDNMQ1BYN3JtX2lVLU5kUVliZ0hBMmRQdnZKcWd5UDR3d09yRjhIWl9faXdEWWpHLTkyeEYtaTFLaWNVWl9OS3Bz?oc=5",
+      "extracted_universities": [
+        "국립한국해양대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "국립한국해양대학교",
+          "matched": true,
+          "candidate_regions": [
+            "부산"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "국립한국해양대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "부산"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
+      "id": "174093c38b141a4409457eb9",
+      "title": "국립한밭대-육군군수사령부, 국방 분야 협력 R&D 공동추진 방안 모색",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jVm4yZmFTVEFMcjlXM2Z6V0hLWnFpSThyS3U4RWpEQjliSFJsVHRTcVlpNWlJcHM3ZUUxbWE1UzdEamdrRFpPTW9qMk5yRjJUTlBSVVQ5MERKQjdyYlplVmVBUkZFMHFPdTkxWA?oc=5",
+      "extracted_universities": [
+        "국립한밭대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "국립한밭대학교",
+          "matched": true,
+          "candidate_regions": [
+            "대전"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "국립한밭대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "대전"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
       "id": "7c33ac3ff53a1194c58bf595",
       "title": "검정고시 합격에서 대학 진학의 꿈까지…세종종합사회복지관 ‘꿈디자이너’ 값진 결실",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE45UzdJQnViQmVoZGpDdUp3b0JvQTdDdUZRNDZSczZkZTlCMTZVQXp6OUNyS2xmak5WVTc1QU1KR3ZtRHJublBCaU5ZODNkamo2S0Uw?oc=5",
@@ -20244,6 +22208,42 @@
       "result": [
         "서울",
         "세종"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
+      "id": "b35cda01a53f3c4464612c7c",
+      "title": "인하대, 인천 이차전지 기업 40여 곳과 인재 양성·기술 지원 논의",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAwdUJ4enkzTllkT2t5QXZ4U3dNaHpydXRfeU1mV3NRaWdrNnRzSmpiRmpwZExpMUoxVmZiYjlTRFBrUU1uYjkwU0MwRm1uX0pLcTR5OUQ0RXg3LS1Ja2pSTFMwc2szZEk?oc=5",
+      "extracted_universities": [
+        "인하대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "인하대학교",
+          "matched": true,
+          "candidate_regions": [
+            "인천"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "인하대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "인천"
       ],
       "ambiguous_names": [],
       "additional_confirmation_names": [],
@@ -21887,6 +23887,42 @@
       "additional_confirmation_names": [
         "청송임산물대학"
       ],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
+      "id": "be9c02389444a22b1b645b86",
+      "title": "인하대, 이차전지 산학협력포럼 열고 산업 경쟁력 강화 모색",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40RVZFNFIzNkMwYTBJM2RjOUxnLXRoY1NFTkJORnlWck1HdGVucnpYU0k4M0hjMDEteWxnRjVZS1d0cXprNG9FaW1QbWQxbEpVb3lNR0RvMVYtSVV2T09UX2ZVRndLZF9lZUJDbg?oc=5",
+      "extracted_universities": [
+        "인하대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "인하대학교",
+          "matched": true,
+          "candidate_regions": [
+            "인천"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "인하대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "인천"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
       "background_universities": [],
       "conflicting_region_evidence": []
     },
@@ -25220,6 +27256,42 @@
       "result": [
         "서울",
         "세종"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
+      "id": "25774e054425d6c953e6f028",
+      "title": "경희대학교, 국제학과 가군 이동… ‘유연 학사제’ 주목",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZkxFNUpPSHg3RmlHeVhzbW54cmRrdzR1Wk9jTDNDUlhTZjJyXzlxQWt5eWZhM3ZpQTdETmxHcVpteC1GbWhaY2lyTFpfVVdMMUFfczJFY1ZIN1d4Nzc1MnhSRDVBa1ZCLW8wV0ZWdWxPb01MQ3B1OXgwbTNnX1JMVGpZcw?oc=5",
+      "extracted_universities": [
+        "경희대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "경희대학교",
+          "matched": true,
+          "candidate_regions": [
+            "서울"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "경희대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "서울"
       ],
       "ambiguous_names": [],
       "additional_confirmation_names": [],
@@ -36170,6 +38242,39 @@
       ],
       "ambiguous_names": [],
       "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
+      "id": "478f5a0240cfebe0ac756337",
+      "title": "'2026 UST 국가연구소대학 AWARDS' 개최",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sU0hSSldIYmhGYUJlNWlEcFpjYnN2d1Z5dmVFSm9OZFA5QWs4ZDJ1RUhWVDBadnZQVG1aMU9Da3pyQUxWR1c5ZF9kRW1tRmJPdF9GU2NhUTBMZGfSAWBBVV95cUxPR0ZnVUhlY21pdnZ1NmI4MDhFVGo0VFd1Sk5zZndUNmt5eVpkUnRuY1JNaEdoNDdhNy1CLXd6YnFTbmo4c0tpQTJZd3JMUGZYVGstZy1wQzUwSEhNeGYwZVQ?oc=5",
+      "extracted_universities": [
+        "국가연구소대학"
+      ],
+      "directory_matches": [
+        {
+          "name": "국가연구소대학",
+          "matched": false,
+          "candidate_regions": [],
+          "region_resolution": "directory_missing"
+        }
+      ],
+      "campus_checks": [],
+      "failure_reasons": [
+        "대학명 인식 실패",
+        "대학 주소록 미등록"
+      ],
+      "review_reasons": [
+        "대학명 인식 실패",
+        "대학 주소록 미등록"
+      ],
+      "classified": false,
+      "result": [],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [
+        "국가연구소대학"
+      ],
       "background_universities": [],
       "conflicting_region_evidence": []
     },
@@ -49824,6 +51929,42 @@
       "conflicting_region_evidence": []
     },
     {
+      "id": "c7908ccaab8d5382f7fd2f50",
+      "title": "춘해보건대, 지역 취약계층 대상 ‘어르신 당뇨 안심 건강 캠프’ 개최",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1GX3Z3UzlsY01QbjVxNnhjTnFRY0pKZzVXZ2NOV21xQ2RmSWE5OUhtcV9yWnh5U0syUy0wMGtyM0ZxR0REbVkwOFFkQ3IxR0VMVXNzcWpNQU5DZy1TWG9hMzAyd05DV1NKeWc3TGhGYndXSXB6?oc=5",
+      "extracted_universities": [
+        "춘해보건대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "춘해보건대학교",
+          "matched": true,
+          "candidate_regions": [
+            "울산"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "춘해보건대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "울산"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
       "id": "92c72a40a4fa27eb67268d4b",
       "title": "경동대 헬스케어 최고위과정 4기 수료식",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1KSjIzZHZ6NXp6UEp2TkdEVGM5VWxaN2tIMjBmUHl0a05MMldkdE5qclB6VG5PbjF0RGtWQmJ4ZUY4OWFHZVUyN3VRUFBXNWdpbDA3RjlYX0VtaDgwdFo2cFVYWnBnenZXMGctNUs0aw?oc=5",
@@ -56153,6 +58294,42 @@
       "conflicting_region_evidence": []
     },
     {
+      "id": "968e2a48e142501d93b52a35",
+      "title": "국립한국해양대, 부산공소청·남해해경과 ‘해양범죄연구회 세미나’ 공동 개최",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1tSjJqX2VOZ3pNYzRoazhqaDk3WEdZUFpBS041WXR5aVo0LWcyY3U1Q3c3ZmlibmRtWFM1T3dMWVVyX1hCY09xU2tvOERTZVRaMm05d193d1BfbTdwZ0ppd1ZUazVfZGloTHByT195aWdrM05kZWFnOGJkaw?oc=5",
+      "extracted_universities": [
+        "국립한국해양대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "국립한국해양대학교",
+          "matched": true,
+          "candidate_regions": [
+            "부산"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "국립한국해양대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "부산"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
       "id": "6bd9b8908431a0217df4b944",
       "title": "국립순천대, 프로젝트Lab 디지털 아카이브 ‘FRAME BY FRAME’ 개관",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9aRkRGVGVUODQtRVljVVR1M2dGcVFhdy1mX0xOSmduTS1seFU2R25fSzFiMHBQTElfVWhMa3NsVUg5bHlWMjRkRVY3VUoyYzNRZE40NGxDcThmRTZadTg5VFJIM19XeWRJT1BwRXRxeVY?oc=5",
@@ -56926,6 +59103,42 @@
       "id": "1edf32af1fde8ae7c87d1a2b",
       "title": "경희대, 내열성ㆍ열적 안정성 높인 차세대 질식소화덮개 개발",
       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE04WFZra0xhSC00MUVScmsxRnFCcXV1NFR6ZUJwYUNCMWRJdEk2NkZISEtpZ2tBWk5TdGI4S09TWDFwRGJoUVE?oc=5",
+      "extracted_universities": [
+        "경희대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "경희대학교",
+          "matched": true,
+          "candidate_regions": [
+            "서울"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "경희대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "서울"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
+      "id": "965c47cfcecb27647c4b6d4a",
+      "title": "경희대, 내열성ㆍ열적 안정성 높인 차세대 질식소화덮개 개발",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE8wRU1aVkFYVXlsSGtEZ0k3Q1J6dDFLUk9sdlFEODVyRkV6NVRSQ20xVUpoa3cyak0wNE0yOVRiRGlRSnRP?oc=5",
       "extracted_universities": [
         "경희대학교"
       ],
@@ -63660,6 +65873,42 @@
       "classified": true,
       "result": [
         "경기도"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
+      "id": "ffbbe2f55014f40fea4c702e",
+      "title": "[인천소식] 인하대, 하나장학생 장학증서 수여식",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBELUN2Um5mcHRibzhMX2dnLVI1RGVzYzNIWkJWcm1fT2tVd2RLMmg0TVE3Z2ppZjRpaDZxRnVoYV93ZXdvX084dXhlS0RVYVVCeUdPTVpJdzZfb0nSAWBBVV95cUxOWmpPa2w1QklfOW0xRnFPVzhtWFl0Q3BvRUhvc1RfRk9aUGtQTGtiNUtjVUxRa25KazVhZGx1S3UtaDR6ZWZVRzlGWVBmQTBiQmtkWFZ3aVQ5WHVZMlQyNjg?oc=5",
+      "extracted_universities": [
+        "인하대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "인하대학교",
+          "matched": true,
+          "candidate_regions": [
+            "인천"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "인하대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "인천"
       ],
       "ambiguous_names": [],
       "additional_confirmation_names": [],
@@ -71281,6 +73530,42 @@
       "conflicting_region_evidence": []
     },
     {
+      "id": "194f344305a8ff535a9571b4",
+      "title": "고신대학교, 2026학년도 Xplore 교과 성과발표회 개최",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTHpNZzJZUlhhSmtRcDg4U3dwVmpMc0dSV0paNEZhUWIzdGVvWlQzVlBxUHBiU0FxdnJ5bFB1WTBxSzFPYkN4bHM3ZjRWY1RyWGE2aDVUc0Z0R1ZZRDVhM2h1eEJjblFTTWZqQmdLQmtGM1JSSkdnVWtHMzJGRUM4NHFCVGVhVGhpZG95emtfekFTVDIy?oc=5",
+      "extracted_universities": [
+        "고신대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "고신대학교",
+          "matched": true,
+          "candidate_regions": [
+            "부산"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "고신대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "부산"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
       "id": "c5cf0f72c9ef17da338baa2a",
       "title": "국립한국교통대, 증평서 ‘기업 성장전략’ 모색",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lTWVyeUk4UGFVeXZqa3cyVmR5Rkdaajd1bnNZNGtUcWNWYnM0b1dqN0VlN1d0T2hxeXlFWXEtcW9TeTllQkdqUENrTEw0THR2OWZoeElHSGtYUWRZZExaTi1YY2FjSXh1LUtoLQ?oc=5",
@@ -76695,6 +78980,42 @@
       "conflicting_region_evidence": []
     },
     {
+      "id": "b1590f6daa5b6c8395c4064c",
+      "title": "한밭대-육군군수사, 국방 분야 협력 R&D 공동추진 방안 모색",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBuQ3V0YmgwbDBHdHZFSWFnZlR6b1B6N3NPMW01dkVoUWJOTHZ6ei1GTWpmM0hvR1BsQkNnNXVoQmszNHpoaU51WGIzZG93eVEtX0xTLU5ERXhDOUpmTWNkQkV0dDR5NTBUQXk1U2tsZnJreFE?oc=5",
+      "extracted_universities": [
+        "국립한밭대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "국립한밭대학교",
+          "matched": true,
+          "candidate_regions": [
+            "대전"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "국립한밭대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "대전"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
       "id": "9c3619aed3d47b94e2eef843",
       "title": "“카페베이커리 창업 어렵지 않아요” 거제대 실무과정 성공적 마무리",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fSnhjZTg5UWNnN0VoUXNIcURBYk5nVVhZSUlXN2U0OElrY2dMdWdQTUoxSXZvU0RLc1RxX2V3SWhpbDhWVkhTaWl0My1pWHkxWjBKQ0JqMnFTdDZuTnBMMkh1SGtjQkg3ZVJDa2RUeDJBTUFS?oc=5",
@@ -77070,6 +79391,42 @@
       "classified": true,
       "result": [
         "충북"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
+      "id": "7ccd5aeab78ee9cc1bdb219e",
+      "title": "국립목포대 AI부트캠프사업단, 담양군 초등학생 대상 AI 체험교육 운영",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBPMGRndzFienBJRjJXTVRPVWZMZHh3eFhNcUI3b2hNMWVkdzNPODZIbE03VG84QU93ejh0cXVNdHc4UUtVcGdQZ29ZZ1o0dw?oc=5",
+      "extracted_universities": [
+        "국립목포대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "국립목포대학교",
+          "matched": true,
+          "candidate_regions": [
+            "전남"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "국립목포대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "전남"
       ],
       "ambiguous_names": [],
       "additional_confirmation_names": [],
@@ -107369,6 +109726,42 @@
       "conflicting_region_evidence": []
     },
     {
+      "id": "95219102d56bddf7b78731d0",
+      "title": "순천시청 공직자 등 지역사회, 순천대 의대·대학병원 설립 모금 확산",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBpdXlHRTJlRzBMd3lRX0N3OFlKNHNzbk1EUzZXREQ4cHBaZVNxc0F4Y0gtTkthSGZsbGFVSi02YlVQS09mdEcwNTVOcnNGMTdGSmFR?oc=5",
+      "extracted_universities": [
+        "국립순천대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "국립순천대학교",
+          "matched": true,
+          "candidate_regions": [
+            "전남"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "국립순천대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "전남"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
       "id": "9874646b03423e927e003350",
       "title": "충남도립대 경찰행정학과, 경찰공무원 4명 최종 합격",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5KdEJ3Vmx4aG5EZDdBdXpaUkV5UjVtQ2hZQlhHbVI3eFFDVmNtclhQRl9yZGZ0N3djMXFZMy1IMUZ6aGpjTm1feTVqVDJvQURLUmxIcjFB?oc=5",
@@ -126418,6 +128811,42 @@
       "conflicting_region_evidence": []
     },
     {
+      "id": "44a4952b0815960394ec878d",
+      "title": "국립목포대, 대학로에 청춘의 활력을 더하다…대학가 공간환경 개선사업 완료",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBST1lrTjVTR2hOYVRyWURwS2VUNm9qbjVkNmJQS1FvdEh0NlpfbGo2LWs4N2hGT1JuQ0wyLWs0UUhreHpnVDRnOVBpdExTdw?oc=5",
+      "extracted_universities": [
+        "국립목포대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "국립목포대학교",
+          "matched": true,
+          "candidate_regions": [
+            "전남"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "국립목포대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "전남"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
       "id": "5c122aac92d8acc1c20763d8",
       "title": "국립창원대 규정류 심의기한 명문화안 원안 가결…찬성 15명",
       "url": "https://www.kyosu.net/news/articleView.html?idxno=213809",
@@ -130887,6 +133316,44 @@
       "classified": true,
       "result": [
         "대구"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
+      "id": "5bc31f20cd21bd86e6a6e56c",
+      "title": "‘세계를 이끌 녹색의 물결’ 건국대 정시 1472명 신입생 선발",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIN05UTnU3MTBfbWU0RjZtNnR3ZEZrcEQ4Z3RuMWFkOHpGNGZXaUYweTJ3RVZrd1dDbXd5ZmNYQ242dGpVSHNqbHZYRUlxSlhoLTAxVERzZ1RGWThyQW5hOFBlc0pjdw?oc=5",
+      "extracted_universities": [
+        "건국대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "건국대학교",
+          "matched": true,
+          "candidate_regions": [
+            "서울",
+            "충북"
+          ],
+          "region_resolution": "campus_candidates"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "건국대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "서울",
+        "충북"
       ],
       "ambiguous_names": [],
       "additional_confirmation_names": [],
@@ -136073,6 +138540,59 @@
       "conflicting_region_evidence": []
     },
     {
+      "id": "1ba371e0544a99b55e936882",
+      "title": "인천대·인하대 학생들, ‘대법원장 탄핵 규탄’ 시국선언·거리행진",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xVzVpLS1IcWFzTldRM3V3RExJWl9mbktRSWk2QlpaRTNmYXhsUk85Y3JrTUNLX0d3bHhZZnBBckszMTlNN1FIcjN2RXVjSWNmY1JuOUZGRUtzLTdVMzlGbFpFVUFucHZK?oc=5",
+      "extracted_universities": [
+        "인천대학교",
+        "인하대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "인천대학교",
+          "matched": true,
+          "candidate_regions": [
+            "인천"
+          ],
+          "region_resolution": "unique_verified_location"
+        },
+        {
+          "name": "인하대학교",
+          "matched": true,
+          "candidate_regions": [
+            "인천"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "인천대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        },
+        {
+          "name": "인하대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [
+        "기사에 여러 대학 등장"
+      ],
+      "classified": true,
+      "result": [
+        "인천"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
       "id": "925f4afbc8b3473f03d4c121",
       "title": "경기창작캠퍼스·서울예대, 융복합 예술 프로젝트 ‘OPEN CIRCUITS(열린 회로)’ 개최",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1ORzJ2SlBGaXRmbFhBUGJWZ25PWFlXVnNydVpma21rSGFpLXlacktqUUpHUnNVdWtzSTMwYi11a284Q3piNGdyajFkeTE?oc=5",
@@ -136473,6 +138993,42 @@
       "conflicting_region_evidence": []
     },
     {
+      "id": "7399d31bbecc2bd8c4edc020",
+      "title": "[포토] 인천-인하대 연합, 대법원장 탄핵규탄 시국선언",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBLZ0I4cXo5b1puSWhCNjRHa0xIdlhPSXhaRmdPZURrenJ2Vmc4aUE3YUNZbjdQaTh0U1JtWWNLM2Vqb1EtVXo0elNlaG4zRWtFbHRNSDRSRnRJaXJRYWtOQ0pDX0xwcE5RNmlOYW10UW9USUZjOE9EYlJEVdIBgAFBVV95cUxPRW83eC1zc2Y5VkJzWnJVSzRZTloyNEVaR1NlM3RLeHJoXzJDY21GYnFtdWI5TEdTQzZ4U1djZnB4cXFZd2hfM2VLTC1WZlRCZVlaSUZBdVI2aGU4S0hQR3JaYzZNV2xNb0M5QzRBeGZrYnR0U0NNdHJqYmZoQUFKNA?oc=5",
+      "extracted_universities": [
+        "인하대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "인하대학교",
+          "matched": true,
+          "candidate_regions": [
+            "인천"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "인하대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "인천"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
       "id": "57168644eeab23956f7ad43d",
       "title": "인천대·인하대생, ‘대법원장 탄핵소추 규탄’ 연합 시국선언",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Ka09lRU5LSXE2cl9aWmVyX0pJVzBtbVpZeG1YVER4YUZSVUdGZXVYVVBFYlZvVlZqZzhNb3VrNS1EdmpEMG8yYTFVVFR2UWJzOVBJeUIyWkNDSzA?oc=5",
@@ -136519,6 +139075,42 @@
       "classified": true,
       "result": [
         "인천"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
+      "id": "2c3eb3fdd8ac376f18c1c61e",
+      "title": "울산과학대, 고교생 맞춤형 고용서비스 성과공유회 열고 진로·취업 지원 사례 공유",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DVHpZMElQbWtuRGxUdDRLTGxFbGstNGszWWJER3dKOU9kVFlhTDlUOHMtMjlvbnpuaXh3WHozM3lMeXh4dU56ZzdxZnNtaDB6RFRuRnZCOFRRSm55VUl5UFlnWWMtdw?oc=5",
+      "extracted_universities": [
+        "울산과학대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "울산과학대학교",
+          "matched": true,
+          "candidate_regions": [
+            "울산"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "울산과학대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "울산"
       ],
       "ambiguous_names": [],
       "additional_confirmation_names": [],
@@ -140684,6 +143276,42 @@
       "conflicting_region_evidence": []
     },
     {
+      "id": "bdee6756c743e9f16e60d338",
+      "title": "경희사이버대학교, 전문건설안전보건협의회와 산학협력 협약 체결",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5MOFVNT3FIQ2g5b3lUV1JNU1hicWg1SEEtdXNYSXQwc1YzcmRqTFZ3V05uTmZLenY0aDIyUHRrcDcyNnBsUDBCWU9zS2ZnSW84bjYwNUgyeW1QVnFwZG1LY1FzSkN3QTQ?oc=5",
+      "extracted_universities": [
+        "경희사이버대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "경희사이버대학교",
+          "matched": true,
+          "candidate_regions": [
+            "서울"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "경희사이버대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "서울"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
       "id": "d90c7aeccfd3dff35cae32f8",
       "title": "기한 보름 남았는데 양쪽 다 제동…공주대·충남대 통합 '흔들'",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5BNjloRXIya1NLSUtKbXZLdTJlZi1tTUhBYVFpRlJBRnFEeDlDUVZXeTFGNEh0OHNHYk5EUjBvZjFfazJwLUxQZUhiUGlGd181UEctYS1TOFJuTTE0TElHQmwyX3RGa2p3eFdEUg?oc=5",
@@ -142900,6 +145528,42 @@
       "conflicting_region_evidence": []
     },
     {
+      "id": "631fbdadfa3e41cf91c66749",
+      "title": "인하대, 인천 산업단지별 바이오산업 진입 전략 제시",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB6X3JqQ0xETFJfNE54b3ZRbDQwTGJ6TjJ6SGRxZEhabFZoNmMycGhEVWROcmpScmRoWU9jTnEyWDZQTFpaSXZkRjJoSlhfNDhuQ3hDeVEySHd5SGNRWG04MtIBYEFVX3lxTFB6X3JqQ0xETFJfNE54b3ZRbDQwTGJ6TjJ6SGRxZEhabFZoNmMycGhEVWROcmpScmRoWU9jTnEyWDZQTFpaSXZkRjJoSlhfNDhuQ3hDeVEySHd5SGNRWG04Mg?oc=5",
+      "extracted_universities": [
+        "인하대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "인하대학교",
+          "matched": true,
+          "candidate_regions": [
+            "인천"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "인하대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "인천"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
       "id": "2e4dfe5a89672134ad4bb184",
       "title": "세종대학교 학술정보원, 오픈액세스 콘텐츠 개발 공모전 장려상…연구자 중심 학술정보 서비스 강화",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WcEJJdi1UQlhQS3pyTC01OFM0OVlYSlVFZ2dsbFZmT28wSjE0RTUyMTRpVmgzN2ctYllPMUFZZDdFdjBabGRfMU1VUlZRZ1JkQ2tKeTJ2TURPUTl6T3NiRkVyZlZqRjJCQXE5VXE0a2o?oc=5",
@@ -143511,6 +146175,42 @@
       "classified": true,
       "result": [
         "전북"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
+      "id": "39d12f7e89978bd9f7552b38",
+      "title": "인천대 털었더니 수상한 정황...유승민 \"정치보복\" [자막뉴스]",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBIaGpmem5RNHNhR21FUVlMMllGaUJkTGFPM1JEei1vWkZzRUZicUpJUFhxSFFaZGQtZzdRUW1IMjhMQ2NIc01XdmtJeklCQUhWeXpDVWFza3JYY01wdlE?oc=5",
+      "extracted_universities": [
+        "인천대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "인천대학교",
+          "matched": true,
+          "candidate_regions": [
+            "인천"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "인천대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "인천"
       ],
       "ambiguous_names": [],
       "additional_confirmation_names": [],
@@ -164650,6 +167350,42 @@
       "conflicting_region_evidence": []
     },
     {
+      "id": "aff77bef6cb4ecefa5b6a29b",
+      "title": "유승민 딸 인천대 교수 채용, 심사기준 위반 확인…감사원, 청탁금지법 위반 판단",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA2R1VVdzM0RUxMLWRfbV90eDh3cGF3dnppOTQtLVRPb3F2UXJCNW5wdERlbFJWZkE5allZYnZ1UUttUno3MGlIbXdfZll0OXhDQ0IyUEVUUXM?oc=5",
+      "extracted_universities": [
+        "인천대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "인천대학교",
+          "matched": true,
+          "candidate_regions": [
+            "인천"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "인천대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "인천"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
       "id": "c985b87ac42c32697ebf98e5",
       "title": "영진전문대-태권도진흥재단, 태권도 문화 확산·글로벌 인재 양성 협력",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ZaUZPc0JXU1d2ZzdlY2p6OGg3VHZPT0t5cElYV3VEZ1pqdE10Mm1YWlRiZEE2SDRwaENuTmZoeEFEZGhfX3RhRmxSMy16Ukdt?oc=5",
@@ -176936,6 +179672,42 @@
       "conflicting_region_evidence": []
     },
     {
+      "id": "6851af84f2a6274a7406269c",
+      "title": "국립군산대학교 미술관, 학생이 만든 대학 굿즈 ‘굿즈 나왔습니다’ 전시 개막",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE41eEhDTkV2a2ptMDVkOFMwTzV3cGsySUk2WGVWS2VfMmszaTJMa2dxSXZXU1A5MjV3bC0tNmlVMkdQaDRNQmZBZGhCaElDenBobkdkUUp4QzFnSnZ4ZVhwN3pEYlpTUVhmNHFZ0gFuQVVfeXFMTWNpdzY1TmJIQkwzUVNuekZjWVZULUFLa0UzUjdZM2F6VlRnbkZqOWU4c1lfQy1mNl9uUWRQazZhc1Vnc2JLQUtaOWpjNDF6UnQ4UXF3UTN1SmtKZ1BtLVE2RmkyWnNNWVBNbVNMV1E?oc=5",
+      "extracted_universities": [
+        "국립군산대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "국립군산대학교",
+          "matched": true,
+          "candidate_regions": [
+            "전북"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "국립군산대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "전북"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
       "id": "0d89c71b351ea0527f6e8c5e",
       "title": "우석대 진천 포럼, 민·관·산·학 공동실천 모델 모색",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1MdmdIRU9FLVJzOWd4ekw3ZTZvOHdLdGRIWnBNOVBNVDJjTFlKMjJKTHJ5QllRTzJ1M0M4am5xbmxmVFlRMnZscTM4d0x4QTdVM2I0aGFNNnFRMjFrSWFqWTZBcDZTMW_SAWtBVV95cUxQUm1fNnhfV2QzTHpqNkEzRHFhV3pFZHBzNHpyU2hmdjBZeWxQN054UjhZbzhTSS1tbWNSa0Vyc2FXUkp5YWNLVV9RdEplV0Rod3A1Rzk0aTFfSGxkODk1SXA5WVk2VHBqOC1rNA?oc=5",
@@ -178306,6 +181078,44 @@
       "conflicting_region_evidence": []
     },
     {
+      "id": "f2fbcd8debcf9989cfb374bf",
+      "title": "건양대 취업률 75.7%…전국 대학 평균보다 12.9%p 높아",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9tTV81LTdVbnVZdU03REJqWnRQcF9PVGdGTUo3anZKYjNHZG9VSHh3TW1nNWFHWnVYczRlMUlIYXg5VWVyQnU5cExFTE9RdUhQTTJiTEZn?oc=5",
+      "extracted_universities": [
+        "건양대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "건양대학교",
+          "matched": true,
+          "candidate_regions": [
+            "대전",
+            "충남"
+          ],
+          "region_resolution": "campus_candidates"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "건양대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "대전",
+        "충남"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
       "id": "3c50c87333c73ad9e5f98746",
       "title": "한라대, 세계 음식의 날 행사 개최",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01NkFISjVnRktfWXhncEluM0JqRVlNMWxsU2p0RmZfallqb3BGTmF6SnRlbWtHaWREVko2Z0R4UFJrTVlSV1dSRnV5RS1HbXhvNEJuY2syRklKUGl5eGlhZmN5c3dPMUFr?oc=5",
@@ -178950,6 +181760,42 @@
       "classified": true,
       "result": [
         "광주"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
+      "id": "98b1af8d7c063e7d1901d443",
+      "title": "국립목포대 화학과·에너지화학공학과, '2026학년도 학술 발표회' 개최",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1jMkhDdEd3MGZubWlTOVZmdWZ5bUZob2VfNzlIaHhPY3lENXduQUFDalREa3V2YjRSeW9jQ2FEWWZuRVk1NmJqQkVfMnR1dw?oc=5",
+      "extracted_universities": [
+        "국립목포대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "국립목포대학교",
+          "matched": true,
+          "candidate_regions": [
+            "전남"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "국립목포대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "전남"
       ],
       "ambiguous_names": [],
       "additional_confirmation_names": [],
@@ -181454,6 +184300,42 @@
       "conflicting_region_evidence": []
     },
     {
+      "id": "bab688b50db1f0520916290e",
+      "title": "국립목포대 앵커사업단, LLM 활용 SW 개발 생산성 향상 재직자 교육 운영",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE85eDU0NWFGa3p5RFo3QVlsTW1wbXJNTERkWFN5SUVkdmJQZmdjOElpZjVqSHVOS1dXV2s3TTQzaEVQMlhRVnlMVlpta3V4dw?oc=5",
+      "extracted_universities": [
+        "국립목포대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "국립목포대학교",
+          "matched": true,
+          "candidate_regions": [
+            "전남"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "국립목포대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "전남"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
       "id": "cf18a3489e50b914fb939ec9",
       "title": "영남이공대, 학생 모니터링단과 재정지원사업 개선 방안 논의",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA2M2JxWTFhX1dFdG1sUTRIeEZyMm5BRmpMY3czT01RVTE5Z2V5R0ptbXhWcGpHWGRVUVhwLUczN1BRTnVGa0o1WkNtLTBiOU1kZV8zOE0zajBIV1pQbU9uR2tkS2ZhT1JrRUpUZXR2dG1NdkU?oc=5",
@@ -181703,2936 +184585,6 @@
       "classified": true,
       "result": [
         "전북"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "1a1666a8d7af6a420b264060",
-      "title": "전남대학교, '당연한 권리를 말하는 용기'... 인권작품 공모전 최우수상 영예",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9DYWZYSjZvSFYzVEdLOWNmSEY5em1zaGo0cVhOX3d1c1B4azNrTENNNHYyaFN1NzhEU2oxNU9OSFRfR2VueENXLTR6bDhEeGo5eWhBb254M1dCZjNEWWE0VkpjUUhjSlNtYTJ6aTFBNVozeXNE0gF0QVVfeXFMT0NhZlhKNm9IVjNUR0s5Y2ZIRjl6bXNoajRxWE5fd3VzUHhrM2tMQ000djJoU3U3OERTajE1T05IVF9HZW54Q1ctNHpsOER4ajl5aEFvbngzV0JmM0RZYTRWSmNRSGNKU21hMnppMUE1WjN5c0Q?oc=5",
-      "extracted_universities": [
-        "전남대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "전남대학교",
-          "matched": true,
-          "candidate_regions": [
-            "광주",
-            "전남"
-          ],
-          "region_resolution": "campus_candidates"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "전남대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "광주",
-        "전남"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "1e251cc9068db56591e1b2ae",
-      "title": "신라대 글로벌비즈니스학과 외국인 유학생 대상 비즈니스 한국어 콘테스트 개최.. 진로설계/창업 기획 역량 키운다",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Nd1cyV0ZrNEMyNUEtdmdNSDV0V1pid1lfMmF3RWJRR2hDU252NE4wMWk0UTQ0QVBvNGVOMWpmdEFGY3lhYlBOYmtwS1RTX3h6OE5Kc1NvOXdDME9ZcHJsUEIxTHdXX0ZYdFpPaA?oc=5",
-      "extracted_universities": [
-        "신라대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "신라대학교",
-          "matched": true,
-          "candidate_regions": [
-            "부산"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "신라대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "부산"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "f91d23e224798d23a3cf4b58",
-      "title": "호서대, ‘AI·SW 패밀리데이’ 성료… 초·중·고교생·학부모 300여 명 참여",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzaU1XYjRkb1dxaDR6cGNRMDJPeDFHOVVKOXJLeGw4aGdMUEVTY2hEYzZlQy1rQkRlcWNqc1JpTkJOdVBPRXJMZlhVaGUtNUd0b3B6eDk4eDEzTmhRckNVeHd0QUJBaXk1QzFmeg?oc=5",
-      "extracted_universities": [
-        "호서대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "호서대학교",
-          "matched": true,
-          "candidate_regions": [
-            "충남"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "호서대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "충남"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "cda7d4c2f1ef57205cbbf366",
-      "title": "충남도립대 건설안전방재학과, '해양교량 건설기술 및 안전관리 현장탐방 프로그램' 운영 - 보도자료 | 기사",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1EMk9GemlCRjFhMFdScnVCNGlaMjJFbzM2Uml2MjVqRlp0LWtla1l2Y0ctWXFfUDZwb192SFJUTnlPZkxfaWx3TWpDcEtNMk9UdEtFVjM3NHpWR1FVa2lJ?oc=5",
-      "extracted_universities": [
-        "충남도립대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "충남도립대학교",
-          "matched": true,
-          "candidate_regions": [
-            "충남"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "충남도립대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "충남"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "6ccf04228de8e901e88e31e1",
-      "title": "국립군산대 지원 발달장애인 핸드볼팀 ‘프리드로우’, 전국 리그 우승",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WY0lzODZDNjFCeGl3Q3M0LXd4cHFvd3VybHg1aFFjb05QWWZEVGFfYnpfNE1UeVpRUy1acUlKdlhqWE1iUlJqWHdRTmZGbWV0U2wxTXJUYjJQa2ZpUXBYcWRmcHRoNHVz?oc=5",
-      "extracted_universities": [
-        "국립군산대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "국립군산대학교",
-          "matched": true,
-          "candidate_regions": [
-            "전북"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "국립군산대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "전북"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "7a8fcd732f36740f05bc4dc9",
-      "title": "'그라운드 안팎에서 빛난 열정과 헌신' 용인대 박준홍·신성대 이경천·상지대 남영열 감독, 나란히 '공로상' 수상",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBBN205c0RUcy1mTU9KYnZCaXZ4Zzdmb09rQUV2bEFKOW1qbXJEbWxuaGdlWjJhQWxNc0Rsd21CRndvVVYzNFZST0g1RGRtMEhvQmQwVmZfMXJweHBhOGZPaWQ0RUNsZ25CdU1rY3FB?oc=5",
-      "extracted_universities": [
-        "상지대학교",
-        "신성대학교",
-        "용인대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "용인대학교",
-          "matched": true,
-          "candidate_regions": [
-            "경기도"
-          ],
-          "region_resolution": "unique_verified_location"
-        },
-        {
-          "name": "신성대학교",
-          "matched": true,
-          "candidate_regions": [
-            "충남"
-          ],
-          "region_resolution": "unique_verified_location"
-        },
-        {
-          "name": "상지대학교",
-          "matched": true,
-          "candidate_regions": [
-            "강원"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "용인대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        },
-        {
-          "name": "신성대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        },
-        {
-          "name": "상지대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [
-        "기사에 여러 대학 등장"
-      ],
-      "classified": true,
-      "result": [
-        "강원",
-        "경기도",
-        "충남"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "517e5d55da5c39d083adfb89",
-      "title": "정부, 무료 대학 합격 예측 서비스",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4wSkJra2tQcmJ1N2pESGY0QmxSVUptWXdkd1BTNXprb0JjVGpFMnVwQnhqNm1md0l0d0N3cXE3SUVDZHk2ZHFFZ2otRUhMSnNCWC1GRTFOekNfdWRsU21ZVWdVRTY?oc=5",
-      "extracted_universities": [],
-      "directory_matches": [],
-      "campus_checks": [],
-      "failure_reasons": [
-        "대학명 인식 실패"
-      ],
-      "review_reasons": [
-        "대학명 인식 실패"
-      ],
-      "classified": false,
-      "result": [],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "74a703dae41dc45e50ab73cd",
-      "title": "단국대 이연수 학생(수학과), 행안부·과기정통부 장관상 2관왕 쾌거",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1YQkhpT0t1dGJZcXlyOGdpLVZDbmJ6S3BtQTFDd1ZzUGo4QzV2QTV4Mm40anZJWWIyYjFUT0FCeGYwZGxqYW5uWV8zZFZ0Q1ZvbzUwNmRBa3M4WTlfd0FQS0JPSXBnZWRQVHZPME9TOA?oc=5",
-      "extracted_universities": [
-        "단국대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "단국대학교",
-          "matched": true,
-          "candidate_regions": [
-            "경기도",
-            "충남"
-          ],
-          "region_resolution": "campus_candidates"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "단국대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "경기도",
-        "충남"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "6d0f8f51192572d61158289b",
-      "title": "들불처럼 번지는 대학 시국선언…‘전국 지도’ 웹사이트 나왔다",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5DSlZITjhDcnBFOUNsWmVPLUg2YmZSSHZHdHZLZlhia18wa21Vc3lwamFqRDM5VWJhenp3UzNFMmh5QTFISzlwZTdxOVF4YVgyNURHS21naU03T3NRMm5FLTh3VlpjOE94Vmotblpkb9IBc0FVX3lxTE1QS3NLY19LSlZPWnJyblhtTXpTcFdJaENndXpRWnFJZTl5MVNuS0NYR3N3dlBaZkhwY21xdWNSa0tIR3RlN2prTEYzTVVvMkV3SVB4cE1VLU14bURDTHc2NG9Yd2NyUjExTWFfZDE5bHdvcUU?oc=5",
-      "extracted_universities": [],
-      "directory_matches": [],
-      "campus_checks": [],
-      "failure_reasons": [
-        "대학명 인식 실패"
-      ],
-      "review_reasons": [
-        "대학명 인식 실패"
-      ],
-      "classified": false,
-      "result": [],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "7df4b8ea3d0f1aa79b7a1365",
-      "title": "호서대 창업중심대학사업단, ‘2026 충청 창업 부스트 데이’ 성료",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lc0hCdkpGZG5qM0IteWNoQzRxWFBXMzJoNlp0ajRwM2pPb3hRSlR2RDIxVlFGenFCa0hkbG9hNWlKYXJ6YTZ5M0RNRG9MUV9FdGhISXBCLUxETzgyMVMzV3VPYnpkTWNqWEg2Ug?oc=5",
-      "extracted_universities": [
-        "창업중심대학",
-        "호서대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "호서대학교",
-          "matched": true,
-          "candidate_regions": [
-            "충남"
-          ],
-          "region_resolution": "unique_verified_location"
-        },
-        {
-          "name": "창업중심대학",
-          "matched": false,
-          "candidate_regions": [],
-          "region_resolution": "directory_missing"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "호서대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [
-        "대학 주소록 미등록"
-      ],
-      "classified": true,
-      "result": [
-        "충남"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [
-        "창업중심대학"
-      ],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "f657f7bbb4e14faf7e2bfbb3",
-      "title": "호서대, 초등돌봄·교육 활성화 공로 교육부장관 표창 > 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBLXy1obldKZlRPdHlDcUZjdmtwLUJWaVRKclh4ZVZ2dnU2TDVnUV9LbTVDSVhOMlktRlk4YWt3cF9lejQ?oc=5",
-      "extracted_universities": [
-        "호서대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "호서대학교",
-          "matched": true,
-          "candidate_regions": [
-            "충남"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "호서대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "충남"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "eda01eb88bc7f8b3bb86ff89",
-      "title": "유승민 \"딸 인천대 교수 채용 부정청탁 없었다‥정치 보복\"",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE12WS0wR2NTT2pXRGREU2FTWFd3VXdLUHdPUWVkQk5tWm40TjBuME1IRkUxcUhISGVWNUd6MFNmWUZWdXRudzhBMWJzSXlFTWVlVFp4cXFVOTlGWGZKaEdwM2hCY0h3NFZmMFk5Y3FYZko0QTNDVlNhT1R30gF6QVVfeXFMTUhWSlExV0N1NjdUMkFlb1JIM2tJZ3Vsd0dYUGNGQ2VnNjQwLUxCanc0UFVLZ1NKQW9ZZF9HSUxHZTVILWstd2ZhNzlxX0dwbnRrekJrOUNPUTU0VTZwM25xR2E3Y0U1eDd4Njc4YVl1VjRPWFZyVDRUQ1E?oc=5",
-      "extracted_universities": [
-        "인천대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "인천대학교",
-          "matched": true,
-          "candidate_regions": [
-            "인천"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "인천대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "인천"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "37606119a787456268a308cf",
-      "title": "전남대 교육문제연구소, AI·XR 기반 국제 공동연구 컨소시엄 ‘CISLE’ 협력체계 구축",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1rMWpHR1dKRlVoTlJwRUhMbzB3Yl9GbzNSYkgwZWdZalpUSDRhQzNCNmZwSC1sMjZVWmRVSlhyNzNNMGNMc3FDZFN5YTczTjBfdXVoX1FNMW8yREtzUG9iM3ViaTR6UQ?oc=5",
-      "extracted_universities": [
-        "전남대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "전남대학교",
-          "matched": true,
-          "candidate_regions": [
-            "광주",
-            "전남"
-          ],
-          "region_resolution": "campus_candidates"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "전남대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "광주",
-        "전남"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "47b30c263c81a3cfc5aa7677",
-      "title": "전남대 교육문제연구소·전남광주통합특별시교육청 AI교육원, 2026 국제교육포럼 공동 개최",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA0YS1XUVNtbF9LbjZ0SnZpQkhhR05lUU9lRHF5eTNPNXQ4RFZBZTZoSk40S3VhV1pCamRGTTl2U2ZGdkN2RXNWemZtQ2NXRWFPZ0F0ckhEWk1fOTZyb0dJeDVjdw?oc=5",
-      "extracted_universities": [
-        "전남대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "전남대학교",
-          "matched": true,
-          "candidate_regions": [
-            "광주",
-            "전남"
-          ],
-          "region_resolution": "campus_candidates"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "전남대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "광주",
-        "전남"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "e6bf1fb0748035991f1427fd",
-      "title": "전남대 인권서포터즈, 전남광주통합특별시 인권작품 공모전 최우수상 수상",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE80WWJrR243MDdYMzJyVlY5Yi0wc1NOc3hGTnBzenRlX003RXpFOHkyQ0NsSTd4eXoxcks2NnZVajc3cW9HS19sakQ2VV9BOEhaZ2JYUmdZTGkwTFVNbThmT1hMWQ?oc=5",
-      "extracted_universities": [
-        "전남대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "전남대학교",
-          "matched": true,
-          "candidate_regions": [
-            "광주",
-            "전남"
-          ],
-          "region_resolution": "campus_candidates"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "전남대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "광주",
-        "전남"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "9873f2e2bb0a36754c1a8d60",
-      "title": "“농산물도 AI로 판다” 전남생명농업대학 교육생 모집",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9VdU1DbUxHWVVINk1JbGRLUTduT2c0d2JtXzJDQXZTVjhkQ202anpZU3RkdEFFbTVXWkREa00tX01sVFhwUlk2MEJ5YVFZOHlaYVNqcnJTOExtemRRano3cEJLem1zY29ERWVV?oc=5",
-      "extracted_universities": [],
-      "directory_matches": [],
-      "campus_checks": [],
-      "failure_reasons": [
-        "대학명 인식 실패"
-      ],
-      "review_reasons": [
-        "대학명 인식 실패"
-      ],
-      "classified": false,
-      "result": [],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "ab503860a65960e2ff91fdc2",
-      "title": "서일대 우리은행서 발전기금 받아.. '학생 교육/대학 환경 개선에 활용'",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE81SWtuazg3TXZ0Tjg3cG5wckJVV2hVcW5pSnliZUgyeFFyNk9hQXZBWGUyRjFpcEdvaGdvU1NKN2lacExKY0xtVmRBY0R2RFJhRGo3TWcwLUpENE16RWxHa1hMX0pXRVZuRVhaNQ?oc=5",
-      "extracted_universities": [
-        "서일대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "서일대학교",
-          "matched": true,
-          "candidate_regions": [
-            "서울"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "서일대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "서울"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "15beff4dfb34703cf0c4718d",
-      "title": "제11대 송호대 총장에 조봉래 총괄부총장 선임",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9iVWtOcHU1S0RNTGd0ZWkwNXM3SVd0S2hNOVM4V1EwRFVXN2VyNFNXZWNFTmpPdkp1RnpDTkUyb2V0RDY1MnFySkdRMWNVOXZVTDJUN2tHYTRrUmdqbTMzbWZRelFEZkk?oc=5",
-      "extracted_universities": [
-        "송호대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "송호대학교",
-          "matched": true,
-          "candidate_regions": [
-            "강원"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "송호대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "강원"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "4ed91e129c93588ee648ec82",
-      "title": "제11대 송호대 총장에 조봉래 총괄부총장 선임",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9lVEotZDNIOUxuRmMxMTVmemx1QzktRU5QLWV3N0lES1lhSE9aa0NyNzIxbG1vaUIycjh4QXBkWTFBTU9vRVJiVWt3bEhJcWVWSFZEdWFjdzB0bnVNVHA0QkVxTGU5YnZw?oc=5",
-      "extracted_universities": [
-        "송호대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "송호대학교",
-          "matched": true,
-          "candidate_regions": [
-            "강원"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "송호대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "강원"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "fa15c0740c9ce70a215e0d90",
-      "title": "호원대 K-컬처&아트테크창업지원단, ‘2026 Youth Canvas Festival’ 개최",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE80WmJ4cVZId1Y1Sk4zYTAtMUNsYkpTQ3A0ZHBMRFBUcF82cGhYNVM4YXVpUHByaDRCYWZ6VFM1c0dpc2JuS2o1aDlFV25wanFyUnlINmpVS1IxUzZZSk5hdVN0emlqZw?oc=5",
-      "extracted_universities": [
-        "호원대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "호원대학교",
-          "matched": true,
-          "candidate_regions": [
-            "전북"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "호원대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "전북"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "524bd45e41c12ae90e26a996",
-      "title": "사이버대 부산디지털대, KERIS 심포지엄서 고등교육 AI 전환 방안 논의",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9MSmhfTXl0NGtkaWI1dXo1ellYSmlFYUNzOGlGb3lyMGNpazhqdVlub09fb0dldWNlLUtpekloUThFZ3FKQ3hRQ3lIbjlQWW51SnhRRnZLWTZzYXNXZ0JhSGRnQndVUVBpZzYyUEVUMFFCNXl0dVdodA?oc=5",
-      "extracted_universities": [
-        "부산디지털대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "부산디지털대학교",
-          "matched": true,
-          "candidate_regions": [
-            "부산"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "부산디지털대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "부산"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "22c607e1d8006c1ff2cd2f16",
-      "title": "사이버대 부산디지털대, KERIS 심포지엄서 고등교육 AI 전환 방안 논의",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaV9rMENHV0ZseUhJb0FqclRlMXRIazhoUjFicHhnRkdsdnJfZkdiYzNTeEJqb25pU0JpSjV6dUlTXzJfU2VRZExXa09Bd25ubzlSek85NURtSlZNb1J6dXFZNnVmcFRleUNvUjc5c3JxX0paV05SbTQzMGVzekpNNGROWndDdw?oc=5",
-      "extracted_universities": [
-        "부산디지털대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "부산디지털대학교",
-          "matched": true,
-          "candidate_regions": [
-            "부산"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "부산디지털대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "부산"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "51a36f8e39ec6475e5f308f7",
-      "title": "오산대, '2026 대한민국 창업우수대학' 창업성과부문 선정",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1RcWZteFVQMjFsV0dFSi1GS2VITVRmN3UtN1psdVp1UEZrZTNtQlFkUkYyWDNkZEp5OGMta3kzbDhMZEdtbDMwVkNXX0RRNS12RWRPdEx4dmo5MndJN3pPNkN3?oc=5",
-      "extracted_universities": [
-        "오산대학교",
-        "창업우수대학"
-      ],
-      "directory_matches": [
-        {
-          "name": "오산대학교",
-          "matched": true,
-          "candidate_regions": [
-            "경기도"
-          ],
-          "region_resolution": "unique_verified_location"
-        },
-        {
-          "name": "창업우수대학",
-          "matched": false,
-          "candidate_regions": [],
-          "region_resolution": "directory_missing"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "오산대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [
-        "대학 주소록 미등록"
-      ],
-      "classified": true,
-      "result": [
-        "경기도"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [
-        "창업우수대학"
-      ],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "f35bf41d4cb3ac2db2921054",
-      "title": "인하대, 지역 문제 해결 위한 대학의 역할·운영 개선 논의",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE84NDNZLTBPa29HTGk5bVZpTDZrOHNZOHRpaFVhbnlrNVRvemJsaXJLM2c5YVpvQ1BSQlZ5N0pSNEJTcUNkTW0wemJBVFpKUzNaVkkyZzFrQzJWOHBTc1RFSUpLZXluUlBYQnRHakg3cw?oc=5",
-      "extracted_universities": [
-        "인하대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "인하대학교",
-          "matched": true,
-          "candidate_regions": [
-            "인천"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "인하대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "인천"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "91992e774463298b45d81fb5",
-      "title": "동의과학대 응급구조과, '1급 응급구조사' 전국 수석 배출",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04R2dWc3AwZmhHWDRCM29rSU1BZjREcnB4WjRTZFdLTHFuZlg1eTN4MHcxMHF4WUotWWl2eUZWX3lod3VYd2FJRERaeVhwNmFlQmpSbmphWWJIdG_SAWBBVV95cUxOTTZubERVZXR1aUh4YUZVQk5lT21USFV6N2NXVjItakJUUGhkRDlJQzd1c0h6OGFad1djeXJKYTRzXzZPUGNUVHBIUGY2azdxMktEb0NrQ2hQdDFZVk9feVM?oc=5",
-      "extracted_universities": [
-        "동의과학대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "동의과학대학교",
-          "matched": true,
-          "candidate_regions": [
-            "부산"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "동의과학대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "부산"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "a2353c36387c645c85644920",
-      "title": "김해대, 부산 중구 온기나눔 페스타 참여…창업동아리 자체개발 휘낭시에 꾸미기 팝업스토어 운영",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QYkxxQm9NWGtsQlg3V3pEWmJ3RHZVek0yeE1TcUlBOU1aVHI4MmVKVWhYcVdmbXl1aUd3N3pEQ2NnRUZQWUl6NUUzOUVGeXlVa0JqRl82N0p5N1RqeHAxUEsyQ3JBaFlENld2ci1KVHU4aXVZcmpR?oc=5",
-      "extracted_universities": [
-        "김해대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "김해대학교",
-          "matched": true,
-          "candidate_regions": [
-            "경남"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "김해대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [
-        "대학 소재지와 기사 지역 불일치"
-      ],
-      "classified": true,
-      "result": [
-        "경남"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": [
-        {
-          "region": "부산",
-          "text": "부산",
-          "method": "title_region",
-          "role": "article_context",
-          "location_universities": []
-        }
-      ]
-    },
-    {
-      "id": "76531f0e8140161c07d673ff",
-      "title": "김해대, 부산 중구 온기나눔 페스타 참여…창업동아리 자체개발 휘낭시에 꾸미기 팝업스토어 운영",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9BbUlocEw0Y2JySHVFVVAxOUdsUlpCMmJYT1pZbmZLMjl4Z3hlWXYxczBrMWVucmx0SUlpZ25ySk1OdTJSdk96cmtFSTF1UWhIaEdRaGQtTlFEZlZxUFVBREhJRFNPS1NYODlub29iNVdrOWhzY0FV?oc=5",
-      "extracted_universities": [
-        "김해대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "김해대학교",
-          "matched": true,
-          "candidate_regions": [
-            "경남"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "김해대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [
-        "대학 소재지와 기사 지역 불일치"
-      ],
-      "classified": true,
-      "result": [
-        "경남"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": [
-        {
-          "region": "부산",
-          "text": "부산",
-          "method": "title_region",
-          "role": "article_context",
-          "location_universities": []
-        }
-      ]
-    },
-    {
-      "id": "1f16a2abbd859a5845b35c8a",
-      "title": "강원대학교, 내년도 편입생 1,028명 모집",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBIS2tzemd5OFowLUhhOE9rdU1uV1pjVV9jNUpZYUl5a185R2hEU0FPSU50Q21yLS1ad2IyemN4VWRVNHpkVGwwd2VJQklxTnN4YTBCdGQwZ3BpSDBPSllyaVR6R2RReU5QN1F6cUh6eDYwdFlFUjBld3dR?oc=5",
-      "extracted_universities": [
-        "강원대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "강원대학교",
-          "matched": true,
-          "candidate_regions": [
-            "강원"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "강원대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "강원"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "3838eced2e6c1c7bd1a438b3",
-      "title": "한국열린사이버대 교수진·어르신, 미혼모 가정에 배냇저고리 기증",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9MYVlQeHNLaUx2ODM4V3lTXzZ1b3NaZUs2NThiMnlrT0VBejVJZF9oZlh3LThKRldGYnR1bXdCSU5qdEhPaUR5b0Z1OXJ5Y2VSOXBlQmFrMmg?oc=5",
-      "extracted_universities": [
-        "한국열린사이버대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "한국열린사이버대학교",
-          "matched": true,
-          "candidate_regions": [
-            "서울"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "한국열린사이버대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "서울"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "524ace8ac28612ff28adff41",
-      "title": "“교수가 직접 설계하는 AI 시대 평가모델” 단국대 교육혁신원, AX-EL 워크숍 개최",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0wVmpnMk1iZHBlTUxzSDYxTy1EbDJGRHYtQWVaWkVIZldyeG5EcDFHOEE4bTVDR1ZQQU9Ec3NYYzhydmJRTWxQaVRIeWN1SXE3SVFOX29kWGpxZ01wcTdOcXhoSFVva1ZMN09ETllVUQ?oc=5",
-      "extracted_universities": [
-        "단국대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "단국대학교",
-          "matched": true,
-          "candidate_regions": [
-            "경기도",
-            "충남"
-          ],
-          "region_resolution": "campus_candidates"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "단국대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "경기도",
-        "충남"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "ec1097b8e797e9fc743fda32",
-      "title": "서일대, 우리은행에서 발전기금 전달받아",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE92dUV4OXUtU1VUbHFhSFJycjlDNkRmN0JCMUZsdmdtTkdudmZkdW94Zmh2aUtkQWJRNG15VVNpQ1BhYkZuVHdDYkp3bHoxMjY2Q1hiX1E3UnE2bG5waHlENXVXNTN3Zw?oc=5",
-      "extracted_universities": [
-        "서일대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "서일대학교",
-          "matched": true,
-          "candidate_regions": [
-            "서울"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "서일대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "서울"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "3f67ce6e0f4b2a93c81c333c",
-      "title": "감사원 “유승민 딸 유담 인천대 교수 채용 과정 부정 청탁 확인”",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14NjdZb3pyOHg4OXUwQm1VUm5pU0VVeGZWVDI5QTJVZmxwYlU3WG95bG95TnBqMnRFYmJPdXJYaTM1UlJFam1EY1ktN2pyWEZDVWdvLXVjSl9wQ1E?oc=5",
-      "extracted_universities": [
-        "인천대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "인천대학교",
-          "matched": true,
-          "candidate_regions": [
-            "인천"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "인천대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "인천"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "3a1fcfd44615ec09cd467127",
-      "title": "호서대, 학생·학부모 300여 명 참여한 ‘AI·SW 패밀리데이’ 개최",
-      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPS2pFZjgwNm9JRTJlSW5aZXB5X29CZ3JITlZkVlY5TDNldktUSFpyVnB3TGc0c0xJSDBjZEtzLURvdU5MSzlteFlMdFVod2dXNTEzUi1FcllhWWZ1bFVtQS04dWF5MFlrOVZNV1dkVmhTLTBSMV9fVHB0RjRveFVmVGNQeXJMVWZ1ZTBQb1hlNzM4VmpGTkliMi1teGU1TThwOTZoX2pQRjR3cm1PRTBrbFh1Xy03Ti1VbGoxMC1PYmhpRGMzekt4WS1XMVhtY1h1MDdNOTlmblppRDF5bFJYem9hSk9ZMW5wdl9BUTRGUXd3TmdQQ2ViUS1Hc01UaTdFTjBYbGtPaDNFYUQ5dHE0NUFYcTFmT3ltY0FBbmlBcXQ4dE85dXowUnlDemlLTmhTamhkdTI1UEtETXd2eTNF?oc=5",
-      "extracted_universities": [
-        "호서대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "호서대학교",
-          "matched": true,
-          "candidate_regions": [
-            "충남"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "호서대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "충남"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "1e0ba96803451538214a08c5",
-      "title": "숭실대 황영하 교수팀, 반도체 신호 간섭 줄이는 고속 송신칩 개발",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5OMzVrWGstTEZyWkdaU0xjcExYNGt5SllhejZOclFrWHBrbFpYNXl4Y3NpSGFSUGVlV3pONGpteTVOcWVxaUQyZmg2YnpoUEVTWDdMNjFjekFpdHd3?oc=5",
-      "extracted_universities": [
-        "숭실대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "숭실대학교",
-          "matched": true,
-          "candidate_regions": [
-            "서울"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "숭실대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "서울"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "4e3d86270cea7191f50e3fdb",
-      "title": "호서대, SW중심대학 패밀리데이 개최…가족과 함께하는 미래기술 체험",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1hR2pLM3FUaHRuUkxCb0ZvZW5UWktVOFE4eXJHb3U4TlU5T1UweHFmdzNjOUhFQVNtQjRrSTNqQWg3bW1hWVE?oc=5",
-      "extracted_universities": [
-        "중심대학",
-        "호서대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "호서대학교",
-          "matched": true,
-          "candidate_regions": [
-            "충남"
-          ],
-          "region_resolution": "unique_verified_location"
-        },
-        {
-          "name": "중심대학",
-          "matched": false,
-          "candidate_regions": [],
-          "region_resolution": "directory_missing"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "호서대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [
-        "대학 주소록 미등록"
-      ],
-      "classified": true,
-      "result": [
-        "충남"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [
-        "중심대학"
-      ],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "20031cc904d06b15571d2b5f",
-      "title": "한국공학대 연구팀, SNS 추천 설명 연구 결과 발표…이용자 61명 조사·300명 실험",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5rbFdjdVMxVGhKLVFfbElnT29ERTY1LWVPeFZUcU9TUFN6UjAwdHhGd0ZpazR1Uzd1VmhDZms0M3U1cFNDa01DLThRZTNmelR4bDRrUFkxOW5rSF9FVGlYbDg1WTBkZw?oc=5",
-      "extracted_universities": [
-        "한국공학대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "한국공학대학교",
-          "matched": true,
-          "candidate_regions": [
-            "경기도"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "한국공학대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "경기도"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "66c08069b620b24bf7657a6e",
-      "title": "위덕대 여자축구 WK리그 바늘구멍 뚫었다… 신인 드래프트 전체 1순위 배출",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9NZ0VpQm4yTTVKa2ZzM19UbUI0bE9CdzhKUGpNZDBoVXByRENLNnZsTGFRREIyT0hXZnd1bm1RNjRXd0hQMWd0SXBzNG9MZU82UVBXYzRvdFJ2Zw?oc=5",
-      "extracted_universities": [
-        "위덕대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "위덕대학교",
-          "matched": true,
-          "candidate_regions": [
-            "경북"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "위덕대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "경북"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "79f7e6611e1cfbbf491a206a",
-      "title": "인하대, 지역 문제 해결 위한 대학의 역할·운영 개선 논의",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE55bkJ4WVdzSURzcG1EZXFxNFUwSXIwelRwT3ROM3FkQTNCSDIwMG94akRhaTQ2WklZSFJtb1BYelIwNkk?oc=5",
-      "extracted_universities": [
-        "인하대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "인하대학교",
-          "matched": true,
-          "candidate_regions": [
-            "인천"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "인하대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "인천"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "b987383db12bc4d24ab8f7ef",
-      "title": "[교수초빙] 한림대학교 자연과학대학 화학과 겸임교수 채용",
-      "url": "https://www.kyosu.net/news/articleView.html?idxno=213746",
-      "extracted_universities": [
-        "자연과학대학",
-        "한림대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "한림대학교",
-          "matched": true,
-          "candidate_regions": [
-            "강원"
-          ],
-          "region_resolution": "unique_verified_location"
-        },
-        {
-          "name": "자연과학대학",
-          "matched": false,
-          "candidate_regions": [],
-          "region_resolution": "directory_missing"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "한림대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [
-        "대학 주소록 미등록"
-      ],
-      "classified": true,
-      "result": [
-        "강원"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [
-        "자연과학대학"
-      ],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "0b4b8120e215d147b4b84e08",
-      "title": "무비블록, 동아방송예술대학교 영화예술과 제29회 졸업영화제 온라인 개최",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9MYmhCUFFZcFczM0x1Q1h3ODZCUUItT0MyS0NPVHdEaHNwSTJWaEl0MHRTQV8tbVZIbE9jQXlqUzNFd2N0dXAwN3NsdVg4blNCTmFxOUI4SlNXajlEeTdEd1dIa0rSAWdBVV95cUxNeW94czlEZk5wUFJtSUI3aFBLZGg5ZUlhTUFyNlQzUm9PZlRRYmdpbTZqX0ZFc3hpTFJaSlAtWGh4Qm1OU3pxYjlYZzhFdDRRNUNibExiYVJTamhRbzBvOGN6cEhKSGRj?oc=5",
-      "extracted_universities": [
-        "동아방송예술대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "동아방송예술대학교",
-          "matched": true,
-          "candidate_regions": [
-            "경기도"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "동아방송예술대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "경기도"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "f6944ef7f1c6b93406feb817",
-      "title": "[교수초빙] 한세대학교 2027학년도 1학기 비전임교원 신규 충원 모집 공고",
-      "url": "https://www.kyosu.net/news/articleView.html?idxno=213745",
-      "extracted_universities": [
-        "한세대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "한세대학교",
-          "matched": true,
-          "candidate_regions": [
-            "경기도"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "한세대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "경기도"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "70ba32a362bea9fe723d0fa3",
-      "title": "[교수초빙] 한세대학교 2027학년도 1학기 비전임교원 신규 충원 모집 공고",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WVWFrZlVWUWE1dXpRLU5pZlBxYXYtdXBfNWdfTDBzUUlFX3VtVkR0bngtSGRSaDRCNEV1QV8wUi1mN0diREhWT01ZMWRQNV9ycVNKd3NaS1dfTUV3UDZRVy1SVnJrTlE?oc=5",
-      "extracted_universities": [
-        "한세대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "한세대학교",
-          "matched": true,
-          "candidate_regions": [
-            "경기도"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "한세대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "경기도"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "c5c51ed36b3cf864e5ee73a9",
-      "title": "부산대 창업중심대학 5년 성과…지원 기업 매출 4천448억원",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE13dEdOWlFvZl9OSGJvenBnTWFJQ2ZNaFN4Q2UyRHd4cThsdGlsZGZvNGdOXzRnMGNBeDZSX0hnSm1MXzA1NDVWcmY2aEl0YWRUb0NNeGFuQ2pIdjFRX2h1NdIBYEFVX3lxTE13dEdOWlFvZl9OSGJvenBnTWFJQ2ZNaFN4Q2UyRHd4cThsdGlsZGZvNGdOXzRnMGNBeDZSX0hnSm1MXzA1NDVWcmY2aEl0YWRUb0NNeGFuQ2pIdjFRX2h1NQ?oc=5",
-      "extracted_universities": [
-        "부산대학교",
-        "창업중심대학"
-      ],
-      "directory_matches": [
-        {
-          "name": "부산대학교",
-          "matched": true,
-          "candidate_regions": [
-            "부산"
-          ],
-          "region_resolution": "unique_verified_location"
-        },
-        {
-          "name": "창업중심대학",
-          "matched": false,
-          "candidate_regions": [],
-          "region_resolution": "directory_missing"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "부산대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [
-        "대학 주소록 미등록"
-      ],
-      "classified": true,
-      "result": [
-        "부산"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [
-        "창업중심대학"
-      ],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "17cff867b9f94603c6f49a1b",
-      "title": "부산대 창업중심대학 5년 성과…지원 기업 매출 4천448억원",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8yaGZfZlFIWndIcWstWl9MVzdCbmNzeldvamRUWk9qWTdDcXFHNVFFMkhoTE9EV2xnUzU4MWpGZU8yZ0plcW14ZlJfV2NCOEF0Qnp1TXBCNU51bTTSAWBBVV95cUxNd3RHTlpRb2ZfTkhib3pwZ01hSUNmTWhTeENlMkR3eHE4bHRpbGRmbzRnTl80ZzBjQXg2Ul9IZ0ptTF8wNTQ1VnJmNmhJdGFkVG9DTXhhbkNqSHYxUV9odTU?oc=5",
-      "extracted_universities": [
-        "부산대학교",
-        "창업중심대학"
-      ],
-      "directory_matches": [
-        {
-          "name": "부산대학교",
-          "matched": true,
-          "candidate_regions": [
-            "부산"
-          ],
-          "region_resolution": "unique_verified_location"
-        },
-        {
-          "name": "창업중심대학",
-          "matched": false,
-          "candidate_regions": [],
-          "region_resolution": "directory_missing"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "부산대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [
-        "대학 주소록 미등록"
-      ],
-      "classified": true,
-      "result": [
-        "부산"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [
-        "창업중심대학"
-      ],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "ffc6c33fca5d05e286284a68",
-      "title": "세종대학교 김재호 교수팀, 피지컬 AI 학습·검증하는 ‘자율트윈’ 기술 구현…가상 캠퍼스 ‘MetaSejong’ 구축",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5EWVBwYm00c2VUMUtuRUxIcXBPME1hQjRTb1NTS2dOSC11Tk9FMWh6dFItYy1Nc2k4T1djVW5vbU5tVzVhZ3NFdDN6MEI1aFdaNWtWUmdISF9vRk5QNUlNSk4ySGdOTV93Y2c2alRNQ3M?oc=5",
-      "extracted_universities": [
-        "세종대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "세종대학교",
-          "matched": true,
-          "candidate_regions": [
-            "서울"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "세종대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "서울"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "bb86d449294c1c5e62c38ea2",
-      "title": "경동대 간호학과 학생팀, 의료폐기물 연구로 환경학술포럼 연구논문 공모 장려상",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIMjRWX0dHVWRaME1MbTg3S3hBcWJRdHNZc1FKNnVGVGF6bHQ1YnZiWkhSYkRUS1pHdk1ramhIelRBem1nRWpnaGk4VkNjTEZWXzlGZTJkZXltd25zeTJWYk1tVW1zQQ?oc=5",
-      "extracted_universities": [
-        "경동대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "경동대학교",
-          "matched": true,
-          "candidate_regions": [
-            "강원",
-            "경기도"
-          ],
-          "region_resolution": "campus_candidates"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "경동대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "강원",
-        "경기도"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "e60597dcc5044ec9559667d9",
-      "title": "혜전대, 지역사회 서비스 고도화 사업 성과 공유",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fLWxWS1V0ekJzd0s3cGhqQ3NTZlBQMTlWd3ZKZ0IwV0Q1bDZnUG80TGtHWDlybTN3czRLMS1sTnd5dUVpUF9UVFNzZHdMRWY3ZU5QZE1NZVRBNzZRQXdoS3FHemlZUGxxZUx0ZnhtRGhma040?oc=5",
-      "extracted_universities": [
-        "혜전대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "혜전대학교",
-          "matched": true,
-          "candidate_regions": [
-            "충남"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "혜전대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "충남"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "57d6b75b8bb9d215fedc6d02",
-      "title": "호서대 산학협력단 초등돌봄/교육 운영 성과로 교육부장관 기관 표창",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBEbVdQY1pxVmhDR2xLNWpqVmprSno1cnhPV1ZBWmlsSUhmZDVaQXp0UzB5ZFRjN0lyWk55ZkEwVFVDWlFiYVJiTmQyWmFOMUxQZ0RtdDRtOERUdkpSUWl1UUtDSVpFeFZIRnptOQ?oc=5",
-      "extracted_universities": [
-        "호서대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "호서대학교",
-          "matched": true,
-          "candidate_regions": [
-            "충남"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "호서대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "충남"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "6fa6f32afa17e3ca2a0528c8",
-      "title": "국립금오공과대, 130여 명 참석 정책포럼서 구미 성장전략 논의",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5qbE9JbDRVeUVHd014cVNWV0RpMUEyQWdBMWtHMUtLN1daNVFRNFBYQ3ZmMzJDcXhCT3hmbk5uancxRjhYa2w2MFNtSE5SYXRBTlgzWk5Ic0ZtZmVsbmU5NXZ1V05DUQ?oc=5",
-      "extracted_universities": [
-        "국립금오공과대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "국립금오공과대학교",
-          "matched": true,
-          "candidate_regions": [
-            "경북"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "국립금오공과대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "경북"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "286b4657193828bb19ab2101",
-      "title": "의료·교육시설 함께 쓴다…삼육서울병원·서울시립대 업무협약",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBnTFVrUmRDdFExcTAwRjNQX1QwOU1NeG9kSzY2XzgwTkJWeXM1MGFHYVdBdVlwdHhuMm1obFNoeV9vTlhhNmY0NmFkclZsbEtncnlYWHptdmg4T3hTbGpZQ211aFhHclllQWo2bVlR?oc=5",
-      "extracted_universities": [
-        "서울시립대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "서울시립대학교",
-          "matched": true,
-          "candidate_regions": [
-            "서울"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "서울시립대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "서울"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "e631f22727a7de2036147206",
-      "title": "감사원 “인천대 유담 교수 채용 과정서 공정성 훼손”",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8wRnJSNzlTN19VRE5YdUV4Zkd2bm9jZ0tsV3VFMk5LUGdvb3hJSFhpdGZpNzItM1R6V1Z6YlJiekdTWTA3bkRDbEpMS29OUVpER0xkcjBzQTZDLVZBckJ1VGdZYlp5RGphcWJHUy15Yw?oc=5",
-      "extracted_universities": [
-        "인천대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "인천대학교",
-          "matched": true,
-          "candidate_regions": [
-            "인천"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "인천대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "인천"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "0dd59ea769bf4628fd9a75be",
-      "title": "수원대 영화예술전공 졸업영화제 10편 작품 온라인 상영",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14MkY5bjRidlFxaEs4QUFEQ291cHFqamNCYksxbWlsQmZpaWZrcmpmNUsxX1I0VXlxTmlpU1kxMVB3ODNlaV9zeFAwcjJoZERYdnVxY0lmTjFWcnpIc3ZqVXpWSFh1ckZnVEE?oc=5",
-      "extracted_universities": [
-        "수원대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "수원대학교",
-          "matched": true,
-          "candidate_regions": [
-            "경기도"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "수원대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "경기도"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "55afc5d90c1160f8ad8e72f7",
-      "title": "김포대 2026 통합 성과공유회 개최.. '김포미래교육혁신위원 36명 위촉 AI 협력과제 논의'",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tcUllYUJ1Q09ZOEdmXzhRSWlzQWVzR3VkeDdfTWRheW5WWVlVaWl4OXU3a1RtLXI2bHowajZwNkpWYk1GWU15SnNBNDktTmJWUUdaV3NicUJ1b3B0UEtKaW5lVjRBRGo1STJfQw?oc=5",
-      "extracted_universities": [
-        "김포대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "김포대학교",
-          "matched": true,
-          "candidate_regions": [
-            "경기도"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "김포대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "경기도"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "9f9c6df9acf32c82ac73dfe9",
-      "title": "넥센타이어, 중앙대와 미래 모빌리티 타이어 3종 개발",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96cXVXQTIyaHd2aDdMSUpKUkpYbFN2OWY0OVZyTTB6NTliaThNQ01QbmRIYTBMazQ2U3M5c2FESW1TdUxYSVBCY1hSaHQydkF6N3FXYWpMSGJ2QzdnUk54XzlIS2V5R3M1cWJ6Ng?oc=5",
-      "extracted_universities": [
-        "중앙대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "중앙대학교",
-          "matched": true,
-          "candidate_regions": [
-            "경기도",
-            "서울"
-          ],
-          "region_resolution": "campus_candidates"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "중앙대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "경기도",
-        "서울"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "e617d0e8040339770ca3578b",
-      "title": "아주대 공공정책대학원, 개원 30주년 기념 홈커밍데이 개최",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tNGx5VmdZcGF4U25NcGxMYjlNQnUwZkdtd2RFT1JOd0hlOEU3UW1LY0hDR3ZJZFE4Tml2NXVXbEJYanZwM1RtTE5rMnBxcTc2VW5WQXMxMFphdmxEV180aElMdDBOS25PSVEwR9IBb0FVX3lxTFBnaEwzOEpudjVEWm9rQ3BydmlqbmxsVWpiZUNZNEtJTXpKR21xajc1OTliNW9EdEZXN2l5ci1jcVF2T2p0R2o2TWxXdWlKSWVWRHFMRXhoT21MMmFiVzFhcHJhLUQ0VmY4SXMyNnlpdw?oc=5",
-      "extracted_universities": [
-        "아주대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "아주대학교",
-          "matched": true,
-          "candidate_regions": [
-            "경기도"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "아주대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "경기도"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "bdb39a54ef0acc7e4fbce019",
-      "title": "아주대 공공정책대학원, 개원 30주년 기념 홈커밍데이 개최",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1FQjFMQ0t3ckZSeWgtYUpLdjlWZkRZbjVTOXdMc2YzRWdrTEI0ZVdJMFg2YWEyc1dHT2JuVUdZcjMyUlgyelR1YUdhN29qUHd2X05vX1ZucjM1LVlGZ3Jpa3l3dTNJd1RFOTM00gFvQVVfeXFMUGdoTDM4Sm52NURab2tDcHJ2aWpubGxVamJlQ1k0S0lNekpHbXFqNzU5OWI1b0R0Rlc3aXlyLWNxUXZPanRHajZNbFd1aUpJZVZEcUxFeGhPbUwyYWJXMWFwcmEtRDRWZjhJczI2eWl3?oc=5",
-      "extracted_universities": [
-        "아주대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "아주대학교",
-          "matched": true,
-          "candidate_regions": [
-            "경기도"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "아주대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "경기도"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "2f8cf4df73e6f9b05e7b184f",
-      "title": "대림대, 전공 역량 빛난 '대림 테크페어 2026' 우수작품 시상",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1uWVV1cGhFbmgycU1iUi1XOHZwOTREWjRvMGdmTFc4MU80RDFPblk2MWM1YUhyV2FJNW4xUzZ4T19zRXVGUUthVEV3eTlvanJGTEZYNmVMSXMzYk4xX3dvc3dGX1BsUQ?oc=5",
-      "extracted_universities": [
-        "대림대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "대림대학교",
-          "matched": true,
-          "candidate_regions": [
-            "경기도"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "대림대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "경기도"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "3438f21172db3d7d24a8fcb1",
-      "title": "영남이공대 소프트웨어융합과, 전국 AI·SW 경진대회 6관왕 '기염'",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE11NW81SElFcDdZU29DaFlOUndxS1ZuUTZjT2pBZXFXV3Z6ZVpKVmt1WjQxYjhpRTVBcTNpWjZ1dkFUamRPWXR0d01HblVGdw?oc=5",
-      "extracted_universities": [
-        "영남이공대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "영남이공대학교",
-          "matched": true,
-          "candidate_regions": [
-            "대구"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "영남이공대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "대구"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "01029ad364f9bf92fa79b7b0",
-      "title": "맹찬형 연합뉴스 선임기자, 동국대 ’자랑스러운 언론동문인상’",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzQ21GY1A0TTNmOGVZRnNPWEY1bnNvR05IZTBRQndrS0xQOTd3QXVhNXZuZnBUVGo5NHM2eUV3Z2ROb2dEdnBicjFOODlramFwXzRrempLSktWejFKS3JkMGNfejhaa28?oc=5",
-      "extracted_universities": [
-        "동국대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "동국대학교",
-          "matched": true,
-          "candidate_regions": [
-            "경북",
-            "서울"
-          ],
-          "region_resolution": "campus_candidates"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "동국대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "경북",
-        "서울"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "d236d5cc6a8b28e52083abfd",
-      "title": "동의과학대 이혜랑 학생 1급 응급구조사 국가시험 전국 수석.. '학과 합격률 94.3%'",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wRnVrRzJPYTVKY1VsdTFnb09sRVpRYS1xUVV1eU9TVDFRcjZCSHViRVdOZHpJamR6cnhUMmFmN3VKVi1MZWNOVnhCNjhwaDNORUIydDI1MXVKTXpzd1NYLW9GbTJSLUoyT0FFNA?oc=5",
-      "extracted_universities": [
-        "동의과학대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "동의과학대학교",
-          "matched": true,
-          "candidate_regions": [
-            "부산"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "동의과학대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "부산"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "5eeedfd0c38682b952f7a6d9",
-      "title": "[2027 정시특집] 성균관대, 정시서 총 1708명 선발...수능 ‘우수 영역 순’ 반영 도입",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9CQy1yNTZXeXRvM1JmbkdFZ2ZwVzFDZTlRRWRvMzlVeUlraFVfSjJWSUZybVlGMmZ5TUt2WUpBOEpyV05GX0dCRUw5TE1QYzBwX0ZSQUZsUnYteUhRSVdsNnlBNzcwTXVhb3JvekkycFppUdIBckFVX3lxTE9CQy1yNTZXeXRvM1JmbkdFZ2ZwVzFDZTlRRWRvMzlVeUlraFVfSjJWSUZybVlGMmZ5TUt2WUpBOEpyV05GX0dCRUw5TE1QYzBwX0ZSQUZsUnYteUhRSVdsNnlBNzcwTXVhb3JvekkycFppUQ?oc=5",
-      "extracted_universities": [
-        "성균관대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "성균관대학교",
-          "matched": true,
-          "candidate_regions": [
-            "경기도",
-            "서울"
-          ],
-          "region_resolution": "campus_candidates"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "성균관대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "경기도",
-        "서울"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "eeaa837cad53fbbabb7f05f0",
-      "title": "[2027 정시특집] 동덕여대, ‘제2의 창학’ 기치 아래 정시 559명 선발...AI·융합 혁신 가속",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBZR1BHUE9rWTI2bWNfNFhZYmJ5U1FqTzJXcVRYcTVia3dXbThLR1E5WnBlRGI5czlTTXctaWN3MVNCczJHMEowTldFVERJWG5aQmE2WFhWQjQySm44eTVkai1aY3U1NXlBZnNtY0Q2V3IxUdIBckFVX3lxTFBZR1BHUE9rWTI2bWNfNFhZYmJ5U1FqTzJXcVRYcTVia3dXbThLR1E5WnBlRGI5czlTTXctaWN3MVNCczJHMEowTldFVERJWG5aQmE2WFhWQjQySm44eTVkai1aY3U1NXlBZnNtY0Q2V3IxUQ?oc=5",
-      "extracted_universities": [
-        "동덕여자대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "동덕여자대학교",
-          "matched": true,
-          "candidate_regions": [
-            "서울"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "동덕여자대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "서울"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "0fe53122dcc27b467db295e3",
-      "title": "호서대, 온 가족이 함께 즐기는 ‘AI·SW 패밀리데이’ 개최",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40SWNIMXhWa1FZNExtc3lzVFR1ZmRjQkMzX2RYV2pqaExsVnZGTFBQbXRBTjhMVEN3MXJRUmNhUGI0SG5DbkFIUlViR1E3eXJwSFJMRnczc1FEd1QtVVRObzg5YTdkMHBPakxKV2MwbFA?oc=5",
-      "extracted_universities": [
-        "호서대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "호서대학교",
-          "matched": true,
-          "candidate_regions": [
-            "충남"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "호서대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "충남"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "869f71cafdec8dfa868d168f",
-      "title": "동남보건대 유아교육학과, ‘2026 아해마당’ 성황리에 개최",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fWFhEMWM0bFhfdm0waE1FYm5VVGdlVWJfUU5ldzhPbEdSNEVLejFFUEpJZURjZTl5VTRlaW9ZR0YteENqRzNUaWplZXU2QlJHbXVsdlRTcW5SNi1yeENWSXZuc3hGdw?oc=5",
-      "extracted_universities": [
-        "동남보건대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "동남보건대학교",
-          "matched": true,
-          "candidate_regions": [
-            "경기도"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "동남보건대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "경기도"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "9987eb52391b95cb1523f849",
-      "title": "한국기술교육대, ‘STEP 이러닝 내용전문가’ 모집",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5Q1QwM1I4TlNud3NGenZ5eE9XU1dnTWZQX1N4OXRfYlRnX2NkV3lUMnhJZWwyblEwWHI2SS1BUmpZOC1NcVpPS0x2cnZkVzd6eVJrTzl0am9VX0JUVmdiSnQzOUtlUQ?oc=5",
-      "extracted_universities": [
-        "한국기술교육대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "한국기술교육대학교",
-          "matched": true,
-          "candidate_regions": [
-            "충남"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "한국기술교육대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "충남"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "3c82c64ab73a7b693c4fce60",
-      "title": "넥센타이어, 중앙대와 미래 모빌리티 콘셉트 타이어 3종 개발",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE84YmFMN3U0dXlscVZkWDY3M3FQMVRRTXl1MGRpUFJmSmNZUE0yNUtjZzBlQzJRQ1Z1Nk9sMTVqRTR1RXNEbW5Hc21QRnJ5b1VCZGhPZQ?oc=5",
-      "extracted_universities": [
-        "중앙대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "중앙대학교",
-          "matched": true,
-          "candidate_regions": [
-            "경기도",
-            "서울"
-          ],
-          "region_resolution": "campus_candidates"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "중앙대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "경기도",
-        "서울"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "43a339b82468000010f55c18",
-      "title": "인하대 제9회 인하인천미래디자인포럼 개최.. '지역 문제 해결 위한 대학 역할/운영 개선 논의'",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE14Y0NNalM2Z3R6Vl9kOW80b2xiS1pLaXFvd0RmZEdUMGpzYXRXb2pZTGxHTjc1dHlwU3pJUDZ3UU1QTXJDQll2V0h6VGVzckQ0ZzhnZmhSOWNkZXo3MUY2RE9zYmJ1aE5VYlptaQ?oc=5",
-      "extracted_universities": [
-        "인하대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "인하대학교",
-          "matched": true,
-          "candidate_regions": [
-            "인천"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "인하대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "인천"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "70a3e72a3d84a012b138b60c",
-      "title": "분당서울대병원·KAIST, 위암 조직 헬리코박터균 면역항암제 효과 저하 확인",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1MY0FsRl83UU94YXVDXzV3UmdWN3g2dTAtZmk3UnhfNmJjX3pKR2xDdVNTU1pUSXdnckVWUVdHUWNxSTZRWWRmdlFaNUdfeVJmNlh0c1BTWQ?oc=5",
-      "extracted_universities": [
-        "서울대학교",
-        "한국과학기술원"
-      ],
-      "directory_matches": [
-        {
-          "name": "한국과학기술원",
-          "matched": true,
-          "candidate_regions": [
-            "대전"
-          ],
-          "region_resolution": "unique_verified_location"
-        },
-        {
-          "name": "서울대학교",
-          "matched": true,
-          "candidate_regions": [
-            "경기도"
-          ],
-          "region_resolution": "verified_campus"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "한국과학기술원",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        },
-        {
-          "name": "서울대학교",
-          "campuses": [
-            "분당서울대학교병원"
-          ],
-          "status": "matched",
-          "confirmed": true
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [
-        "기사에 여러 대학 등장"
-      ],
-      "classified": true,
-      "result": [
-        "경기도",
-        "대전"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "8d5e5e0d1bfc260937c37980",
-      "title": "한국공학대 한현성 석사과정생, SNS 추천 설명을 보는 이용자 기준 분석",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzUTA2c1Zqdi1mTnFhSlBtWjBVbEpCaHppSElmb19sckNKTm1UcFVUQnc3cFg4YzdxRzNweE9rVlM5eW9wYmg1YllvcXQ4N0dPc2VtZ250UVQ5RDZUZFN2NS1yNEE3OFlnRVhZRQ?oc=5",
-      "extracted_universities": [
-        "한국공학대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "한국공학대학교",
-          "matched": true,
-          "candidate_regions": [
-            "경기도"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "한국공학대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "경기도"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "9fd66658d4837bac49833099",
-      "title": "맹찬형 연합뉴스 선임기자, 동국대 제1회 '자랑스러운 언론동문인상'",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CUmRCVUNsWmFxeEJTSGFCWWE5OVZ6YVpFdWI0Qy15UWZvWG81eWwtbno4SEh5VWhVbGxJd3pLalltbjZDLUY0VFRZZG9mVzJya3FHM0g5NWowWFXSAWBBVV95cUxPb180Snd1Uy13SFhZSzF6M25kS0dlRVNkRzd1T3M4Rm5KdU16UFNxOERBY1FWcUVYX3pkQ2s2MlQwdVJNNXlveWtCY1FJOHNXMlhJQkNLd0kwbmRWcWFUcW4?oc=5",
-      "extracted_universities": [
-        "동국대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "동국대학교",
-          "matched": true,
-          "candidate_regions": [
-            "경북",
-            "서울"
-          ],
-          "region_resolution": "campus_candidates"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "동국대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "경북",
-        "서울"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "42fd544aafe24bcff5e1a03e",
-      "title": "이승헌 (연세대학교, University of Toronto) | 한빛사 인터뷰 > 한빛사",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMEUxZzZlTVJRYk5KU01mY2wxMFo1bERkTDdmejNKcXEyQXJlYWszNnNYRjlqcmhZMzBCRFZ2cG5wWmtrSE96ODlacnZPVUF1N2pVWkFoYVVzTWNlTlZLRG1Yd1FObU5RR3p4YVFZWGd3VmhZZTJYbDBxblMxX3UtNS0tdWRYcUxxWGljTDFMYjU?oc=5",
-      "extracted_universities": [
-        "연세대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "연세대학교",
-          "matched": true,
-          "candidate_regions": [
-            "강원",
-            "서울",
-            "인천"
-          ],
-          "region_resolution": "campus_candidates"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "연세대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "강원",
-        "서울",
-        "인천"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "64b19f476f4c96d687e15279",
-      "title": "동신대, 조절 T세포 활용 ‘면역 치료제 개발’ 세미나",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE84YjRsb2dDV0FhS3ZRV3hWMGw4S2xDLWU0c2dRQWk4TG1NdUI2UmxqMHZpTDhHM0xsdU5PX1ZaVktPMElEUnAyRW1LeHVJWU5BQXQweVFFUkE5VFZ5U0dR?oc=5",
-      "extracted_universities": [
-        "동신대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "동신대학교",
-          "matched": true,
-          "candidate_regions": [
-            "전남"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "동신대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "전남"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "db71b3dd912d59ad50aba6c5",
-      "title": "감사원 \"유승민 딸 유담 인천대 교수 임용 과정 특혜· 부정청탁... 1차 심사 6위→2위\"",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wLWw0RkZPZnhzaUlpLXNHdlhmNzBJN0s5M0FRUWhMYlhMbDItTUhSbm9CU05sLWtxLUNzdEF2d2dFSkdidnBkZFZMLWZWQS1VQXpvYTd0VEpEU3RWd3hvUw?oc=5",
-      "extracted_universities": [
-        "인천대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "인천대학교",
-          "matched": true,
-          "candidate_regions": [
-            "인천"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "인천대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "인천"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "912feb2074e0726700ff8d95",
-      "title": "조선대, ‘천원의 아침밥’ 이용 학생 3만3000명 돌파",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qdmFwUjdyWjdodjk4MHJrZUxINDJpMDkzb2dIVUtfRFZwVUVSWUdxTUxvaTU2TGRiX3VzZlg2emQ4MExpNEVBcldzSWNuZkdFc0JvMnFBdEpiRWFaYVlN?oc=5",
-      "extracted_universities": [
-        "조선대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "조선대학교",
-          "matched": true,
-          "candidate_regions": [
-            "광주"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "조선대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "광주"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "0a9bc397a4ec004fbb687ce8",
-      "title": "광주대, 디지털 도구 활용 취업 설계 프로그램 운영",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JU1NJN01fTHRfMjZ6bmc0d21RMERLWGFKSUhmU1hTa05uNTAzX2llZXdaZXc0M1hQN2FBd2FRX21sa2Eyb1F1R013ejRQYXdoQVZ3eXllV2QyWmIxT3I4?oc=5",
-      "extracted_universities": [
-        "광주대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "광주대학교",
-          "matched": true,
-          "candidate_regions": [
-            "광주"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "광주대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "광주"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "13c499fa6cb7b030943b21ba",
-      "title": "경북도, 국립경국대 의대 연계 바이오의료 산업 거점 조성 추진",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBGYUtHRzNuS0twY21KUlZmdXlfSVB0aWNJd3hRME1EdFVVV1J5c1NGQWRGeUVYdFQyOEQzV1oxQnBMUThnZWRTRU81Ym5LTmtsOXJnYU4wQ1FPVXZ3NnlCRWRzYklKXzNYS0ZENjZfaU8?oc=5",
-      "extracted_universities": [
-        "국립경국대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "국립경국대학교",
-          "matched": true,
-          "candidate_regions": [
-            "경북"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "국립경국대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "경북"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "0129860c38d3cb1482ca6414",
-      "title": "강원대 강릉캠퍼스, 강릉시·앵커기업·연구기관과 손잡고 반도체·세라믹 산업 육성 및 청년 정주 기반 마련",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1MLXlhZDRQaXR0ZXN4dVRfR3BRWURDNXRMWHFCcVdvckxyZnVXR2dKd3JDTk5TdzJlRzQ3SUlpcUZWZFcycEpmdUdWRkFlVXlO?oc=5",
-      "extracted_universities": [
-        "강원대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "강원대학교",
-          "matched": true,
-          "candidate_regions": [
-            "강원"
-          ],
-          "region_resolution": "explicit_campus_locality"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "강원대학교",
-          "campuses": [
-            "강릉캠퍼스"
-          ],
-          "status": "region_only",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "강원"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "17877118b17f9a883ed6948b",
-      "title": "한동대 국제법률대학원, 스텟슨 환경모의재판 동아시아 지역 우승",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BVkU4aWh6UWdLeWo5c1BIVjFsbGJKQlV5d0pneXZ2RnlGelNwSElaMXZMWmNmeEliakZQRVBqeDRHaGFST1hSZnpST3Bmc1M1SGstcXVQSnhyQnowZWpLV3NaMEcxU1k?oc=5",
-      "extracted_universities": [
-        "한동대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "한동대학교",
-          "matched": true,
-          "candidate_regions": [
-            "경북"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "한동대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "경북"
       ],
       "ambiguous_names": [],
       "additional_confirmation_names": [],
