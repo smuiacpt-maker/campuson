@@ -410,6 +410,167 @@
   "reason_counts_overlap": true,
   "articles": [
     {
+      "id": "d735ce3cd35e9ac682e20311",
+      "title": "\"이름 걸고 쓰니 더 신뢰\"…SNS시대 부활한 '대자보'",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901278&plink=RSSLINK&cooper=RSSREADER",
+      "extracted_universities": [
+        "고려대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "고려대학교",
+          "matched": true,
+          "candidate_regions": [
+            "서울",
+            "세종"
+          ],
+          "region_resolution": "campus_candidates"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "고려대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "서울",
+        "세종"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
+      "id": "2f0c1df4440d221e5f12b078",
+      "title": "서울대, 22일 저녁 총회 소집…'대법원장 탄핵 규탄' 논의",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901260&plink=RSSLINK&cooper=RSSREADER",
+      "extracted_universities": [
+        "서울대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "서울대학교",
+          "matched": true,
+          "candidate_regions": [
+            "서울"
+          ],
+          "region_resolution": "verified_campus"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "서울대학교",
+          "campuses": [
+            "관악캠퍼스"
+          ],
+          "status": "matched",
+          "confirmed": true
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "서울"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
+      "id": "2286e656b353c2b18a005f40",
+      "title": "가천대, 2027학년도 수시합격생 예비대학 개최",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9KZ3g5eDQzTXllQ1RPUnBNR3R6U2psbjRiZGZXcGhHbno2Nk9sSWZWQ09JdEczWWRSUnp4OFB4X2FxQzdXNUduUHczNXlHbFQzMHRWTnB1TlotTzR0VjFVME01elcwQQ?oc=5",
+      "extracted_universities": [
+        "가천대학교",
+        "예비대학"
+      ],
+      "directory_matches": [
+        {
+          "name": "가천대학교",
+          "matched": true,
+          "candidate_regions": [
+            "경기도",
+            "인천"
+          ],
+          "region_resolution": "campus_candidates"
+        },
+        {
+          "name": "예비대학",
+          "matched": false,
+          "candidate_regions": [],
+          "region_resolution": "directory_missing"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "가천대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [
+        "대학 주소록 미등록"
+      ],
+      "classified": true,
+      "result": [
+        "경기도",
+        "인천"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [
+        "예비대학"
+      ],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
+      "id": "bf420270593141d42317afec",
+      "title": "세종대 산업대학원 부동산AI융합학과-빌딩로드부동산중개, 산학협력 위해 ‘맞손’",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9walpxT1FoRldOY1BMTV92S2o0OWNkVmZaZm5GMUwwUjRkZGZxbUJCeHFnak9ULWxhZWVfejdNY1VlX19oX2w4bUV1UjZhWlhuNFdSRUNXb0FZQlJvbkJPd1U0M1VKNjdmR2JOX1FB0gFyQVVfeXFMTUxDSlpsYjVoYkNEU1k5alpXSlRORERmSTZVRHVjRDJnSmdleGxSWHdONzhVZ3BrcWhOM3RUY09odnVYX1R2NGw2dXlIem5KRUFtUy1hU0ZKZWdyNVpLWUFnZTNId1h4UXk3ZFUzMVE4cWN3?oc=5",
+      "extracted_universities": [
+        "세종대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "세종대학교",
+          "matched": true,
+          "candidate_regions": [
+            "서울"
+          ],
+          "region_resolution": "unique_verified_location"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "세종대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "서울"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
       "id": "d2c312987d2a352b77a93fdc",
       "title": "도심은 탄핵 찬반 집회…대학가는 총회 확산",
       "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901133&plink=RSSLINK&cooper=RSSREADER",
@@ -186083,186 +186244,6 @@
       "classified": true,
       "result": [
         "인천"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "27c78f9deac09d90b84d3325",
-      "title": "선문대, ‘2026년 천원의 아침밥 우수사례 공모’ 대상 영예",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE14bnNycnVkeEJlR0xWTWRVRW9TVXFGNnNlR04tWDEtT2JodXBuVVdDSWMwZ1hnSks2MlUydHBmWVhUbW52UzU4Rl9BdnpnOWNXZVp5ZkRBOWdDN1BIN2VPRm1DUDNySnNNWk10dw?oc=5",
-      "extracted_universities": [
-        "선문대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "선문대학교",
-          "matched": true,
-          "candidate_regions": [
-            "충남"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "선문대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "충남"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "67d5bcd7b9bdecd3ca2a0ed5",
-      "title": "서영대 동아리, 환우 위한 손뜨개 모자 100개 기증",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE01MlFRcXc3T3VGdmx4X3ZuNW1WcVJPWHB2bUpwWEF0RGpkQXY3Mi1NQ1hZRmRobFpER0ZHdC1lTU51RlVKSFJGUjRqMzVBWlRlOGkzN1ZKTnZDa0lKcGVWRzRmOVloRVFPQWZr?oc=5",
-      "extracted_universities": [
-        "서영대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "서영대학교",
-          "matched": true,
-          "candidate_regions": [
-            "광주"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "서영대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "광주"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "fd742a3f1e3a94cfa62b5157",
-      "title": "충남대, 공주대 통합 또 제동…평의원회서 신청서 부결",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5EdktUcEZOR1prWXRFOENNRkhVSnlIZ1JYaW85Tm1RdFdEYS03WW1IaDY5VnBSaUEtMmRyemF2cUs2d0E1RTl0eU9ZcTBpdGIzQkVvMFNyMUI0Wm9ENzNoUHNyb2Y2WTRNdS1TSnc0WFpEcG8?oc=5",
-      "extracted_universities": [
-        "국립공주대학교",
-        "충남대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "충남대학교",
-          "matched": true,
-          "candidate_regions": [
-            "대전"
-          ],
-          "region_resolution": "unique_verified_location"
-        },
-        {
-          "name": "국립공주대학교",
-          "matched": true,
-          "candidate_regions": [
-            "충남"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "충남대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        },
-        {
-          "name": "국립공주대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [
-        "기사에 여러 대학 등장"
-      ],
-      "classified": true,
-      "result": [
-        "대전",
-        "충남"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "5f831e4cc56cb9414f1c6084",
-      "title": "충남대, 공주대 통합 또 제동…평의원회서 신청서 부결",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1VMDdkV2R2MWVMblhCWHkzNHM4OU1XN0NGMTZ1SHZCdUpWYmJXQ3l2eTVDRVJCYlo2UHJFTEh3U2Zvak1VMVZfdWtPcVFLYzJ2c1VwdTJyME55QVXSAWBBVV95cUxOalZKS2F0X01LWUx0SXQyQlBFbzNqc2hVUEtrYWVFLUJXQklqcnMxWnpkVENDLU1KbmVXSnBqMmwtY2NaSjh6MTZieldpVkNMSGQ0V21PY0x5aHR5bXIwTUI?oc=5",
-      "extracted_universities": [
-        "국립공주대학교",
-        "충남대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "충남대학교",
-          "matched": true,
-          "candidate_regions": [
-            "대전"
-          ],
-          "region_resolution": "unique_verified_location"
-        },
-        {
-          "name": "국립공주대학교",
-          "matched": true,
-          "candidate_regions": [
-            "충남"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "충남대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        },
-        {
-          "name": "국립공주대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [
-        "기사에 여러 대학 등장"
-      ],
-      "classified": true,
-      "result": [
-        "대전",
-        "충남"
       ],
       "ambiguous_names": [],
       "additional_confirmation_names": [],
