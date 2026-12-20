@@ -5,7 +5,7 @@
   "feed": "https://www.ntis.go.kr/rndgate/unRndRss.xml?prt=100"
  },
  "status": "ok",
- "updated_at": "2026-12-20T08:37:14+00:00",
+ "updated_at": "2026-12-20T15:05:25+00:00",
  "categories": {
   "status": [
    "접수예정",
@@ -1243,19 +1243,6 @@
    "open_date": "2026-11-10",
    "close_date": "2026-11-27",
    "budget_won": 1200000000,
-   "first_seen": "2026-11-17",
-   "status": "마감"
-  },
-  {
-   "id": "ntis-1281132",
-   "title": "2026년도 제3차 기계장비산업기술개발사업 신규지원 대상과제 공고",
-   "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1281132",
-   "ministry": "산업통상부",
-   "agency": "한국산업기술기획평가원",
-   "posted_date": "2026-10-22",
-   "open_date": "2026-10-29",
-   "close_date": "2026-11-20",
-   "budget_won": 11402000000,
    "first_seen": "2026-11-17",
    "status": "마감"
   },
