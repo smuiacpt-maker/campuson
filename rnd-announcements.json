@@ -5,7 +5,7 @@
   "feed": "https://www.ntis.go.kr/rndgate/unRndRss.xml?prt=100"
  },
  "status": "ok",
- "updated_at": "2026-12-23T01:34:59+00:00",
+ "updated_at": "2026-12-23T15:56:52+00:00",
  "categories": {
   "status": [
    "접수예정",
@@ -870,110 +870,6 @@
    "status": "마감"
   },
   {
-   "id": "ntis-1283030",
-   "title": "「K-문샷 BCI미션 신규사업 기획을 위한 영장류 기능 뇌지도 구축 기획 연구」 정책연구과제 공고",
-   "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1283030",
-   "ministry": "과학기술정보통신부",
-   "agency": "국가과학기술연구회",
-   "posted_date": "2026-11-13",
-   "open_date": "2026-11-13",
-   "close_date": "2026-11-23",
-   "budget_won": 99000000,
-   "first_seen": "2026-11-17",
-   "status": "마감"
-  },
-  {
-   "id": "ntis-1282959",
-   "title": "「K-문샷 휴머노이드 미션 달성을 위한 신규 R&D 사업 기획 연구」 정책연구과제 공고",
-   "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1282959",
-   "ministry": "과학기술정보통신부",
-   "agency": "국가과학기술연구회",
-   "posted_date": "2026-11-13",
-   "open_date": "2026-11-13",
-   "close_date": "2026-11-23",
-   "budget_won": 120000000,
-   "first_seen": "2026-11-17",
-   "status": "마감"
-  },
-  {
-   "id": "ntis-1282958",
-   "title": "「초고효율 다중접합 태양전지 실증센터 구축사업 기획연구」 정책연구과제 공고",
-   "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1282958",
-   "ministry": "과학기술정보통신부",
-   "agency": "국가과학기술연구회",
-   "posted_date": "2026-11-13",
-   "open_date": "2026-11-13",
-   "close_date": "2026-11-23",
-   "budget_won": 100000000,
-   "first_seen": "2026-11-17",
-   "status": "마감"
-  },
-  {
-   "id": "ntis-1282957",
-   "title": "「신약개발 AI-ready 학습과 벤치마크 데이터 구축사업 기획 연구」 정책연구과제 공고",
-   "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1282957",
-   "ministry": "과학기술정보통신부",
-   "agency": "국가과학기술연구회",
-   "posted_date": "2026-11-13",
-   "open_date": "2026-11-13",
-   "close_date": "2026-11-23",
-   "budget_won": 100000000,
-   "first_seen": "2026-11-17",
-   "status": "마감"
-  },
-  {
-   "id": "ntis-1282955",
-   "title": "「K-문샷 미션 지향형 연구개발성과의 활용·확산 등 후속연계 기획 지원방안 연구」 정책연구과제 공고",
-   "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1282955",
-   "ministry": "과학기술정보통신부",
-   "agency": "국가과학기술연구회",
-   "posted_date": "2026-11-13",
-   "open_date": "2026-11-13",
-   "close_date": "2026-11-23",
-   "budget_won": 280000000,
-   "first_seen": "2026-11-17",
-   "status": "마감"
-  },
-  {
-   "id": "ntis-1282912",
-   "title": "「K-문샷 우주데이터센터 비즈니스 모델·민관협력 체계 도출 및 경제성 분석 연구」 정책연구과제 공고",
-   "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1282912",
-   "ministry": "과학기술정보통신부",
-   "agency": "국가과학기술연구회",
-   "posted_date": "2026-11-13",
-   "open_date": "2026-11-12",
-   "close_date": "2026-11-23",
-   "budget_won": 80000000,
-   "first_seen": "2026-11-17",
-   "status": "마감"
-  },
-  {
-   "id": "ntis-1282916",
-   "title": "「AI 과학자 독립 검증·재현 인프라 구축사업 기획 연구」 정책연구과제 공고",
-   "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1282916",
-   "ministry": "과학기술정보통신부",
-   "agency": "국가과학기술연구회",
-   "posted_date": "2026-11-12",
-   "open_date": "2026-11-12",
-   "close_date": "2026-11-23",
-   "budget_won": 60000000,
-   "first_seen": "2026-11-17",
-   "status": "마감"
-  },
-  {
-   "id": "ntis-1282915",
-   "title": "「PD 중심 국가 미션형 R&D 추진을 위한 법·제도 개선방안 연구」정책연구과제 공고",
-   "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1282915",
-   "ministry": "과학기술정보통신부",
-   "agency": "국가과학기술연구회",
-   "posted_date": "2026-11-12",
-   "open_date": "2026-11-13",
-   "close_date": "2026-11-23",
-   "budget_won": 100000000,
-   "first_seen": "2026-11-17",
-   "status": "마감"
-  },
-  {
    "id": "ntis-1282732",
    "title": "2027년 제2차 용역연구개발과제 주관연구기관 공모 공고",
    "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1282732",
@@ -1453,19 +1349,6 @@
    "budget_won": 0,
    "first_seen": "2026-11-17",
    "status": "마감"
-  },
-  {
-   "id": "ntis-1253341",
-   "title": "2026년도 스페이스파이오니어사업 신규과제 재공모",
-   "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1253341",
-   "ministry": "과학기술정보통신부",
-   "agency": "한국항공우주연구원",
-   "posted_date": "2026-01-09",
-   "open_date": "2025-11-24",
-   "close_date": "2026-12-23",
-   "budget_won": 22020000000,
-   "first_seen": "2026-11-17",
-   "status": "접수중"
   },
   {
    "id": "ntis-1205127",
