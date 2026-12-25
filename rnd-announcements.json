@@ -5,7 +5,7 @@
   "feed": "https://www.ntis.go.kr/rndgate/unRndRss.xml?prt=100"
  },
  "status": "ok",
- "updated_at": "2026-12-25T08:41:24+00:00",
+ "updated_at": "2026-12-25T21:27:23+00:00",
  "categories": {
   "status": [
    "접수예정",
@@ -805,19 +805,6 @@
    "status": "마감"
   },
   {
-   "id": "ntis-1283614",
-   "title": "「K-문샷 반도체 미션 성과제고를 위한 연구모델 기획 연구」 정책연구과제 재공고",
-   "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1283614",
-   "ministry": "과학기술정보통신부",
-   "agency": "국가과학기술연구회",
-   "posted_date": "2026-11-20",
-   "open_date": "2026-11-20",
-   "close_date": "2026-11-25",
-   "budget_won": 80000000,
-   "first_seen": "2026-11-24",
-   "status": "마감"
-  },
-  {
    "id": "ntis-1283612",
    "title": "2027년도 국립보건연구원 신규 연구용역과제(학술) 입찰 통합공고",
    "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1283612",
@@ -931,19 +918,6 @@
    "open_date": "2026-11-09",
    "close_date": "2026-12-04",
    "budget_won": 0,
-   "first_seen": "2026-11-17",
-   "status": "마감"
-  },
-  {
-   "id": "ntis-1282393",
-   "title": "「바이오헬스 핵심인재 글로벌 브릿지 연수 프로그램 (KHIDI-Stanford Biodesign) 연수생 모집 공고」 안내",
-   "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1282393",
-   "ministry": "보건복지부",
-   "agency": "한국보건산업진흥원",
-   "posted_date": "2026-11-06",
-   "open_date": "2026-11-06",
-   "close_date": "2026-11-25",
-   "budget_won": 1,
    "first_seen": "2026-11-17",
    "status": "마감"
   },
