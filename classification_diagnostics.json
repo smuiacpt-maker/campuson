@@ -1,10 +1,10 @@
 {
   "total": 5000,
-  "classified": 4789,
-  "unclassified": 211,
-  "unclassified_percent": 4.22,
+  "classified": 4788,
+  "unclassified": 212,
+  "unclassified_percent": 4.24,
   "failure_reason_counts": {
-    "대학명 인식 실패": 193,
+    "대학명 인식 실패": 194,
     "대학 주소록 미등록": 12,
     "대학명 중복 또는 모호함": 1,
     "캠퍼스 특정 불가": 16,
@@ -341,6 +341,44 @@
   ],
   "reason_counts_overlap": true,
   "articles": [
+    {
+      "id": "f58220c994155611a5e132c4",
+      "title": "동국대도 '탄핵 규탄' 결의…오늘 중고생 '교복행진'",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910763&plink=RSSLINK&cooper=RSSREADER",
+      "extracted_universities": [
+        "동국대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "동국대학교",
+          "matched": true,
+          "candidate_regions": [
+            "경북",
+            "서울"
+          ],
+          "region_resolution": "campus_candidates"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "동국대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "경북",
+        "서울"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
     {
       "id": "7da4f7cb6de351b3f67070a0",
       "title": "“영하 10도에 1,746명 모였다”…동국대 10년 만의 학생총회, ‘조희대 탄핵 규탄’ 97.5% 찬성",
@@ -1664,6 +1702,47 @@
       "result": [
         "전국"
       ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
+      "id": "df39c59e766235071686eee0",
+      "title": "교육부, 전국 대학에 ‘해외 IP 제한’ 보안 권고",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByRG5TSUxsZGgtT2hvbW1tS2t5SjMtWDJrTnpjWUtTd3p4V2FUXzJGMm9pRXQ4c3YxMElYeUtiR0wwNmxHanc3R0pIMmlYSjV2c21kMVNKMzdvMzRRVE10UWI2Z3pGNUk?oc=5",
+      "extracted_universities": [],
+      "directory_matches": [],
+      "campus_checks": [],
+      "failure_reasons": [],
+      "review_reasons": [
+        "대학명 인식 실패"
+      ],
+      "classified": true,
+      "result": [
+        "전국",
+        "해외"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
+      "id": "0bba37383648b97988ffcd07",
+      "title": "대학가 잇단 해킹…교육부, 전국 380여개 대학에 긴급 보안 권고",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xcklrSWNzMDBfelY0QjRTN2loOHBRdHJMOWlFeE52d2llUDJENko5b19KSmpZMlFIN0NzOGhLeU9lV01vWTBDSFNrRkpOeW5WcWd6YkNmcmhHQdIBX0FVX3lxTE9TZlVDdGJpM2FBVHpzalktd3lPenJXd3VoMXFHZVpsRzF5Zy13ZXJQcXBwN21Mcy1pTkxybUFuT3JGN0xPU1h3dGN2dDM2X2xvZldINEppcHlSRDdIcTJj?oc=5",
+      "extracted_universities": [],
+      "directory_matches": [],
+      "campus_checks": [],
+      "failure_reasons": [
+        "대학명 인식 실패"
+      ],
+      "review_reasons": [
+        "대학명 인식 실패"
+      ],
+      "classified": false,
+      "result": [],
       "ambiguous_names": [],
       "additional_confirmation_names": [],
       "background_universities": [],
@@ -3959,6 +4038,26 @@
         "대구",
         "부산"
       ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
+      "id": "b7d28ce6bbaee0e50afbdef1",
+      "title": "‘曺 탄핵소추 규탄’ 학생총회 앞둔 대학만 76곳… 37곳도 추진 중",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWGtXcDI5Ni0zV1J6SG12U29yM2szbEt2MWxLVjgtT2tPbEEwblZoczBLQnRiSmQ1S3YyaGIyNnlHSk5tc1R6SnZBQWdiVVY3dkllOEUtbGZfZE9MN19OMHVQZHFzbzdvMW1kZFdFdlFmRXlxVG1lMVl0VmhieS1XeE5iRDB5cUpVMlHSAZ4BQVVfeXFMTVB4UDhfUHNyXy0yWUpXcW90QUZ4dDNhRVpNZTk1MDk5SVRTRTNxMkxCOFdaVnVOdUI5R0pFakl6OUxqQmpGd0JySkhxZmdSTTA4TUdCaG5HRzZLVFFhWWs0T0xzVS1hX3plU1F5cldpbnQxbzNqMXpSbVlHWEhzNW5jSmtreGc3TmV4Wm94OW5MNE9sWEc2RnFKOFp1alE?oc=5",
+      "extracted_universities": [],
+      "directory_matches": [],
+      "campus_checks": [],
+      "failure_reasons": [
+        "대학명 인식 실패"
+      ],
+      "review_reasons": [
+        "대학명 인식 실패"
+      ],
+      "classified": false,
+      "result": [],
       "ambiguous_names": [],
       "additional_confirmation_names": [],
       "background_universities": [],
@@ -190096,150 +190195,6 @@
       "classified": true,
       "result": [
         "전북"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "b8b8b2c7ca6c5475068ad10a",
-      "title": "호서대, 고려대/보난자팩토리와 디지털금융포럼 개최 '규제와 레그테크'",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0wa3h5RDB1S2YxSXo5Rl81azRMSExHaU5SYmNQM1NvYXRwcHdSZktkaWlMTU5uVEkzaTRiWDUtVkE0aml5dkRId0tMejh2UGlsVFd6VndEZlYzbFJ2aU1lZmdDbjFacjdENWNVZA?oc=5",
-      "extracted_universities": [
-        "고려대학교",
-        "호서대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "호서대학교",
-          "matched": true,
-          "candidate_regions": [
-            "충남"
-          ],
-          "region_resolution": "unique_verified_location"
-        },
-        {
-          "name": "고려대학교",
-          "matched": true,
-          "candidate_regions": [
-            "서울",
-            "세종"
-          ],
-          "region_resolution": "campus_candidates"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "호서대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        },
-        {
-          "name": "고려대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [
-        "기사에 여러 대학 등장"
-      ],
-      "classified": true,
-      "result": [
-        "서울",
-        "세종",
-        "충남"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "acf963c43cfe575ce2f31777",
-      "title": "AI가 대신할 수 없는 것, 강의실의 ‘지적 교감’",
-      "url": "https://www.kyosu.net/news/articleView.html?idxno=214019",
-      "extracted_universities": [],
-      "directory_matches": [],
-      "campus_checks": [],
-      "failure_reasons": [
-        "대학명 인식 실패"
-      ],
-      "review_reasons": [
-        "대학명 인식 실패"
-      ],
-      "classified": false,
-      "result": [],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "cd17e73a4caf69567b1540b6",
-      "title": "성소(聖所)로서의 학교",
-      "url": "https://www.kyosu.net/news/articleView.html?idxno=214018",
-      "extracted_universities": [
-        "파리대학"
-      ],
-      "directory_matches": [
-        {
-          "name": "파리대학",
-          "matched": false,
-          "candidate_regions": [],
-          "region_resolution": "directory_missing"
-        }
-      ],
-      "campus_checks": [],
-      "failure_reasons": [],
-      "review_reasons": [
-        "대학명 인식 실패",
-        "대학 주소록 미등록"
-      ],
-      "classified": true,
-      "result": [
-        "세종"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [
-        "파리대학"
-      ],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "d961549c7e08e3b44a85b294",
-      "title": "경북보건대 간호학과 취업캠프",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQm1POVJyaENZUHFsZEFocHRRTTRXNTFYNDdWa0xCTWlGOE1GbUF6UnFpNEl0elFsVWZxX3g1ZHpqYXBZcmlueEw3Ykh5NUxERkxYQlpOUUFHcExYWm5xMWRTbm5OREtWeXkyaXhwNlo4Q0RySkIxOTJ2cFk1QW9FUVJ3?oc=5",
-      "extracted_universities": [
-        "경북보건대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "경북보건대학교",
-          "matched": true,
-          "candidate_regions": [
-            "경북"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "경북보건대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "경북"
       ],
       "ambiguous_names": [],
       "additional_confirmation_names": [],
