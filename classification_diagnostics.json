@@ -1,10 +1,10 @@
 {
   "total": 5000,
-  "classified": 4781,
-  "unclassified": 219,
-  "unclassified_percent": 4.38,
+  "classified": 4779,
+  "unclassified": 221,
+  "unclassified_percent": 4.42,
   "failure_reason_counts": {
-    "대학명 인식 실패": 202,
+    "대학명 인식 실패": 204,
     "대학 주소록 미등록": 12,
     "대학명 중복 또는 모호함": 1,
     "캠퍼스 특정 불가": 15,
@@ -337,6 +337,64 @@
   "reason_counts_overlap": true,
   "articles": [
     {
+      "id": "5cdd0d7b854f79d593581241",
+      "title": "강추위 속 동국대 학생총회…중고등학생들도 집회 연다",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910582&plink=RSSLINK&cooper=RSSREADER",
+      "extracted_universities": [
+        "동국대학교"
+      ],
+      "directory_matches": [
+        {
+          "name": "동국대학교",
+          "matched": true,
+          "candidate_regions": [
+            "경북",
+            "서울"
+          ],
+          "region_resolution": "campus_candidates"
+        }
+      ],
+      "campus_checks": [
+        {
+          "name": "동국대학교",
+          "campuses": [],
+          "status": "not_specified",
+          "confirmed": false
+        }
+      ],
+      "failure_reasons": [],
+      "review_reasons": [],
+      "classified": true,
+      "result": [
+        "경북",
+        "서울"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
+      "id": "1d72bfa0b7c0c30606f1b16a",
+      "title": "대학들 잇단 해킹 피해에… 교육부, 전국 대학에 ‘긴급 보안 권고’",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdUc3TVR4TjQtajhnMXRYQndZcmtoMld0VHFFdE0xVmRONDI2TGJ2WDFHb0J4OTJCNjZuRkRGWjBWMDlLSmVNanZ6dGNoa00tV29hRGhfRVNGRmg4UFNnMlpLLUJmUFcycUtiSnVabXh1V1l3bmJwd2h5MzE3bk9LMU9oMkJZXzQ?oc=5",
+      "extracted_universities": [],
+      "directory_matches": [],
+      "campus_checks": [],
+      "failure_reasons": [],
+      "review_reasons": [
+        "대학명 인식 실패"
+      ],
+      "classified": true,
+      "result": [
+        "전국"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
       "id": "af1f6f4e75ecc25471c67eb8",
       "title": "‘대법원장 탄핵 규탄’ 연단에 점퍼 펼친 부산대 총학생회장 연설 화제",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1samZteE9RdXZBRExKT24tcVFZeWpvUi1TclFUa3liV0dpY1c2dEhtTE1CcDN4b2N6cHUteEZSeWNWaGdvSGFtM2tNaGFVZDFIME9SWjV4WmxzRWdJYThvZzJnbUNFTENadmk0MXI3REVBbHdLT2ZzNw?oc=5",
@@ -666,6 +724,26 @@
         "광주",
         "부산"
       ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
+      "id": "b5ca68bfd749350a5251a139",
+      "title": "[대입 정시 이야기 2] 점수에 맞춘 대학, 아이는 4년을 버틸 수 있을까",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1RWjNxRUN4LUVPa3RMR0otazhCT2tfRWFBQV9XRW9qUzF1NC0tOVFZLVlUa3F4MHZKb0U5RXdlX2c1bDJHaE90ZU9BbjAxZjdzb05MSVIzeENJbnZJNWVPdlllbmRsNm4y?oc=5",
+      "extracted_universities": [],
+      "directory_matches": [],
+      "campus_checks": [],
+      "failure_reasons": [
+        "대학명 인식 실패"
+      ],
+      "review_reasons": [
+        "대학명 인식 실패"
+      ],
+      "classified": false,
+      "result": [],
       "ambiguous_names": [],
       "additional_confirmation_names": [],
       "background_universities": [],
@@ -2348,6 +2426,26 @@
         "서울",
         "인천"
       ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
+      "id": "00b045e851ad4dd3cc6b7834",
+      "title": "2027학년도 대학 등록금 인상 한도 2.84%",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9HMFBKYWltNFRiOWs3N1BPQ2JSdXdBOExsQmJoT0dZLWYyczMxUHdLTnJEb3c3VVE4U0tUY0NKWlNEMkQxenpoOUlNc29IQzk0dTNPdURsUXZ6NTlEc3BBZm1CSG9IUQ?oc=5",
+      "extracted_universities": [],
+      "directory_matches": [],
+      "campus_checks": [],
+      "failure_reasons": [
+        "대학명 인식 실패"
+      ],
+      "review_reasons": [
+        "대학명 인식 실패"
+      ],
+      "classified": false,
+      "result": [],
       "ambiguous_names": [],
       "additional_confirmation_names": [],
       "background_universities": [],
@@ -23395,6 +23493,26 @@
       "conflicting_region_evidence": []
     },
     {
+      "id": "8f250bb9197be76f96b91171",
+      "title": "부천시, 2026년 제2회 부천시·대학 상생발전협의회 개최",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRlpKbWF5VUNCZGN2VUVZc0VSRjF6YkQ1Ri1nZWw1eGxFWlZwQ01IVHphZ3ZYNzlHd0NVNU1Jc0pib00yYkNEejY5UTRoTUhBVXhzMXVqRDdadk1EcEluNl9NWXhCd1hVVVhETFFsMldDaV9qcnFRWGpScnRDTjFDdmRsWGZJNHNaZzR0OUxIN1EtcjA4VXhvaUNrTnNtUWFyNk1rZkQ5aW1aOE5uTFpTYUhZcVBtdHhhOUpnSXhabzl2ekxKTEZjU1ZqYjVDb3k3RWF4b19IMEk0SDd5QVBR?oc=5",
+      "extracted_universities": [],
+      "directory_matches": [],
+      "campus_checks": [],
+      "failure_reasons": [],
+      "review_reasons": [
+        "대학명 인식 실패"
+      ],
+      "classified": true,
+      "result": [
+        "경기도"
+      ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
       "id": "db6656a3d31fb5e0980b58f9",
       "title": "계명대생들, 27시간 만에 1천351명 연서명 완료… 오늘 학생총회 소집 논의한다",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5rbW00ell5dFNpUk5LanotM25OczV5OXFsWDRFc2U3bUR5eXpqUVNac2NaMlJ5LVJHVUhWUl95U290TFlUZU5kV2tmeUhKdzJ2dGVwLUlYTGJoZjJiZjg5U2JR?oc=5",
@@ -34555,6 +34673,26 @@
       "result": [
         "충남"
       ],
+      "ambiguous_names": [],
+      "additional_confirmation_names": [],
+      "background_universities": [],
+      "conflicting_region_evidence": []
+    },
+    {
+      "id": "7d1112ee3aabfd5d931d3a08",
+      "title": "내년 대학등록금 법정 인상한도 2.84%…올해보다 0.35%p↓",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vZWttbFlianhLSHdEZ3ZpWC11cjJFTHVEUnZCYjdRNVVNS05xa1czaEhNdFhfV2JtMDdXV04wZ2ppaEpJLTNDWlBzSzYxakpsaGw2NUp1WVE2QU3SAWBBVV95cUxNWHh4YlpzQkxtMEZyUzU0OXJiQVdLZ0ZFZTVYNHBIWTBsdDFyWV81dWdIeFdmdGpRVEpKWWNfb3RzNGl2MlJ4dEh5bnBic2kwWXpnSVdDNVpMZlhDTG0wdlk?oc=5",
+      "extracted_universities": [],
+      "directory_matches": [],
+      "campus_checks": [],
+      "failure_reasons": [
+        "대학명 인식 실패"
+      ],
+      "review_reasons": [
+        "대학명 인식 실패"
+      ],
+      "classified": false,
+      "result": [],
       "ambiguous_names": [],
       "additional_confirmation_names": [],
       "background_universities": [],
@@ -189583,244 +189721,6 @@
       "additional_confirmation_names": [
         "전국대학"
       ],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "ad11e416852aec7ab63910c8",
-      "title": "‘曺 탄핵소추 규탄’ 대학 학생총회, 전국으로 확산 조짐",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQT29fN1FPa0ktVWtzYTdyWGpxX2UzYTViV0FTN3ZGdmZtSVd5QzRMa0pHX2M0WTB3bnNJS3FXcVdtelY0WEhqRGplTVBfUEZmYThNbTkzQlFBRTVYZ0Zra1ptNEYwMWpnaWIzVjZaelphMTNjZjE1ZlhNSFhPblgyZDRUNjNtN25LOUHSAZ4BQVVfeXFMUFlWOGxTejZmencxei1xU29HemFZUmpheTI2ajB5MlVvU0F6WEFHREdDeUJkdUZDZGFPT2tkZlpiYnlUdmdQa19CRlhiWS1CVzJvVF92czA3ckNRS2JWTkx6YlFMeWRScVYyckZDNXhBWHpVRkZxem10QzR2MkI4SWxjWFFrT3RtbHJ0VU1Bbk1pQlloRnZPbVlCSXVMVEE?oc=5",
-      "extracted_universities": [],
-      "directory_matches": [],
-      "campus_checks": [],
-      "failure_reasons": [
-        "대학명 인식 실패"
-      ],
-      "review_reasons": [
-        "대학명 인식 실패"
-      ],
-      "classified": false,
-      "result": [],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "6c43f86bdc3a0dc7c7a0e17e",
-      "title": "중앙대·부산대 이어 연세대·서울대로...'대법원장 탄핵' 반발 확산",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9iTmVmUV9VSDN4OFZjUmdtM0hndHR3RnRSUHZYUzRPWmFFb0FBakI0MkFOdTVYUm5NQUdQZ2xZYklCYm1ubjRhYUlPYllMcFByMWtoLXFSVkY3QkRSVGc?oc=5",
-      "extracted_universities": [
-        "부산대학교",
-        "서울대학교",
-        "연세대학교",
-        "중앙대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "중앙대학교",
-          "matched": true,
-          "candidate_regions": [
-            "경기도",
-            "서울"
-          ],
-          "region_resolution": "campus_candidates"
-        },
-        {
-          "name": "부산대학교",
-          "matched": true,
-          "candidate_regions": [
-            "부산"
-          ],
-          "region_resolution": "unique_verified_location"
-        },
-        {
-          "name": "연세대학교",
-          "matched": true,
-          "candidate_regions": [
-            "강원",
-            "서울",
-            "인천"
-          ],
-          "region_resolution": "campus_candidates"
-        },
-        {
-          "name": "서울대학교",
-          "matched": true,
-          "candidate_regions": [
-            "서울"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "중앙대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        },
-        {
-          "name": "부산대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        },
-        {
-          "name": "연세대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        },
-        {
-          "name": "서울대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [
-        "기사에 여러 대학 등장"
-      ],
-      "classified": true,
-      "result": [
-        "강원",
-        "경기도",
-        "부산",
-        "서울",
-        "인천"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "420a31bc0f3d104acda64d10",
-      "title": "1명 뽑는데 120명 몰렸다…대전 '이 대학'에 뭐가 있길래",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sUWhXREpJX0FROGNZdHFlLUtLRWtwVXNVSnlSZ2hrN0VJN2M3dk44ZTV3eXM5MGhLbzhiSXZyckNoVHI2eXk3eE9QN1RaMmFFSVFkeHo5NVVKQQ?oc=5",
-      "extracted_universities": [],
-      "directory_matches": [],
-      "campus_checks": [],
-      "failure_reasons": [],
-      "review_reasons": [
-        "대학명 인식 실패"
-      ],
-      "classified": true,
-      "result": [
-        "대전"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "9ea843aef483472354f0364c",
-      "title": "경복대 반려동물보건과-남양주시 수의사회 산학협력협약 체결.",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ibTU4NjZNeVAzamgyZHk5N0xVSTFla2ZfdlZSM1B4RURocnRjU1k3TGtZaXBBNU1kekhVdDc1NmdhdEplSWVhTmMtSXdNTG1PWDNid3FHVi04S0Z6M05IYWcwUkFmeDhzSDJNQnVn?oc=5",
-      "extracted_universities": [
-        "경복대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "경복대학교",
-          "matched": true,
-          "candidate_regions": [
-            "경기도"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "경복대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "경기도"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "62d06fffa04b02616140d561",
-      "title": "제11대 유원대 총장에 김영정 교수 선임···첫 일정으로 영동군 찾아 상생 협의",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9OeldyaklsdDg3XzVPbEFrbFhoQ28zcGlIbllXM0N0RnZ3YnFNVm1jTHA5eklPNU9aZFJtV3AtVGJKVV9UYnNZUGU4c3hFaGR2VmM0N2h1VWxuQnprVHdLS1djOXp3VUk?oc=5",
-      "extracted_universities": [
-        "유원대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "유원대학교",
-          "matched": true,
-          "candidate_regions": [
-            "충북"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "유원대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "충북"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
-      "background_universities": [],
-      "conflicting_region_evidence": []
-    },
-    {
-      "id": "6535cfc285c97f0322f50126",
-      "title": "제11대 유원대 총장에 김영정 교수 선임···첫 일정으로 영동군 찾아 상생 협의",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tYXg5R0FpSWh6aXRaaTNfcFRyZVVXa2lnZlhEQ2N5UHR0b1IyZl9GRDk0ZW5MR1JfRmRsbDJGdmFnMW52N1RyWGJBS0gtRVFjOGRST2dKRlpmVWR2UXU5SUc5dmRZbmRl?oc=5",
-      "extracted_universities": [
-        "유원대학교"
-      ],
-      "directory_matches": [
-        {
-          "name": "유원대학교",
-          "matched": true,
-          "candidate_regions": [
-            "충북"
-          ],
-          "region_resolution": "unique_verified_location"
-        }
-      ],
-      "campus_checks": [
-        {
-          "name": "유원대학교",
-          "campuses": [],
-          "status": "not_specified",
-          "confirmed": false
-        }
-      ],
-      "failure_reasons": [],
-      "review_reasons": [],
-      "classified": true,
-      "result": [
-        "충북"
-      ],
-      "ambiguous_names": [],
-      "additional_confirmation_names": [],
       "background_universities": [],
       "conflicting_region_evidence": []
     }
