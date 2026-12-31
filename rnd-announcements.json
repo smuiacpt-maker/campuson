@@ -5,7 +5,7 @@
   "feed": "https://www.ntis.go.kr/rndgate/unRndRss.xml?prt=100"
  },
  "status": "ok",
- "updated_at": "2026-12-31T09:01:30+00:00",
+ "updated_at": "2026-12-31T22:48:12+00:00",
  "categories": {
   "status": [
    "접수예정",
@@ -1494,19 +1494,6 @@
    "status": "마감"
   },
   {
-   "id": "ntis-1284034",
-   "title": "「초고효율 다중접합 태양전지 실증센터 구축사업 기획연구」재공고",
-   "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1284034",
-   "ministry": "과학기술정보통신부",
-   "agency": "국가과학기술연구회",
-   "posted_date": "2026-11-25",
-   "open_date": "2026-11-26",
-   "close_date": "2026-12-01",
-   "budget_won": 100000000,
-   "first_seen": "2026-11-29",
-   "status": "마감"
-  },
-  {
    "id": "ntis-1283767",
    "title": "「K-문샷 AI 과학자 미션 분야 특화 확산을 위한 협력사업 기획 연구」 정책연구과제 공고",
    "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1283767",
@@ -1516,19 +1503,6 @@
    "open_date": "2026-11-23",
    "close_date": "2026-12-03",
    "budget_won": 80000000,
-   "first_seen": "2026-11-24",
-   "status": "마감"
-  },
-  {
-   "id": "ntis-1283612",
-   "title": "2027년도 국립보건연구원 신규 연구용역과제(학술) 입찰 통합공고",
-   "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1283612",
-   "ministry": "보건복지부",
-   "agency": "한국보건산업진흥원",
-   "posted_date": "2026-11-20",
-   "open_date": "2026-11-20",
-   "close_date": "2026-12-01",
-   "budget_won": 10000000,
    "first_seen": "2026-11-24",
    "status": "마감"
   },
@@ -1842,7 +1816,7 @@
    "close_date": "2026-12-31",
    "budget_won": 0,
    "first_seen": "2026-11-17",
-   "status": "접수중"
+   "status": "마감"
   },
   {
    "id": "ntis-1280452",
@@ -1855,7 +1829,7 @@
    "close_date": "2026-12-31",
    "budget_won": 0,
    "first_seen": "2026-11-17",
-   "status": "접수중"
+   "status": "마감"
   },
   {
    "id": "ntis-1279831",
@@ -1868,20 +1842,7 @@
    "close_date": "2026-12-31",
    "budget_won": 78167000000,
    "first_seen": "2026-11-17",
-   "status": "접수중"
-  },
-  {
-   "id": "ntis-1205127",
-   "title": "2026년도 양자연구교류지원사업(대만, 베트남, 벨기에, 이태리, 체코, 튀르키예, 프랑스) 신규과제 공모",
-   "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1205127",
-   "ministry": "과학기술정보통신부",
-   "agency": "한국연구재단",
-   "posted_date": "2025-04-10",
-   "open_date": "2025-04-30",
-   "close_date": "2026-12-31",
-   "budget_won": 485000000,
-   "first_seen": "2026-11-17",
-   "status": "접수중"
+   "status": "마감"
   }
  ]
 }
