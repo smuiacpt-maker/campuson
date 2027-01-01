@@ -5,7 +5,7 @@
   "feed": "https://www.ntis.go.kr/rndgate/unRndRss.xml?prt=100"
  },
  "status": "ok",
- "updated_at": "2027-01-01T12:16:14+00:00",
+ "updated_at": "2027-01-01T20:17:01+00:00",
  "categories": {
   "status": [
    "접수예정",
@@ -880,7 +880,7 @@
    "close_date": "2027-01-14",
    "budget_won": 18000000000,
    "first_seen": "2026-12-22",
-   "status": "접수예정"
+   "status": "접수중"
   },
   {
    "id": "ntis-1285236",
@@ -893,7 +893,7 @@
    "close_date": "2027-01-14",
    "budget_won": 3800000000,
    "first_seen": "2026-12-22",
-   "status": "접수예정"
+   "status": "접수중"
   },
   {
    "id": "ntis-1285235",
@@ -906,7 +906,7 @@
    "close_date": "2027-01-14",
    "budget_won": 2000000000,
    "first_seen": "2026-12-22",
-   "status": "접수예정"
+   "status": "접수중"
   },
   {
    "id": "ntis-1285204",
